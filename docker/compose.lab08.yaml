@@ -1,0 +1,13 @@
+services:
+  app:
+    environment:
+      MODRINTH_BASE_URL: ${MODRINTH_BASE_URL:-https://api.modrinth.com}
+      SECURITY_AUTHENTICATION_SOURCE_REQUEST_LIMIT:
+      SECURITY_AUTHENTICATION_MAIL_REQUEST_LIMIT:
+
+  modrinth-mock:
+    profiles: [lab08-mock]
+    image: wiremock/wiremock:3.13.1@sha256:d61e7720f89483fdef5366843b58d1dfd06bcce5828179c9f2f54de5c28354b0
+    volumes:
+      - ../src/e2e/resources/lab08/modrinth:/home/wiremock:ro
+    networks: [mynetwork]

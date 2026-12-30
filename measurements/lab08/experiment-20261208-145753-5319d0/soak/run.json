@@ -1,0 +1,47 @@
+{
+  "scenario": "soak",
+  "plan": {
+    "name": "soak",
+    "phases": [
+      {
+        "name": "warmup",
+        "seconds": 30,
+        "vus": 5
+      },
+      {
+        "name": "normal-ramp",
+        "seconds": 10,
+        "vus": 10
+      },
+      {
+        "name": "steady",
+        "seconds": 80,
+        "vus": 10
+      }
+    ],
+    "error_percent": 0,
+    "think_seconds": 1,
+    "scale": 1,
+    "sla_ms": 1000,
+    "max_failure_rate": 0.01,
+    "minimum_samples": 200,
+    "bucket_seconds": 10
+  },
+  "project": "lab08-metrics-a88a21dca3",
+  "seconds": 120,
+  "tracing": false,
+  "container_logs": false,
+  "status": "completed",
+  "images": {
+    "app": "sha256:701051e6f1a0a57efd70c96842cbf01ccea6d1d0058f17cad6a5a73bda3b26ae",
+    "postgres": "sha256:1a6ab3f5345eb6dbe04a1349529caabdb0ab09293a09590fad07b2246bfa4b54",
+    "redis": "sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe",
+    "seaweedfs": "sha256:4e61d15fd35994cb1e43e1e553dff106794841fd9a99ade2fc8c8bfce4d7872d",
+    "mailpit": "sha256:6abc8e633df15eaf785cfcf38bae48e66f64beecdc03121e249d0f9ec15f0707",
+    "modrinth-mock": "sha256:d61e7720f89483fdef5366843b58d1dfd06bcce5828179c9f2f54de5c28354b0",
+    "k6": "sha256:3ddc8b1a33a2c3d8edc6e99b6a762ae36cba08788463458f5e6a7703e14eb77d"
+  },
+  "k6_exit_code": 0,
+  "start": 1796741890.3876941,
+  "end": 1796742010.3876941
+}

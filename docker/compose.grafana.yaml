@@ -1,0 +1,90 @@
+services:
+  grafana:
+    image: grafana/grafana:12.3.1
+    restart: unless-stopped
+    environment:
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_SECURITY_ADMIN_PASSWORD__FILE: /run/lab06/admin-password
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /run/lab06/dashboards/dashboard.json
+    ports:
+      - "127.0.0.1:${GRAFANA_PORT:-3000}:3000"
+    volumes:
+      - grafana:/var/lib/grafana
+      - grafana-runtime:/run/lab06:ro
+      - ../observability/grafana/provisioning/datasources:/etc/grafana/provisioning/datasources:ro
+      - ./grafana/dashboards.yaml:/etc/grafana/provisioning/dashboards/lab06.yaml:ro
+    depends_on:
+      grafana-init:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:3000/api/health"]
+      interval: 2s
+      timeout: 5s
+      retries: 60
+    cpus: 1
+    cpuset: ${GRAFANA_CPUSET:-}
+    mem_limit: 512m
+    networks: [observability]
+
+  victoriametrics:
+    image: victoriametrics/victoria-metrics:v1.124.0
+    restart: unless-stopped
+    command: ["-storageDataPath=/storage", "-retentionPeriod=120", "-search.latencyOffset=0"]
+    volumes:
+      - grafana-metrics:/storage
+    cpus: 1
+    cpuset: ${VICTORIAMETRICS_CPUSET:-}
+    mem_limit: 512m
+    networks: [observability]
+
+  tempo:
+    image: grafana/tempo:2.8.2
+    restart: unless-stopped
+    user: "0:0"
+    command: ["-config.file=/etc/tempo.yaml"]
+    volumes:
+      - ../observability/grafana/tempo.yaml:/etc/tempo.yaml:ro
+      - grafana-traces:/var/tempo
+    cpus: 1
+    cpuset: ${TEMPO_CPUSET:-}
+    mem_limit: 512m
+    networks: [observability]
+
+  grafana-init:
+    image: python:3.14-slim
+    restart: on-failure
+    working_dir: /scripts
+    command: ["python3", "compose_grafana.py", "/dataset/lab06", "/state"]
+    environment:
+      PYTHONDONTWRITEBYTECODE: "1"
+      LAB06_GRAFANA_DATASET: ${LAB06_GRAFANA_DATA:+/dataset}
+      VICTORIAMETRICS_URL: http://victoriametrics:8428
+      TEMPO_URL: http://tempo:3200
+      TEMPO_OTLP_URL: http://tempo:4318
+    volumes:
+      - ../observability:/scripts:ro
+      - ${LAB06_GRAFANA_DATA:-../docs}:/dataset:ro
+      - grafana-runtime:/state
+    depends_on:
+      victoriametrics:
+        condition: service_started
+      tempo:
+        condition: service_started
+    cpus: 1
+    cpuset: ${GRAFANA_CPUSET:-}
+    mem_limit: 512m
+    networks: [observability]
+
+volumes:
+  grafana:
+  grafana-runtime:
+  grafana-metrics:
+  grafana-traces:
+
+networks:
+  observability:
+    driver: bridge

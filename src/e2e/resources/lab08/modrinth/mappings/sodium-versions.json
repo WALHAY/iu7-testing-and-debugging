@@ -1,0 +1,44 @@
+{
+  "priority": 1,
+  "request": {
+    "method": "GET",
+    "urlPathPattern": "/v2/project/(sodium|AANobbMI)/version",
+    "headers": {
+      "User-Agent": { "equalTo": "ModWeave-Lab08/1.0" }
+    },
+    "queryParameters": {
+      "game_versions": { "equalTo": "[\"1.21.1\"]" },
+      "loaders": { "equalTo": "[\"fabric\"]" }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "application/json" },
+    "jsonBody": [
+      {
+        "id": "wireOld1",
+        "version_number": "0.6.1-mock",
+        "game_versions": ["1.21.1"],
+        "loaders": ["fabric"],
+        "version_type": "release",
+        "date_published": "2026-12-01T12:00:00Z"
+      },
+      {
+        "id": "wireNew1",
+        "version_number": "0.6.2-mock",
+        "game_versions": ["1.21.1"],
+        "loaders": ["fabric"],
+        "version_type": "release",
+        "date_published": "2026-12-02T12:00:00Z"
+      },
+      {
+        "id": "wireBeta",
+        "version_number": "0.7.0-beta-mock",
+        "game_versions": ["1.21.1"],
+        "loaders": ["fabric"],
+        "version_type": "beta",
+        "date_published": "2026-12-03T12:00:00Z"
+      }
+    ]
+  }
+}

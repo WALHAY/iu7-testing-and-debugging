@@ -1,0 +1,24 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPath": "/v2/search",
+    "headers": { "User-Agent": { "equalTo": "ModWeave-Lab08/1.0" } },
+    "queryParameters": {
+      "facets": {
+        "equalTo": "[[\"project_type:mod\"],[\"versions:1.21.1\"],[\"categories:neoforge\"],[\"display_categories:magic\"]]"
+      },
+      "index": { "equalTo": "downloads" },
+      "limit": { "equalTo": "5" }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "application/json" },
+    "jsonBody": {
+      "hits": [
+        {"project_id": "LOpKHB2A", "slug": "waystones", "title": "Waystones", "description": "Teleport between waystones", "downloads": 200},
+        {"project_id": "sbJh4AZw", "slug": "occultism", "title": "Occultism", "description": "Summon spirits with rituals", "downloads": 100}
+      ]
+    }
+  }
+}

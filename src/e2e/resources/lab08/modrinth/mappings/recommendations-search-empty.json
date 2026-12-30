@@ -1,0 +1,15 @@
+{
+  "priority": 10,
+  "request": {
+    "method": "GET",
+    "urlPath": "/v2/search",
+    "headers": {
+      "User-Agent": { "equalTo": "ModWeave-Lab08/1.0" }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "application/json" },
+    "jsonBody": {"hits": [], "offset": 0, "limit": 6, "total_hits": 0}
+  }
+}
