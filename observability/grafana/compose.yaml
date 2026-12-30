@@ -1,0 +1,43 @@
+services:
+  grafana:
+    image: grafana/grafana:12.3.1
+    environment:
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:?Set the runtime admin password}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+    ports:
+      - "127.0.0.1:${GRAFANA_PORT:-3000}:3000"
+    volumes:
+      - grafana:/var/lib/grafana
+      - ./provisioning:/etc/grafana/provisioning:ro
+      - ${LAB06_GRAFANA_REPORT:?Set the report directory}/grafana:/var/lib/grafana/dashboards:ro
+    mem_limit: 512m
+    cpus: 1
+  victoriametrics:
+    image: victoriametrics/victoria-metrics:v1.124.0
+    command: ["-storageDataPath=/storage", "-retentionPeriod=120", "-search.latencyOffset=0"]
+    ports:
+      - "127.0.0.1::8428"
+    volumes:
+      - metrics:/storage
+    mem_limit: 512m
+    cpus: 1
+  tempo:
+    image: grafana/tempo:2.8.2
+    user: "0:0"
+    command: ["-config.file=/etc/tempo.yaml"]
+    ports:
+      - "127.0.0.1::4318"
+      - "127.0.0.1::3200"
+    volumes:
+      - ./tempo.yaml:/etc/tempo.yaml:ro
+      - traces:/var/tempo
+    mem_limit: 512m
+    cpus: 1
+volumes:
+  grafana:
+  metrics:
+  traces:

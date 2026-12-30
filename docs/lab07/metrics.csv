@@ -1,0 +1,628 @@
+path,name,start_line,end_line,nloc,cyclomatic_complexity,n1,n2,N1,N2,vocabulary,length,calculated_length,volume,difficulty,effort,time,bugs
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/category/CategoryId.kt,toString,7,8,2,1,5,3,5,3,8,8,16.364528,24.0,2.5,60.0,3.333333,0.008
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/category/CategoryService.kt,getCategories,24,27,4,1,9,8,14,8,17,22,52.529325,89.924183,4.5,404.658821,22.481046,0.029975
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/category/CategoryService.kt,(anonymous),40,41,2,1,6,7,10,7,13,17,35.161259,62.907475,3.0,188.722426,10.484579,0.020969
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/category/CategoryService.kt,(anonymous),62,63,2,1,6,8,11,8,14,19,39.509775,72.339744,3.0,217.019231,12.056624,0.024113
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/category/CategoryService.kt,deleteCategory,71,80,9,2,9,13,29,20,22,49,76.635041,218.512149,6.923077,1512.776418,84.043134,0.072837
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/category/CategoryService.kt,updateCategory,49,81,20,2,18,36,71,50,54,121,261.17595,696.341388,12.5,8704.267347,483.570408,0.232114
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/collection/CollectionId.kt,toString,10,11,2,1,6,3,8,4,9,12,20.264663,38.0391,4.0,152.1564,8.453133,0.01268
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/collection/CollectionService.kt,getCollectionById,31,34,4,2,9,10,17,12,19,29,61.748606,123.189898,5.4,665.225449,36.956969,0.041063
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/collection/CollectionService.kt,(anonymous),44,45,2,1,6,8,11,8,14,19,39.509775,72.339744,3.0,217.019231,12.056624,0.024113
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/collection/CollectionService.kt,deleteCollection,51,58,8,1,7,11,17,14,18,31,57.705232,129.267675,4.454545,575.828734,31.990485,0.043089
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/collection/CollectionService.kt,addModToCollection,62,81,19,2,13,33,63,53,46,116,214.570722,640.733187,10.439394,6688.866148,371.603675,0.213578
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/collection/CollectionService.kt,deleteModFromCollection,85,98,14,2,13,22,40,29,35,69,146.213212,353.920528,8.568182,3032.455435,168.469746,0.117974
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/collection/CollectionService.kt,findCollectionsOfUser,100,108,9,1,9,16,27,21,25,48,92.529325,222.905097,5.90625,1316.53323,73.140735,0.074302
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/collection/CollectionService.kt,createCollection,38,100,19,1,12,21,53,39,33,92,135.258216,464.084259,11.142857,5171.2246,287.290256,0.154695
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/comment/CommentId.kt,toString,10,11,2,1,6,3,8,4,9,12,20.264663,38.0391,4.0,152.1564,8.453133,0.01268
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/comment/CommentService.kt,findCommentById,25,28,4,2,9,10,17,12,19,29,61.748606,123.189898,5.4,665.225449,36.956969,0.041063
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/comment/CommentService.kt,(anonymous),40,43,4,1,7,10,15,12,17,27,52.870765,110.361497,4.2,463.518286,25.751016,0.036787
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/comment/CommentService.kt,deleteComment,49,56,8,1,7,11,17,14,18,31,57.705232,129.267675,4.454545,575.828734,31.990485,0.043089
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/comment/CommentService.kt,createComment,32,57,14,1,13,24,40,28,37,68,158.144816,354.242829,7.583333,2686.341452,149.241192,0.118081
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/common/paging/Page.kt,get,11,13,2,1,5,3,7,3,8,10,16.364528,30.0,2.5,75.0,4.166667,0.01
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/common/paging/Page.kt,map,13,15,3,1,10,10,22,15,20,37,66.438562,159.91134,7.5,1199.335046,66.629725,0.053304
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/common/paging/PageRequest.kt,toSpringPageable,17,22,6,2,10,9,25,14,19,39,61.748606,165.669173,7.777778,1288.538012,71.585445,0.055223
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/common/paging/PageSizePolicy.kt,normalize,10,13,4,1,8,10,17,13,18,30,57.219281,125.09775,5.2,650.5083,36.13935,0.041699
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/common/sorting/Sort.kt,toSpringSort,16,30,14,2,10,18,53,39,28,92,108.277931,442.276653,10.833333,4791.330406,266.185023,0.147426
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/file/FileId.kt,toString,10,11,2,1,6,3,8,4,9,12,20.264663,38.0391,4.0,152.1564,8.453133,0.01268
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/file/FileService.kt,(anonymous),27,31,5,2,9,7,14,9,16,23,48.180809,92.0,5.785714,532.285714,29.571429,0.030667
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/file/FileService.kt,uploadVersionFiles,20,52,28,6,20,42,93,68,62,161,312.915894,958.625606,16.190476,15520.605049,862.255836,0.319542
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/game/GameId.kt,toString,9,10,2,1,5,3,5,3,8,8,16.364528,24.0,2.5,60.0,3.333333,0.008
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/game/GameService.kt,findGameById,32,35,4,2,9,10,17,12,19,29,61.748606,123.189898,5.4,665.225449,36.956969,0.041063
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/game/GameService.kt,findGamesWithFilter,37,51,15,2,14,21,43,31,35,74,145.541635,379.566943,10.333333,3922.191747,217.899541,0.126522
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/game/GameService.kt,uploadGame,55,66,11,2,12,22,46,35,34,81,141.127046,412.08449,9.545455,3933.53377,218.529654,0.137361
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/game/GameService.kt,(anonymous),75,77,3,1,3,5,5,5,8,10,16.364528,30.0,1.5,45.0,2.5,0.01
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/game/GameService.kt,deleteGame,71,83,11,1,9,21,39,33,30,72,120.767991,353.296123,7.071429,2498.308298,138.794905,0.117765
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/mod/ModId.kt,toString,9,10,2,1,5,3,5,3,8,8,16.364528,24.0,2.5,60.0,3.333333,0.008
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/mod/ModService.kt,findModById,43,52,9,4,13,14,31,20,27,51,101.408685,242.499263,9.285714,2251.778867,125.098826,0.080833
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/mod/ModService.kt,findModsWithFilter,52,63,12,2,14,20,44,32,34,76,139.741531,386.647176,11.2,4330.44837,240.580465,0.128882
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/mod/ModService.kt,findModsOfUser,65,74,9,1,9,19,29,24,28,53,109.239948,254.789811,5.684211,1448.278925,80.45994,0.08493
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/mod/ModService.kt,findModsInCollection,74,85,11,1,12,27,42,33,39,75,171.401513,396.405166,7.333333,2906.97122,161.498401,0.132135
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/mod/ModService.kt,(anonymous),97,97,1,1,4,5,5,5,9,10,19.60964,31.69925,2.0,63.3985,3.522139,0.010566
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/mod/ModService.kt,(anonymous),106,114,9,1,5,11,13,13,16,26,49.663388,104.0,2.954545,307.272727,17.070707,0.034667
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/mod/ModService.kt,uploadMod,85,121,25,2,14,38,90,61,52,151,252.724214,860.766397,11.236842,9672.296098,537.349783,0.286922
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/mod/ModService.kt,deleteMod,126,136,11,2,11,20,36,28,31,64,124.49231,317.068564,7.7,2441.427942,135.634886,0.10569
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/security/AccessSecurity.kt,isAdmin,27,30,3,1,9,12,16,12,21,28,71.548875,122.984888,4.5,553.431995,30.746222,0.040995
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/security/AccessSecurity.kt,isAdmin,30,32,2,1,4,2,8,3,6,11,10.0,28.434588,3.0,85.303763,4.739098,0.009478
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/security/AccessSecurity.kt,canManageMod,32,35,4,2,11,9,17,11,20,28,66.583073,121.013987,6.722222,813.48291,45.193495,0.040338
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/security/AccessSecurity.kt,canReadVersion,37,40,4,3,12,15,24,18,27,42,101.622909,199.705275,7.2,1437.877981,79.88211,0.066568
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/security/AccessSecurity.kt,isSelf,42,45,3,1,8,9,11,10,17,21,52.529325,85.83672,4.444444,381.496532,21.194252,0.028612
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/security/AccessSecurity.kt,isSelf,45,47,2,1,6,6,12,8,12,20,31.01955,71.69925,4.0,286.797,15.933167,0.0239
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/security/AccessSecurity.kt,isSelfOrAdmin,47,50,3,2,7,8,14,11,15,25,43.651484,97.672265,4.8125,470.047775,26.113765,0.032557
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/security/AccessSecurity.kt,isSelfOrAdmin,50,52,2,1,6,6,12,8,12,20,31.01955,71.69925,4.0,286.797,15.933167,0.0239
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/security/AccessSecurity.kt,isModOwnerOrAdmin,52,65,14,4,14,17,42,24,31,66,122.789837,326.976956,9.882353,3231.301688,179.51676,0.108992
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/security/AccessSecurity.kt,isModOwnerOrAdmin,67,72,5,1,6,8,18,12,14,30,39.509775,114.220648,4.5,513.992914,28.555162,0.038074
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/security/AccessSecurity.kt,isCollectionOwnerOrAdmin,72,85,14,4,14,16,38,23,30,61,117.302969,299.320326,10.0625,3011.910784,167.328377,0.099773
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/security/AccessSecurity.kt,isCollectionOwnerOrAdmin,87,90,3,1,6,9,17,12,15,29,44.0391,113.299827,4.0,453.199309,25.177739,0.037767
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/security/AccessSecurity.kt,isCommentOwnerOrAdmin,90,103,14,4,14,17,42,24,31,66,122.789837,326.976956,9.882353,3231.301688,179.51676,0.108992
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/security/AccessSecurity.kt,isCommentOwnerOrAdmin,105,110,5,1,6,9,18,12,15,30,44.0391,117.206718,4.0,468.826871,26.045937,0.039069
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/security/AccessSecurity.kt,currentAuth,110,114,5,2,10,9,16,10,19,26,61.748606,110.446115,5.555556,613.58953,34.088307,0.036815
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/user/UserId.kt,toString,9,10,2,1,6,4,8,4,10,12,23.509775,39.863137,3.0,119.589411,6.643856,0.013288
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/user/UserService.kt,findUserByUsername,32,35,4,2,9,10,17,12,19,29,61.748606,123.189898,5.4,665.225449,36.956969,0.041063
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/user/UserService.kt,findUsersWithFilter,37,51,15,2,14,21,43,31,35,74,145.541635,379.566943,10.333333,3922.191747,217.899541,0.126522
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/user/UserService.kt,(anonymous),72,73,2,1,6,9,12,9,15,21,44.0391,82.044703,3.0,246.134108,13.674117,0.027348
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/user/UserService.kt,updateUser,81,111,29,3,15,36,81,64,51,145,244.720659,822.501675,13.333333,10966.688994,609.2605,0.274167
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/user/UserService.kt,createUser,54,112,23,4,16,35,75,52,51,127,243.524906,720.398018,11.885714,8562.445019,475.69139,0.240133
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/version/VersionId.kt,toString,10,11,2,1,6,3,8,4,9,12,20.264663,38.0391,4.0,152.1564,8.453133,0.01268
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/version/VersionService.kt,getModVersion,43,46,3,2,8,8,13,10,16,23,48.0,92.0,5.0,460.0,25.555556,0.030667
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/version/VersionService.kt,getModVersions,46,59,14,3,15,26,51,38,41,89,180.814792,476.822128,10.961538,5226.7041,290.37245,0.158941
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/version/VersionService.kt,createModVersion,63,74,11,2,13,28,52,40,41,92,182.711654,492.894784,9.285714,4576.880141,254.271119,0.164298
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/version/VersionService.kt,changeVersionStatus,78,92,14,3,14,20,41,32,34,73,139.741531,371.384787,11.2,4159.509619,231.083868,0.123795
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/version/VersionService.kt,(anonymous),108,109,2,1,6,9,12,9,15,21,44.0391,82.044703,3.0,246.134108,13.674117,0.027348
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/version/VersionService.kt,deleteModVersion,117,123,6,2,12,17,31,24,29,55,112.506418,267.188955,8.470588,2263.247617,125.735979,0.089063
+layers/business-logic/src/main/kotlin/git/walhay/modweave/api/version/VersionService.kt,createModVersion,96,124,18,2,18,34,64,45,52,109,248.032387,621.347929,11.911765,7401.350334,411.18613,0.207116
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationProtection.kt,(anonymous),41,49,9,3,12,14,35,18,26,53,96.322519,249.123305,7.714286,1921.808353,106.767131,0.083041
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationProtection.kt,check,27,51,16,7,16,34,65,50,50,115,236.973737,649.043462,11.764706,7635.805433,424.211413,0.216348
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationProtection.kt,recordFailure,53,56,4,1,7,9,15,13,16,28,48.180809,112.0,5.055556,566.222222,31.45679,0.037333
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationProtection.kt,checkCode,58,61,4,1,7,10,13,11,17,24,52.870765,98.099108,3.85,377.681567,20.982309,0.0327
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationProtection.kt,reserveMail,63,66,4,1,7,10,17,15,17,32,52.870765,130.798811,5.25,686.693757,38.149653,0.0436
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationProtection.kt,captcha,68,84,17,1,13,40,73,55,53,128,260.98284,733.173818,8.9375,6552.741,364.041167,0.244391
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationProtection.kt,cleanup,87,92,6,1,5,6,13,10,11,23,27.119415,79.566927,4.166667,331.528863,18.41827,0.026522
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationProtection.kt,sourceLimit,94,97,3,1,7,8,9,8,15,17,43.651484,66.41714,3.5,232.45999,12.914444,0.022139
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationProtection.kt,limit,97,103,7,2,12,16,31,20,28,51,107.01955,245.175101,7.5,1838.813258,102.156292,0.081725
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationProtection.kt,risk,105,114,9,2,11,15,25,17,26,42,96.657107,197.418468,6.233333,1230.575118,68.365284,0.065806
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationProtection.kt,increment,114,132,18,1,12,22,34,26,34,60,141.127046,305.24777,7.090909,2164.484191,120.249122,0.101749
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationProtection.kt,captchaRequired,132,135,3,1,7,7,10,7,14,17,39.302969,64.725034,3.5,226.537618,12.585423,0.021575
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationProtection.kt,(anonymous),148,154,7,1,10,17,36,25,27,61,102.706149,290.048138,7.352941,2132.706894,118.483716,0.096683
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationProtection.kt,digest,161,166,6,1,7,14,24,17,21,41,72.954453,180.085014,4.25,765.361311,42.520073,0.060028
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationService.kt,account,26,28,2,1,6,8,11,9,14,20,39.509775,76.147098,3.375,256.996457,14.277581,0.025382
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationService.kt,captcha,28,34,6,1,7,11,18,16,18,34,57.705232,141.77745,5.090909,721.776109,40.098673,0.047259
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationService.kt,login,34,53,20,3,13,27,71,56,40,127,176.487679,675.884868,13.481481,9111.929332,506.218296,0.225295
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationService.kt,verify,55,65,11,1,10,18,32,27,28,59,108.277931,283.63394,7.5,2127.254553,118.180809,0.094545
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationService.kt,requestRecovery,67,76,9,2,13,24,46,36,37,82,158.144816,427.175176,9.75,4164.957966,231.386554,0.142392
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationService.kt,recover,78,89,12,1,9,18,35,30,27,65,103.587975,309.067688,7.5,2318.007657,128.778203,0.103023
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationService.kt,validateCode,91,100,10,3,11,22,40,27,33,67,136.161243,337.974406,6.75,2281.32724,126.740402,0.112658
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationService.kt,changePassword,102,119,18,4,13,28,66,52,41,118,182.711654,632.191137,12.071429,7631.450148,423.969453,0.21073
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationService.kt,validateNewPassword,121,126,6,4,11,17,32,24,28,56,107.540616,269.211876,7.764706,2090.351034,116.130613,0.089737
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationService.kt,replacePassword,128,138,11,1,8,18,34,28,26,62,99.05865,291.427263,6.222222,1813.325189,100.740288,0.097142
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationService.kt,(anonymous),185,207,22,3,15,52,91,69,67,160,355.026224,970.57427,9.951923,9659.08048,536.615582,0.323525
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationService.kt,normalize,209,211,2,1,6,6,12,8,12,20,31.01955,71.69925,4.0,286.797,15.933167,0.0239
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationService.kt,fail,211,213,3,1,7,7,12,9,14,21,39.302969,79.954453,4.5,359.79504,19.988613,0.026651
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationService.kt,(anonymous),175,209,11,3,11,19,32,23,30,55,118.764371,269.878983,6.657895,1796.825859,99.823659,0.08996
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/SmtpAuthenticationMailSender.kt,send,15,44,30,3,13,29,52,38,42,90,188.987165,485.308568,8.517241,4133.490218,229.638345,0.16177
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/SmtpAuthenticationMailSender.kt,baseUrl,46,56,11,3,11,21,42,27,32,69,130.292414,345.0,7.071429,2439.642857,135.535714,0.115
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/category/repository/CategoryEntity.kt,normalize,18,21,4,1,6,5,12,7,11,19,27.119415,65.729201,4.2,276.062643,15.336814,0.02191
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/category/repository/CategoryEntity.kt,toDomain,23,29,6,1,10,10,25,17,20,42,66.438562,181.52098,8.5,1542.92833,85.718241,0.060507
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/category/repository/JpaCategoryRepository.kt,findAll,11,13,2,1,10,8,16,9,18,25,57.219281,104.248125,5.625,586.395703,32.577539,0.034749
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/category/repository/JpaCategoryRepository.kt,findAllByNameIn,13,16,3,1,10,13,26,17,23,43,81.324997,194.513164,6.538462,1271.816842,70.656491,0.064838
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/category/repository/JpaCategoryRepository.kt,existsByNameIgnoreCase,16,19,3,1,6,7,10,9,13,19,35.161259,70.308355,3.857143,271.189368,15.066076,0.023436
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/category/repository/JpaCategoryRepository.kt,deleteByNameIgnoreCase,19,22,3,1,6,6,9,8,12,17,31.01955,60.944363,4.0,243.77745,13.543192,0.020315
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/category/repository/JpaCategoryRepository.kt,save,22,24,3,1,6,7,15,10,13,25,35.161259,92.510993,4.285714,396.475684,22.026427,0.030837
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/collection/repository/CollectionEntity.kt,toDomain,25,48,23,1,11,25,71,48,36,119,154.150153,615.221075,10.56,6496.734554,360.929697,0.205074
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/collection/repository/JpaCollectionRepository.kt,findById,22,25,3,1,7,9,14,10,16,24,48.180809,96.0,3.888889,373.333333,20.740741,0.032
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/collection/repository/JpaCollectionRepository.kt,findAllByUser,25,28,3,1,11,14,21,16,25,37,91.356717,171.822679,6.285714,1080.028268,60.00157,0.057274
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/comment/repository/CommentEntity.kt,toDomain,23,35,12,1,10,15,40,30,25,70,91.82264,325.069933,10.0,3250.699333,180.594407,0.108357
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/comment/repository/JpaCommentRepository.kt,findById,12,14,2,1,7,9,14,10,16,24,48.180809,96.0,3.888889,373.333333,20.740741,0.032
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/comment/repository/JpaCommentRepository.kt,save,14,17,3,1,6,8,15,11,14,26,39.509775,98.991228,4.125,408.338815,22.68549,0.032997
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/comment/repository/JpaCommentRepository.kt,delete,17,18,2,1,6,6,9,7,12,16,31.01955,57.3594,3.5,200.7579,11.153217,0.01912
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/file/repository/FileEntity.kt,toDomain,28,35,7,1,10,14,37,28,24,65,86.52225,298.022563,10.0,2980.225625,165.56809,0.099341
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/file/repository/JpaFileRepository.kt,save,13,15,2,1,6,8,15,11,14,26,39.509775,98.991228,4.125,408.338815,22.68549,0.032997
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/file/repository/JpaFileRepository.kt,findById,15,17,2,1,7,10,17,12,17,29,52.870765,118.536422,4.2,497.852974,27.658499,0.039512
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/file/repository/JpaFileRepository.kt,findByFilePath,17,20,3,1,7,7,13,9,14,22,39.302969,83.761808,4.5,376.928137,20.940452,0.027921
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/file/repository/JpaFileRepository.kt,findAllByVersionId,20,24,4,1,14,19,30,22,33,52,134.013592,262.308494,8.105263,2126.079374,118.115521,0.087436
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/file/repository/JpaFileRepository.kt,incrementDownloads,24,26,2,1,6,6,9,8,12,17,31.01955,60.944363,4.0,243.77745,13.543192,0.020315
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/file/repository/JpaFileRepository.kt,deleteById,26,27,2,1,6,5,9,7,11,16,27.119415,55.350906,4.2,232.473805,12.915211,0.01845
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/game/repository/GameEntity.kt,toDomain,28,40,12,1,10,18,52,35,28,87,108.277931,418.239878,9.722222,4066.221038,225.901169,0.139413
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/game/repository/JpaGameRepository.kt,findById,15,17,2,1,7,9,14,10,16,24,48.180809,96.0,3.888889,373.333333,20.740741,0.032
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/game/repository/JpaGameRepository.kt,findAll,17,20,3,1,10,10,17,12,20,29,66.438562,125.335915,6.0,752.015489,41.778638,0.041779
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/game/repository/JpaGameRepository.kt,findAll,20,26,6,1,11,13,21,15,24,36,86.159464,165.05865,6.346154,1047.487587,58.193755,0.05502
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/game/repository/JpaGameRepository.kt,existsByIdIgnoreCase,26,29,3,1,6,7,10,9,13,19,35.161259,70.308355,3.857143,271.189368,15.066076,0.023436
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/game/repository/JpaGameRepository.kt,save,29,32,3,1,8,8,17,12,16,29,48.0,116.0,6.0,696.0,38.666667,0.038667
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/game/repository/JpaGameRepository.kt,deleteById,32,33,2,1,6,5,9,7,11,16,27.119415,55.350906,4.2,232.473805,12.915211,0.01845
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/mod/repository/JpaModRepository.kt,findById,18,23,5,2,11,15,27,19,26,46,96.657107,216.220227,6.966667,1506.334248,83.685236,0.072073
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/mod/repository/JpaModRepository.kt,deleteById,23,25,2,1,6,6,9,8,12,17,31.01955,60.944363,4.0,243.77745,13.543192,0.020315
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/mod/repository/JpaModRepository.kt,save,25,27,2,1,6,8,15,11,14,26,39.509775,98.991228,4.125,408.338815,22.68549,0.032997
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/mod/repository/JpaModRepository.kt,findAll,27,32,5,2,12,15,29,20,27,49,101.622909,232.989488,8.0,1863.915901,103.550883,0.077663
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/mod/repository/JpaModRepository.kt,findAll,32,42,10,2,12,18,34,24,30,58,118.0782,284.599655,8.0,2276.797236,126.488735,0.094867
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/mod/repository/JpaModRepository.kt,findAllByUser,42,52,10,2,12,19,36,26,31,62,123.730173,307.160171,8.210526,2521.946669,140.108148,0.102387
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/mod/repository/JpaModRepository.kt,findModsInCollection,52,62,10,2,12,19,36,26,31,62,123.730173,307.160171,8.210526,2521.946669,140.108148,0.102387
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/mod/repository/JpaModRepository.kt,existsById,62,63,2,1,6,6,10,8,12,18,31.01955,64.529325,4.0,258.1173,14.33985,0.02151
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/mod/repository/ModEntity.kt,toDomain,37,62,25,1,10,26,85,59,36,144,155.430714,744.4692,11.346154,8446.862079,469.270116,0.248156
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/S3ObjectStorage.kt,initBuckets,21,24,4,1,4,4,8,5,8,13,16.0,39.0,2.5,97.5,5.416667,0.013
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/S3ObjectStorage.kt,checkBucketExistence,26,52,25,3,13,26,90,49,39,139,170.317149,734.670908,12.25,8999.718628,499.984368,0.24489
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/S3ObjectStorage.kt,(anonymous),62,78,16,3,12,20,41,25,32,66,129.458112,330.0,7.5,2475.0,137.5,0.11
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/S3ObjectStorage.kt,removeFileFromBucket,81,88,8,1,7,10,24,14,17,38,52.870765,155.323588,4.9,761.085581,42.282532,0.051775
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/S3ObjectStorage.kt,upload,90,93,3,1,6,10,16,14,16,30,48.729056,120.0,4.2,504.0,28.0,0.04
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/S3ObjectStorage.kt,remove,93,95,3,1,6,7,12,9,13,21,35.161259,77.709234,3.857143,299.735617,16.651979,0.025903
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/S3ObjectStorage.kt,downloadVersionFile,97,100,3,1,6,13,21,14,19,35,63.615491,148.677463,3.230769,480.342573,26.685698,0.049559
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/S3ObjectStorage.kt,bucketName,100,105,6,2,9,8,15,11,17,26,52.529325,106.274034,6.1875,657.570585,36.531699,0.035425
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/StorageCleanupProcessor.kt,scheduledCleanup,24,26,3,2,6,4,10,4,10,14,23.509775,46.506993,3.0,139.52098,7.751166,0.015502
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/StorageCleanupProcessor.kt,runBatch,28,51,22,5,15,23,88,52,38,140,162.645284,734.709852,16.956522,12458.123575,692.117976,0.244903
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/StorageOperationRepository.kt,registerUpload,30,47,16,1,11,17,30,22,28,52,107.540616,249.982456,7.117647,1779.286892,98.849272,0.083327
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/StorageOperationRepository.kt,lockUpload,47,52,6,1,9,10,18,12,19,30,61.748606,127.437825,5.4,688.164257,38.231348,0.042479
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/StorageOperationRepository.kt,completeUpload,54,56,3,1,7,6,9,7,13,16,35.161259,59.207035,4.083333,241.762062,13.431226,0.019736
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/StorageOperationRepository.kt,enqueueDeletion,59,69,11,1,7,12,20,14,19,34,62.671034,144.429535,4.083333,589.753936,32.764108,0.048143
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/StorageOperationRepository.kt,nextTask,72,107,35,1,13,34,63,42,47,105,221.079453,583.231829,8.029412,4683.008513,260.16714,0.194411
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/StorageOperationRepository.kt,isReferenced,107,126,19,2,14,15,41,26,29,67,111.906328,325.484727,12.133333,3949.214684,219.400816,0.108495
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/StorageOperationRepository.kt,retryLater,126,141,16,1,11,25,36,31,36,67,154.150153,346.384975,6.82,2362.34553,131.241418,0.115462
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/TransactionalStorageService.kt,uploadImage,15,19,4,1,12,15,24,18,27,42,101.622909,199.705275,7.2,1437.877981,79.88211,0.066568
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/TransactionalStorageService.kt,uploadVersionFile,19,22,3,1,7,9,13,12,16,25,48.180809,100.0,4.666667,466.666667,25.925926,0.033333
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/TransactionalStorageService.kt,upload,22,30,8,1,11,16,37,31,27,68,102.053748,323.33235,10.65625,3445.510356,191.417242,0.107777
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/TransactionalStorageService.kt,removeVersionFile,33,35,3,1,7,7,10,8,14,18,39.302969,68.532389,4.0,274.129554,15.22942,0.022844
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/TransactionalStorageService.kt,removeImage,38,40,3,1,7,7,10,8,14,18,39.302969,68.532389,4.0,274.129554,15.22942,0.022844
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/TransactionalStorageService.kt,downloadVersionFile,42,44,3,1,6,5,9,7,11,16,27.119415,55.350906,4.2,232.473805,12.915211,0.01845
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/user/repository/JpaUserRepository.kt,existsByUsername,14,17,3,1,6,8,10,9,14,19,39.509775,72.339744,3.375,244.146634,13.563702,0.024113
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/user/repository/JpaUserRepository.kt,existsByEmail,17,19,2,1,6,7,9,8,13,17,35.161259,62.907475,3.428571,215.682772,11.982376,0.020969
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/user/repository/JpaUserRepository.kt,findByUsername,19,22,3,1,7,9,14,10,16,24,48.180809,96.0,3.888889,373.333333,20.740741,0.032
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/user/repository/JpaUserRepository.kt,findAll,22,25,3,1,10,10,17,12,20,29,66.438562,125.335915,6.0,752.015489,41.778638,0.041779
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/user/repository/JpaUserRepository.kt,findAll,25,31,6,1,11,13,21,15,24,36,86.159464,165.05865,6.346154,1047.487587,58.193755,0.05502
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/user/repository/JpaUserRepository.kt,save,31,39,9,1,9,14,40,24,23,64,81.832294,289.507965,7.714286,2233.34716,124.074842,0.096503
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/user/repository/UserEntity.kt,normalize,37,40,4,1,6,5,18,9,11,27,27.119415,93.404654,5.4,504.38513,28.021396,0.031135
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/user/repository/UserEntity.kt,toDomain,42,63,21,1,10,20,58,41,30,99,119.657843,485.782169,10.25,4979.267232,276.625957,0.161927
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/version/repository/JpaVersionRepository.kt,save,17,20,3,1,6,8,15,11,14,26,39.509775,98.991228,4.125,408.338815,22.68549,0.032997
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/version/repository/JpaVersionRepository.kt,findVersionById,20,23,3,1,7,9,14,10,16,24,48.180809,96.0,3.888889,373.333333,20.740741,0.032
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/version/repository/JpaVersionRepository.kt,findVersionsByModId,23,28,5,1,11,14,22,16,25,38,91.356717,176.466535,6.285714,1109.218221,61.623235,0.058822
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/version/repository/JpaVersionRepository.kt,findVersionsByModIdAndStatus,28,37,9,1,11,16,25,19,27,44,102.053748,209.21505,6.53125,1366.435796,75.9131,0.069738
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/version/repository/JpaVersionRepository.kt,delete,37,38,2,1,6,6,9,7,12,16,31.01955,57.3594,3.5,200.7579,11.153217,0.01912
+layers/data-access/src/main/kotlin/git/walhay/modweave/api/version/repository/VersionEntity.kt,toDomain,49,70,21,1,10,21,61,43,31,104,125.457947,515.236416,10.238095,5275.0395,293.05775,0.171745
+layers/data-access/src/main/kotlin/git/walhay/modweave/config/DataConfiguration.kt,minioClient,20,33,14,1,7,22,50,32,29,82,117.75898,398.354442,5.090909,2027.986248,112.665903,0.132785
+layers/ui/src/main/kotlin/git/walhay/modweave/api/auth/http/AuthController.kt,preventCaching,29,31,3,1,7,9,12,10,16,22,48.180809,88.0,3.888889,342.222222,19.012346,0.029333
+layers/ui/src/main/kotlin/git/walhay/modweave/api/auth/http/AuthController.kt,login,35,45,10,1,8,17,27,23,25,50,93.486868,232.192809,5.411765,1256.572851,69.809603,0.077398
+layers/ui/src/main/kotlin/git/walhay/modweave/api/auth/http/AuthController.kt,captcha,45,52,7,1,8,15,23,19,23,42,82.603359,189.989602,5.066667,962.613984,53.478555,0.06333
+layers/ui/src/main/kotlin/git/walhay/modweave/api/auth/http/AuthController.kt,verify,52,60,9,1,11,19,31,25,30,56,118.764371,274.785873,7.236842,1988.581978,110.476777,0.091595
+layers/ui/src/main/kotlin/git/walhay/modweave/api/auth/http/AuthController.kt,recovery,64,73,9,1,8,20,29,24,28,53,110.438562,254.789811,4.8,1222.991092,67.94395,0.08493
+layers/ui/src/main/kotlin/git/walhay/modweave/api/auth/http/AuthController.kt,recover,73,76,4,1,8,13,21,18,21,39,72.105716,171.300379,5.538462,948.740563,52.707809,0.0571
+layers/ui/src/main/kotlin/git/walhay/modweave/api/auth/http/AuthController.kt,changePassword,80,98,19,3,14,41,76,57,55,133,272.962601,768.920842,9.731707,7482.912583,415.717366,0.256307
+layers/ui/src/main/kotlin/git/walhay/modweave/api/auth/http/AuthController.kt,me,101,109,8,2,12,17,24,18,29,42,112.506418,204.035202,6.352941,1296.223635,72.012424,0.068012
+layers/ui/src/main/kotlin/git/walhay/modweave/api/auth/http/AuthController.kt,refresh,109,113,4,1,10,13,20,16,23,36,81.324997,162.84823,6.153846,1002.142956,55.674609,0.054283
+layers/ui/src/main/kotlin/git/walhay/modweave/api/auth/http/AuthController.kt,tokenUser,113,126,13,5,15,21,67,38,36,105,150.842025,542.842125,13.571429,7367.143127,409.285729,0.180947
+layers/ui/src/main/kotlin/git/walhay/modweave/api/auth/http/AuthController.kt,createTokenResponse,126,128,3,1,7,7,15,11,14,26,39.302969,98.991228,5.5,544.451754,30.24732,0.032997
+layers/ui/src/main/kotlin/git/walhay/modweave/api/category/CategoryExceptionHandler.kt,categoryNotFoundHandler,18,21,4,1,6,7,11,9,13,20,35.161259,74.008794,3.857143,285.462493,15.859027,0.02467
+layers/ui/src/main/kotlin/git/walhay/modweave/api/category/CategoryExceptionHandler.kt,categoryExistsHandler,25,28,4,1,6,7,11,9,13,20,35.161259,74.008794,3.857143,285.462493,15.859027,0.02467
+layers/ui/src/main/kotlin/git/walhay/modweave/api/category/http/CategoryController.kt,getCategories,20,23,4,1,9,10,20,12,19,32,61.748606,135.93368,5.4,734.041874,40.780104,0.045311
+layers/ui/src/main/kotlin/git/walhay/modweave/api/category/http/CategoryController.kt,uploadCategory,27,34,8,1,9,14,25,17,23,42,81.832294,189.989602,5.464286,1038.157469,57.675415,0.06333
+layers/ui/src/main/kotlin/git/walhay/modweave/api/category/http/CategoryController.kt,deleteCategory,37,42,6,1,8,10,16,12,18,28,57.219281,116.7579,4.8,560.43792,31.13544,0.038919
+layers/ui/src/main/kotlin/git/walhay/modweave/api/category/http/CategoryController.kt,updateCategory,45,52,8,1,9,14,25,17,23,42,81.832294,189.989602,5.464286,1038.157469,57.675415,0.06333
+layers/ui/src/main/kotlin/git/walhay/modweave/api/category/http/dto/CategoryResponseDto.kt,fromCategory,10,15,6,1,7,7,15,12,14,27,39.302969,102.798583,6.0,616.791497,34.266194,0.034266
+layers/ui/src/main/kotlin/git/walhay/modweave/api/category/http/dto/CategoryUpdateDto.kt,toCategoryUpdateCommand,11,13,3,1,7,6,13,7,13,20,35.161259,74.008794,4.083333,302.202577,16.789032,0.02467
+layers/ui/src/main/kotlin/git/walhay/modweave/api/category/http/dto/CategoryUploadDto.kt,toCategoryCreateCommand,11,13,3,1,7,6,13,7,13,20,35.161259,74.008794,4.083333,302.202577,16.789032,0.02467
+layers/ui/src/main/kotlin/git/walhay/modweave/api/collection/http/CollectionController.kt,getCollection,34,41,8,1,9,14,23,16,23,39,81.832294,176.418916,5.142857,907.297284,50.405405,0.058806
+layers/ui/src/main/kotlin/git/walhay/modweave/api/collection/http/CollectionController.kt,getModsInCollection,44,54,11,1,14,26,48,35,40,83,175.514402,441.720032,9.423077,4162.361839,231.242324,0.14724
+layers/ui/src/main/kotlin/git/walhay/modweave/api/collection/http/CollectionController.kt,createCollection,57,66,10,1,11,20,35,25,31,60,124.49231,297.251779,6.875,2043.605978,113.533665,0.099084
+layers/ui/src/main/kotlin/git/walhay/modweave/api/collection/http/CollectionController.kt,addModToCollection,69,80,12,1,11,29,49,37,40,86,178.935197,457.685816,7.017241,3211.691848,178.427325,0.152562
+layers/ui/src/main/kotlin/git/walhay/modweave/api/collection/http/CollectionController.kt,deleteCollection,83,90,8,1,10,15,25,19,25,44,91.82264,204.329672,6.333333,1294.087925,71.893774,0.06811
+layers/ui/src/main/kotlin/git/walhay/modweave/api/collection/http/CollectionController.kt,deleteModFromCollection,93,102,10,1,11,18,32,24,29,56,113.112398,272.046936,7.333333,1995.010862,110.833937,0.090682
+layers/ui/src/main/kotlin/git/walhay/modweave/api/collection/http/CollectionController.kt,requireUsername,104,106,3,2,9,9,12,9,18,21,57.05865,87.568425,4.5,394.057913,21.892106,0.029189
+layers/ui/src/main/kotlin/git/walhay/modweave/api/collection/http/dto/CollectionCreateDto.kt,toCollectionCreateCommand,10,12,3,1,6,4,8,5,10,13,23.509775,43.185065,3.75,161.943995,8.996889,0.014395
+layers/ui/src/main/kotlin/git/walhay/modweave/api/collection/http/dto/CollectionResponseDto.kt,fromCollection,12,18,7,1,7,8,18,15,15,33,43.651484,128.92739,6.5625,846.085995,47.004777,0.042976
+layers/ui/src/main/kotlin/git/walhay/modweave/api/comment/http/CommentController.kt,createComment,26,37,12,1,11,21,36,26,32,62,130.292414,310.0,6.809524,2110.952381,117.275132,0.103333
+layers/ui/src/main/kotlin/git/walhay/modweave/api/comment/http/CommentController.kt,deleteComment,40,47,8,1,10,16,26,20,26,46,97.219281,216.220227,6.25,1351.376419,75.076468,0.072073
+layers/ui/src/main/kotlin/git/walhay/modweave/api/comment/http/CommentController.kt,requireUser,49,51,3,2,8,7,11,8,15,19,43.651484,74.230921,4.571429,339.341355,18.852297,0.024744
+layers/ui/src/main/kotlin/git/walhay/modweave/api/comment/http/dto/CommentCreateDto.kt,toCommentCreateCommand,11,12,2,1,6,5,10,6,11,16,27.119415,55.350906,3.6,199.263261,11.070181,0.01845
+layers/ui/src/main/kotlin/git/walhay/modweave/api/comment/http/dto/CommentResponseDto.kt,fromComment,14,21,8,1,7,9,22,19,16,41,48.180809,164.0,7.388889,1211.777778,67.320988,0.054667
+layers/ui/src/main/kotlin/git/walhay/modweave/api/common/http/GlobalExceptionHandler.kt,invalidFields,17,21,4,1,10,13,20,14,23,34,81.324997,153.801107,5.384615,828.159804,46.008878,0.051267
+layers/ui/src/main/kotlin/git/walhay/modweave/api/common/http/GlobalExceptionHandler.kt,authenticationFailure,21,32,12,1,12,30,58,47,42,105,190.226268,566.193329,9.4,5322.217296,295.678739,0.188731
+layers/ui/src/main/kotlin/git/walhay/modweave/api/common/http/GlobalExceptionHandler.kt,accessDenied,35,39,4,1,10,8,15,9,18,24,57.219281,100.0782,5.625,562.939875,31.274438,0.033359
+layers/ui/src/main/kotlin/git/walhay/modweave/api/common/http/GlobalExceptionHandler.kt,authenticationFailed,39,43,4,1,10,8,15,9,18,24,57.219281,100.0782,5.625,562.939875,31.274438,0.033359
+layers/ui/src/main/kotlin/git/walhay/modweave/api/common/http/GlobalExceptionHandler.kt,invalidArgument,43,47,4,2,11,12,21,14,23,35,81.073298,158.324668,6.416667,1015.916623,56.439812,0.052775
+layers/ui/src/main/kotlin/git/walhay/modweave/api/common/http/GlobalExceptionHandler.kt,notFound,47,51,4,1,10,8,15,9,18,24,57.219281,100.0782,5.625,562.939875,31.274438,0.033359
+layers/ui/src/main/kotlin/git/walhay/modweave/api/common/http/GlobalExceptionHandler.kt,conflict,51,53,3,1,7,6,10,7,13,17,35.161259,62.907475,4.083333,256.87219,14.270677,0.020969
+layers/ui/src/main/kotlin/git/walhay/modweave/api/game/GameExceptionHandler.kt,gameExistsHandler,18,21,4,1,6,7,11,9,13,20,35.161259,74.008794,3.857143,285.462493,15.859027,0.02467
+layers/ui/src/main/kotlin/git/walhay/modweave/api/game/GameExceptionHandler.kt,gameNotFoundHandler,25,28,4,1,6,7,11,9,13,20,35.161259,74.008794,3.857143,285.462493,15.859027,0.02467
+layers/ui/src/main/kotlin/git/walhay/modweave/api/game/http/GameController.kt,getGames,25,35,11,1,14,26,49,36,40,85,175.514402,452.363888,9.692308,4384.449992,243.580555,0.150788
+layers/ui/src/main/kotlin/git/walhay/modweave/api/game/http/GameController.kt,getGame,38,43,6,1,9,14,23,16,23,39,81.832294,176.418916,5.142857,907.297284,50.405405,0.058806
+layers/ui/src/main/kotlin/git/walhay/modweave/api/game/http/GameController.kt,addGame,47,52,6,1,9,15,25,17,24,42,87.132684,192.568425,5.1,982.098968,54.561054,0.064189
+layers/ui/src/main/kotlin/git/walhay/modweave/api/game/http/GameController.kt,deleteGame,56,59,4,1,7,9,14,11,16,25,48.180809,100.0,4.277778,427.777778,23.765432,0.033333
+layers/ui/src/main/kotlin/git/walhay/modweave/api/game/http/dto/GameResponseDto.kt,fromGame,12,19,8,1,7,9,21,18,16,39,48.180809,156.0,7.0,1092.0,60.666667,0.052
+layers/ui/src/main/kotlin/git/walhay/modweave/api/game/http/dto/GameUploadDto.kt,toGameCreateCommand,16,19,4,1,6,8,18,12,14,30,39.509775,114.220648,4.5,513.992914,28.555162,0.038074
+layers/ui/src/main/kotlin/git/walhay/modweave/api/mod/ModExceptionHandler.kt,modNotFoundHandler,19,22,4,1,6,7,11,9,13,20,35.161259,74.008794,3.857143,285.462493,15.859027,0.02467
+layers/ui/src/main/kotlin/git/walhay/modweave/api/mod/ModExceptionHandler.kt,modExistsHandler,26,29,4,1,6,7,11,9,13,20,35.161259,74.008794,3.857143,285.462493,15.859027,0.02467
+layers/ui/src/main/kotlin/git/walhay/modweave/api/mod/ModExceptionHandler.kt,modCreationFailedHandler,33,36,4,1,6,7,11,9,13,20,35.161259,74.008794,3.857143,285.462493,15.859027,0.02467
+layers/ui/src/main/kotlin/git/walhay/modweave/api/mod/http/ModController.kt,getMod,34,39,6,1,9,14,23,16,23,39,81.832294,176.418916,5.142857,907.297284,50.405405,0.058806
+layers/ui/src/main/kotlin/git/walhay/modweave/api/mod/http/ModController.kt,getMods,42,50,9,1,14,26,49,36,40,85,175.514402,452.363888,9.692308,4384.449992,243.580555,0.150788
+layers/ui/src/main/kotlin/git/walhay/modweave/api/mod/http/ModController.kt,getModVersions,53,65,13,1,14,37,65,49,51,114,246.052743,646.656489,9.27027,5994.680425,333.037801,0.215552
+layers/ui/src/main/kotlin/git/walhay/modweave/api/mod/http/ModController.kt,uploadMod,69,80,12,1,11,21,36,26,32,62,130.292414,310.0,6.809524,2110.952381,117.275132,0.103333
+layers/ui/src/main/kotlin/git/walhay/modweave/api/mod/http/ModController.kt,deleteMod,83,90,8,1,10,16,26,20,26,46,97.219281,216.220227,6.25,1351.376419,75.076468,0.072073
+layers/ui/src/main/kotlin/git/walhay/modweave/api/mod/http/ModController.kt,requireUser,92,94,3,2,8,7,11,8,15,19,43.651484,74.230921,4.571429,339.341355,18.852297,0.024744
+layers/ui/src/main/kotlin/git/walhay/modweave/api/mod/http/dto/ModResponseDto.kt,fromMod,17,28,12,1,8,17,44,36,25,80,93.486868,371.508495,8.470588,3146.895489,174.827527,0.123836
+layers/ui/src/main/kotlin/git/walhay/modweave/api/mod/http/dto/ModUploadDto.kt,toModCreateCommand,24,35,12,1,7,17,37,25,24,62,89.138353,284.267675,5.147059,1463.142445,81.285691,0.094756
+layers/ui/src/main/kotlin/git/walhay/modweave/api/user/UserExceptionHandler.kt,userEmailExistsHandler,19,22,4,1,6,7,11,9,13,20,35.161259,74.008794,3.857143,285.462493,15.859027,0.02467
+layers/ui/src/main/kotlin/git/walhay/modweave/api/user/UserExceptionHandler.kt,userLoginExistsHandler,26,29,4,1,6,7,11,9,13,20,35.161259,74.008794,3.857143,285.462493,15.859027,0.02467
+layers/ui/src/main/kotlin/git/walhay/modweave/api/user/UserExceptionHandler.kt,userNotFoundHandler,33,36,4,1,6,7,11,9,13,20,35.161259,74.008794,3.857143,285.462493,15.859027,0.02467
+layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/UserController.kt,getUsers,33,43,11,1,14,26,49,36,40,85,175.514402,452.363888,9.692308,4384.449992,243.580555,0.150788
+layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/UserController.kt,getUser,46,51,6,1,9,14,23,16,23,39,81.832294,176.418916,5.142857,907.297284,50.405405,0.058806
+layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/UserController.kt,getUserMods,54,64,11,1,14,26,48,35,40,83,175.514402,441.720032,9.423077,4162.361839,231.242324,0.14724
+layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/UserController.kt,getUserCollections,67,77,11,1,14,26,48,35,40,83,175.514402,441.720032,9.423077,4162.361839,231.242324,0.14724
+layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/UserController.kt,createUser,80,85,6,1,9,14,25,17,23,42,81.832294,189.989602,5.464286,1038.157469,57.675415,0.06333
+layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/UserController.kt,updateUser,88,97,10,1,11,20,35,25,31,60,124.49231,297.251779,6.875,2043.605978,113.533665,0.099084
+layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/UserController.kt,requireUsername,99,101,3,2,9,9,12,9,18,21,57.05865,87.568425,4.5,394.057913,21.892106,0.029189
+layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/dto/UserCreateDto.kt,get,20,21,2,1,5,3,5,3,8,8,16.364528,24.0,2.5,60.0,3.333333,0.008
+layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/dto/UserCreateDto.kt,get,22,24,2,1,6,6,10,6,12,16,31.01955,57.3594,3.0,172.0782,9.5599,0.01912
+layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/dto/UserCreateDto.kt,toUserCreateCommand,24,27,4,1,7,9,27,13,16,40,48.180809,160.0,5.055556,808.888889,44.938272,0.053333
+layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/dto/UserResponseDto.kt,fromUser,12,18,7,1,7,8,18,15,15,33,43.651484,128.92739,6.5625,846.085995,47.004777,0.042976
+layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/dto/UserUpdateDto.kt,get,14,15,2,1,5,3,5,3,8,8,16.364528,24.0,2.5,60.0,3.333333,0.008
+layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/dto/UserUpdateDto.kt,get,16,19,3,1,7,6,10,6,13,16,35.161259,59.207035,3.5,207.224624,11.512479,0.019736
+layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/dto/UserUpdateDto.kt,get,20,23,3,3,8,8,14,10,16,24,48.0,96.0,5.0,480.0,26.666667,0.032
+layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/dto/UserUpdateDto.kt,get,24,26,2,2,8,7,12,8,15,20,43.651484,78.137812,4.571429,357.201426,19.844524,0.026046
+layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/dto/UserUpdateDto.kt,toUserUpdateCommand,26,28,3,1,8,7,19,9,15,28,43.651484,109.392937,5.142857,562.592246,31.255125,0.036464
+layers/ui/src/main/kotlin/git/walhay/modweave/api/version/VersionExceptionHandler.kt,versionNotFoundHandler,18,21,4,1,6,7,11,9,13,20,35.161259,74.008794,3.857143,285.462493,15.859027,0.02467
+layers/ui/src/main/kotlin/git/walhay/modweave/api/version/VersionExceptionHandler.kt,versionExistsHandler,25,28,4,1,6,7,11,9,13,20,35.161259,74.008794,3.857143,285.462493,15.859027,0.02467
+layers/ui/src/main/kotlin/git/walhay/modweave/api/version/http/VersionController.kt,uploadModVersion,30,38,9,1,9,19,31,22,28,53,109.239948,254.789811,5.210526,1327.589015,73.754945,0.08493
+layers/ui/src/main/kotlin/git/walhay/modweave/api/version/http/VersionController.kt,changeVersionStatus,41,52,12,1,11,26,44,34,37,78,160.26518,406.337363,7.192308,2922.503338,162.361297,0.135446
+layers/ui/src/main/kotlin/git/walhay/modweave/api/version/http/VersionController.kt,deleteVersion,55,61,7,1,8,13,21,16,21,37,72.105716,162.515745,4.923077,800.077512,44.448751,0.054172
+layers/ui/src/main/kotlin/git/walhay/modweave/api/version/http/VersionController.kt,requireUser,63,65,3,2,8,7,11,8,15,19,43.651484,74.230921,4.571429,339.341355,18.852297,0.024744
+layers/ui/src/main/kotlin/git/walhay/modweave/api/version/http/dto/VersionResponseDto.kt,fromVersion,17,26,10,1,8,18,44,38,26,82,99.05865,385.436057,8.444444,3254.793369,180.821854,0.128479
+layers/ui/src/main/kotlin/git/walhay/modweave/api/version/http/dto/VersionUploadDto.kt,toVersionCreateCommand,13,14,2,1,6,5,9,6,11,15,27.119415,51.891474,3.6,186.809307,10.378295,0.017297
+layers/ui/src/main/kotlin/git/walhay/modweave/config/JwtAuthenticationFilter.kt,doFilterInternal,23,66,40,7,17,46,139,86,63,225,323.570718,1344.887983,15.891304,21372.024248,1187.33468,0.448296
+layers/ui/src/main/kotlin/git/walhay/modweave/config/JwtService.kt,generateAccessToken,18,21,3,1,7,8,11,9,15,20,43.651484,78.137812,3.9375,307.667634,17.092646,0.026046
+layers/ui/src/main/kotlin/git/walhay/modweave/config/JwtService.kt,generateRefreshToken,21,24,3,1,7,8,11,9,15,20,43.651484,78.137812,3.9375,307.667634,17.092646,0.026046
+layers/ui/src/main/kotlin/git/walhay/modweave/config/JwtService.kt,extractUsername,24,26,2,1,6,5,9,7,11,16,27.119415,55.350906,4.2,232.473805,12.915211,0.01845
+layers/ui/src/main/kotlin/git/walhay/modweave/config/JwtService.kt,extractRoles,26,29,3,2,16,10,26,13,26,39,97.219281,183.317149,10.4,1906.49835,105.916575,0.061106
+layers/ui/src/main/kotlin/git/walhay/modweave/config/JwtService.kt,isAccessTokenValid,29,34,5,1,6,8,13,10,14,23,39.509775,87.569163,3.75,328.384362,18.243576,0.02919
+layers/ui/src/main/kotlin/git/walhay/modweave/config/JwtService.kt,isRefreshTokenValid,34,39,5,1,6,9,13,11,15,24,44.0391,93.765374,3.666667,343.806372,19.100354,0.031255
+layers/ui/src/main/kotlin/git/walhay/modweave/config/JwtService.kt,generateToken,39,56,18,2,13,37,76,52,50,128,240.855491,722.413592,9.135135,6599.345789,366.630322,0.240805
+layers/ui/src/main/kotlin/git/walhay/modweave/config/JwtService.kt,isTokenValid,58,74,17,10,18,26,58,41,44,99,197.270083,540.48373,14.192308,7670.711402,426.150633,0.180161
+layers/ui/src/main/kotlin/git/walhay/modweave/config/JwtService.kt,parseClaims,76,83,8,1,6,14,23,15,20,38,68.812744,164.233268,3.214286,527.892646,29.327369,0.054744
+layers/ui/src/main/kotlin/git/walhay/modweave/config/RequestLoggingConfiguration.kt,addInterceptors,12,14,3,1,6,7,11,8,13,19,35.161259,70.308355,3.428571,241.057216,13.392068,0.023436
+layers/ui/src/main/kotlin/git/walhay/modweave/config/SecurityConfiguration.kt,jwtFilterRegistration,30,38,7,1,12,13,26,15,25,41,91.125266,190.398104,6.923077,1318.140718,73.23004,0.063466
+layers/ui/src/main/kotlin/git/walhay/modweave/config/SecurityConfiguration.kt,authenticationManager,38,41,4,1,7,7,11,9,14,20,39.302969,76.147098,4.5,342.661943,19.036775,0.025382
+layers/ui/src/main/kotlin/git/walhay/modweave/config/SecurityConfiguration.kt,(anonymous),51,62,12,1,6,16,31,28,22,59,79.509775,263.106465,5.25,1381.308944,76.739386,0.087702
+layers/ui/src/main/kotlin/git/walhay/modweave/config/UserDetailsConfiguration.kt,userDetailsService,12,16,5,2,10,8,17,10,18,27,57.219281,112.587975,6.25,703.674844,39.093047,0.037529
+layers/ui/src/main/kotlin/git/walhay/modweave/config/WebConfiguration.kt,configureApiVersioning,16,19,4,1,6,11,17,13,17,30,53.563523,122.623885,3.545455,434.757411,24.15319,0.040875
+layers/ui/src/main/kotlin/git/walhay/modweave/config/WebConfiguration.kt,configurePathMatch,21,26,6,1,9,13,21,16,22,37,76.635041,164.99897,5.538462,913.840449,50.768914,0.055
+layers/ui/src/main/kotlin/git/walhay/modweave/config/interceptor/UserActionLoggingInterceptor.kt,preHandle,19,26,8,1,8,13,19,14,21,33,72.105716,144.946475,4.307692,624.384815,34.688045,0.048315
+layers/ui/src/main/kotlin/git/walhay/modweave/config/interceptor/UserActionLoggingInterceptor.kt,afterCompletion,28,45,18,3,13,29,41,35,42,76,188.987165,409.816124,7.844828,3214.936836,178.607602,0.136605
+layers/ui/src/main/kotlin/git/walhay/modweave/util/ImageExtensionValidator.kt,isValid,13,21,9,5,16,18,42,27,34,69,139.05865,351.034936,12.0,4212.419233,234.023291,0.117012
+layers/ui/src/main/kotlin/git/walhay/modweave/util/ImageExtensionValidator.kt,(anonymous),25,32,8,4,14,14,36,24,28,60,106.605938,288.441295,12.0,3461.295544,192.294197,0.096147
+layers/ui/src/main/kotlin/git/walhay/modweave/util/ImageExtensionValidator.kt,(anonymous),24,35,5,1,7,7,13,7,14,20,39.302969,76.147098,3.5,266.514845,14.80638,0.025382
+layers/ui/src/main/kotlin/git/walhay/modweave/util/ImageExtensionValidator.kt,readImage,23,37,4,1,9,9,14,10,18,24,57.05865,100.0782,5.0,500.391,27.7995,0.033359
+layers/ui/src/main/kotlin/git/walhay/modweave/util/ImageExtensionValidator.kt,matchesFormat,39,42,4,2,14,13,25,18,27,43,101.408685,204.460163,9.692308,1981.690807,110.093934,0.068153
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,(anonymous),60,91,29,6,17,54,160,106,71,266,380.250793,1635.832734,16.685185,27294.172095,1516.342894,0.545278
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,code,93,112,20,5,18,38,88,53,56,141,274.479896,818.837044,12.552632,10278.559737,571.031096,0.272946
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,release,114,132,19,3,14,42,75,51,56,126,279.780301,731.72672,8.5,6219.677122,345.537618,0.243909
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,smtpFailureMessage,134,151,18,2,16,34,71,49,50,120,236.973737,677.262743,11.529412,7808.441034,433.80228,0.225754
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,validateEmail,153,168,16,3,16,35,73,46,51,119,243.524906,675.018616,10.514286,7097.338588,394.296588,0.225006
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,releasePendingMessages,170,186,17,3,16,32,73,46,48,119,224.0,664.610538,11.5,7643.021182,424.612288,0.221537
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,verify,188,191,3,1,6,11,13,15,17,28,53.563523,114.44896,4.090909,468.200289,26.011127,0.03815
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,recover,191,196,5,1,6,13,12,16,19,28,63.615491,118.94197,3.692308,439.170352,24.398353,0.039647
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,change,196,203,7,1,7,13,17,17,20,34,67.757201,146.945555,4.576923,672.558503,37.364361,0.048982
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,register,203,219,17,3,11,33,47,42,44,89,204.518754,485.889414,7.0,3401.225898,188.956994,0.161963
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,cleanup,222,258,37,3,12,29,85,51,41,136,183.900999,728.627073,10.551724,7688.27187,427.126215,0.242876
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,login,261,265,5,2,11,18,29,19,29,48,113.112398,233.183088,5.805556,1353.757371,75.208743,0.077728
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,secondFactor,268,275,8,1,8,15,39,22,23,61,82.603359,275.937279,5.866667,1618.832039,89.935113,0.091979
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,anonymousDenied,278,280,3,1,7,8,14,8,15,22,43.651484,85.951593,3.5,300.830576,16.71281,0.028651
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,confirm,283,289,7,2,11,14,35,17,25,52,91.356717,241.480522,6.678571,1612.744914,89.59694,0.080494
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,authenticated,292,302,11,1,10,27,73,47,37,120,161.601244,625.134404,8.703704,5440.984626,302.276924,0.208378
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,fullLogin,305,310,6,1,4,5,12,5,9,17,19.60964,53.888725,2.0,107.77745,5.987636,0.017963
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,replay,313,315,3,1,6,7,15,8,13,23,35.161259,85.110114,3.428571,291.806103,16.21145,0.02837
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,invalidPassword,318,320,3,1,7,12,14,13,19,27,62.671034,114.694043,3.791667,434.881579,24.160088,0.038231
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,unknownUser,323,328,6,1,7,12,17,13,19,30,62.671034,127.437825,3.791667,483.201755,26.844542,0.042479
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,denied,331,335,5,1,6,9,21,13,15,34,44.0391,132.83428,4.333333,575.615214,31.978623,0.044278
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,noEmail,338,340,3,1,8,7,14,7,15,21,43.651484,82.044703,4.0,328.17881,18.232156,0.027348
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,incorrectCode,343,345,3,1,6,5,8,5,11,13,27.119415,44.972611,3.0,134.917833,7.495435,0.014991
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,threePasswords,348,353,6,2,6,9,16,9,15,25,44.0391,97.672265,3.0,293.016795,16.278711,0.032557
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,twoPasswords,356,361,6,1,4,7,12,7,11,19,27.651484,65.729201,2.0,131.458402,7.303245,0.02191
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,threeCodes,364,369,6,2,6,8,16,8,14,24,39.509775,91.376518,3.0,274.129554,15.22942,0.030459
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,expireCode,372,376,5,1,6,7,11,7,13,18,35.161259,66.607915,3.0,199.823745,11.101319,0.022203
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,resend,379,383,5,1,5,5,9,5,10,14,23.219281,46.506993,2.5,116.267483,6.459305,0.015502
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,oldCode,386,388,3,1,6,5,10,6,11,16,27.119415,55.350906,3.6,199.263261,11.070181,0.01845
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,oldCodeAccepted,391,394,4,1,5,7,13,7,12,20,31.261125,71.69925,2.5,179.248125,9.958229,0.0239
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,recovery,397,402,6,1,9,16,23,17,25,40,92.529325,185.754248,4.78125,888.137496,49.340972,0.061918
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,recoveryAccepted,405,409,5,1,5,8,20,11,13,31,35.60964,114.713631,3.4375,394.328107,21.907117,0.038238
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,restore,412,415,4,2,8,9,15,9,17,24,52.529325,98.099108,4.0,392.396433,21.799802,0.0327
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,recovered,418,421,4,1,4,4,8,4,8,12,16.0,36.0,2.0,72.0,4.0,0.012
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,passwordHashed,424,433,10,1,13,17,33,23,30,56,117.592585,274.785873,8.794118,2416.499298,134.249961,0.091595
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,revoked,436,439,4,1,7,15,27,19,22,46,78.254843,205.133854,4.433333,909.426755,50.523709,0.068378
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,oldPassword,442,447,6,1,6,12,16,13,18,29,58.529325,120.927825,3.25,393.015431,21.834191,0.040309
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,recoveryReplay,450,452,3,1,6,6,12,6,12,18,31.01955,64.529325,3.0,193.587975,10.754888,0.02151
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,incorrectRecovery,455,457,3,1,5,4,7,4,9,11,19.60964,34.869175,2.5,87.172938,4.842941,0.011623
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,recoveryLimit,460,465,6,1,4,6,12,6,10,18,23.509775,59.794706,2.0,119.589411,6.643856,0.019932
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,unknownRecovery,468,470,3,1,7,10,16,10,17,26,52.870765,106.274034,3.5,371.959119,20.664395,0.035425
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,changePassword,473,477,5,1,6,7,11,9,13,20,35.161259,74.008794,3.857143,285.462493,15.859027,0.02467
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,wrongCurrent,480,482,3,1,6,5,10,5,11,15,27.119415,51.891474,3.0,155.674423,8.648579,0.017297
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,unchanged,485,493,9,1,8,11,18,11,19,29,62.053748,123.189898,4.0,492.759592,27.375533,0.041063
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,invalidNewQuoted,496,498,2,1,6,6,10,7,12,17,31.01955,60.944363,3.5,213.305269,11.850293,0.020315
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,shortNew,498,500,2,1,5,5,9,5,10,14,23.219281,46.506993,2.5,116.267483,6.459305,0.015502
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,sameNew,500,503,3,1,5,5,9,5,10,14,23.219281,46.506993,2.5,116.267483,6.459305,0.015502
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,longNew,503,505,2,1,4,4,6,4,8,10,16.0,30.0,2.0,60.0,3.333333,0.01
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,(anonymous),510,521,11,1,10,15,26,15,25,41,91.82264,190.398104,5.0,951.990519,52.888362,0.063466
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,profileBypass,524,526,3,1,6,10,12,10,16,22,48.729056,88.0,3.0,264.0,14.666667,0.029333
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,refreshAsAccess,529,531,3,1,7,10,16,10,17,26,52.870765,106.274034,3.5,371.959119,20.664395,0.035425
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,accessAsRefresh,534,536,3,1,6,10,15,10,16,25,48.729056,100.0,3.0,300.0,16.666667,0.033333
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,forged,539,541,3,1,8,11,17,11,19,28,62.053748,118.94197,4.0,475.767882,26.431549,0.039647
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,(anonymous),544,546,3,1,6,8,14,8,14,22,39.509775,83.761808,3.0,251.285425,13.960301,0.027921
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,parallel,543,548,4,1,9,12,24,12,21,36,71.548875,158.123427,4.5,711.555422,39.530857,0.052708
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,concurrentPasswords,551,553,3,1,5,10,14,11,15,25,44.828921,97.672265,2.75,268.598728,14.922152,0.032557
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,concurrentCaptcha,556,560,5,1,6,8,18,10,14,28,39.509775,106.605938,3.75,399.772267,22.20957,0.035535
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,(anonymous),565,567,3,1,7,10,15,10,17,25,52.870765,102.186571,3.5,357.652999,19.869611,0.034062
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,concurrentCode,563,571,7,1,8,12,22,12,20,34,67.01955,146.945555,4.0,587.782221,32.654568,0.048982
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,oneSuccess,574,576,3,1,6,7,13,7,13,20,35.161259,74.008794,3.0,222.026383,12.334799,0.02467
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,captchaRequired,579,582,4,1,8,8,16,8,16,24,48.0,96.0,4.0,384.0,21.333333,0.032
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,prepareCaptcha,585,603,18,1,10,56,103,67,66,170,358.431157,1027.547,5.982143,6146.932948,341.496275,0.342516
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,submitCaptcha,606,616,11,2,11,21,28,24,32,52,130.292414,260.0,6.285714,1634.285714,90.793651,0.086667
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,solveCaptcha,619,623,5,1,4,4,10,4,8,14,16.0,42.0,2.0,84.0,4.666667,0.014
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,wrongCaptcha,626,635,10,1,6,14,13,17,20,30,68.812744,129.657843,3.642857,472.324999,26.240278,0.043219
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,expireCaptcha,638,642,5,1,6,5,8,5,11,13,27.119415,44.972611,3.0,134.917833,7.495435,0.014991
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,wrongCaptchaBinding,645,654,10,1,7,16,19,19,23,38,83.651484,171.895354,4.15625,714.440066,39.691115,0.057298
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,sessionPreserved,657,660,4,1,7,15,27,19,22,46,78.254843,205.133854,4.433333,909.426755,50.523709,0.068378
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,flood,663,665,3,1,4,5,10,5,9,15,19.60964,47.548875,2.0,95.09775,5.283208,0.01585
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,rateLimited,668,674,7,1,11,20,45,24,31,69,124.49231,341.839545,6.6,2256.141,125.341167,0.113947
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,forgeSource,677,683,7,1,6,12,13,13,18,26,58.529325,108.41805,3.25,352.358663,19.575481,0.036139
+src/e2e/kotlin/git/walhay/modweave/e2e/AuthenticationSteps.kt,expireRate,686,689,4,1,5,4,7,4,9,11,19.60964,34.869175,2.5,87.172938,4.842941,0.011623
+src/e2e/kotlin/git/walhay/modweave/e2e/CucumberApplication.kt,randomSecret,15,24,9,1,13,19,37,20,32,57,128.816339,285.0,6.842105,1950.0,108.333333,0.095
+src/e2e/kotlin/git/walhay/modweave/e2e/CucumberApplication.kt,get,64,68,4,1,5,3,6,3,8,9,16.364528,27.0,2.5,67.5,3.75,0.009
+src/e2e/kotlin/git/walhay/modweave/e2e/CucumberApplication.kt,properties,68,93,26,2,9,53,140,104,62,244,332.109109,1452.8239,8.830189,12828.709152,712.706064,0.484275
+src/e2e/kotlin/git/walhay/modweave/e2e/E2eMailConfiguration.kt,load,12,23,11,2,14,25,66,45,39,111,169.399374,586.679646,12.6,7392.163543,410.675752,0.19556
+src/e2e/kotlin/git/walhay/modweave/e2e/E2eMailConfiguration.kt,required,27,31,4,2,12,10,18,12,22,30,76.238831,133.782949,7.2,963.23723,53.513179,0.044594
+src/e2e/kotlin/git/walhay/modweave/e2e/E2eMailConfiguration.kt,boolean,31,34,4,3,14,13,28,17,27,45,101.408685,213.969938,9.153846,1958.64789,108.813772,0.071323
+src/e2e/kotlin/git/walhay/modweave/e2e/E2eMailConfiguration.kt,email,36,42,7,1,10,12,26,17,22,43,76.238831,191.75556,7.083333,1358.268547,75.459364,0.063919
+src/e2e/kotlin/git/walhay/modweave/e2e/E2eMailConfiguration.kt,port,44,49,6,4,15,16,32,21,31,53,122.603359,262.572404,9.84375,2584.697106,143.594284,0.087524
+src/e2e/kotlin/git/walhay/modweave/e2e/E2eMailConfiguration.kt,relaySettings,51,63,13,7,16,29,86,57,45,143,204.881449,785.334993,15.724138,12348.715748,686.039764,0.261778
+src/e2e/kotlin/git/walhay/modweave/e2e/E2eMailConfiguration.kt,sender,65,72,8,2,12,12,24,15,24,39,86.0391,178.813538,7.5,1341.101531,74.505641,0.059605
+src/e2e/kotlin/git/walhay/modweave/e2e/E2eMailConfiguration.kt,environment,83,96,14,2,11,28,36,44,39,80,172.659686,422.832178,8.642857,3654.478106,203.026561,0.140944
+src/e2e/kotlin/git/walhay/modweave/e2e/E2eMailConfigurationTest.kt,`disabled relay does not require SMTP settings`,16,22,7,1,8,14,27,19,22,46,77.302969,205.133854,5.428571,1113.583781,61.865766,0.068378
+src/e2e/kotlin/git/walhay/modweave/e2e/E2eMailConfigurationTest.kt,`defaults use authenticated SSL and restrict the normalized recipient`,25,39,15,1,10,32,74,60,42,134,193.219281,722.570535,9.375,6774.098762,376.33882,0.240857
+src/e2e/kotlin/git/walhay/modweave/e2e/E2eMailConfigurationTest.kt,`STARTTLS defaults to port 587 and preserves the password verbatim`,42,51,10,1,11,22,44,38,33,82,136.161243,413.640318,9.5,3929.583019,218.310168,0.13788
+src/e2e/kotlin/git/walhay/modweave/e2e/E2eMailConfigurationTest.kt,`unauthenticated relay accepts an explicit sender without credentials`,54,63,10,1,12,25,43,40,37,83,159.115955,432.384629,9.6,4150.892442,230.605136,0.144128
+src/e2e/kotlin/git/walhay/modweave/e2e/E2eMailConfigurationTest.kt,`unsafe authentication and simultaneous TLS modes are rejected`,66,74,9,1,9,15,33,25,24,58,87.132684,265.927825,7.5,1994.458688,110.80326,0.088643
+src/e2e/kotlin/git/walhay/modweave/e2e/E2eMailConfigurationTest.kt,`boolean flags remain strict and blank flags use their defaults`,77,83,7,1,13,17,33,24,30,57,117.592585,279.692764,9.176471,2566.592422,142.588468,0.093231
+src/e2e/kotlin/git/walhay/modweave/e2e/E2eMailConfigurationTest.kt,`port errors and boundary values are checked`,86,98,13,1,13,19,61,44,32,105,128.816339,525.0,15.052632,7902.631579,439.035088,0.175
+src/e2e/kotlin/git/walhay/modweave/e2e/E2eMailConfigurationTest.kt,`missing credentials invalid host and multiple recipients are rejected`,101,112,12,1,10,15,44,29,25,73,91.82264,339.001502,9.666667,3277.014518,182.056362,0.113001
+src/main/kotlin/git/walhay/modweave/ModweaveApplication.kt,main,9,11,3,1,8,6,12,7,14,19,39.509775,72.339744,4.666667,337.58547,18.754748,0.024113
+src/main/kotlin/git/walhay/modweave/config/CacheConfiguration.kt,cacheManager,24,37,13,1,9,19,36,22,28,58,109.239948,278.826585,5.210526,1452.833261,80.712959,0.092942
+src/test/kotlin/git/walhay/modweave/integration/S3CompatibilityTest.kt,(anonymous),33,53,21,1,9,45,81,62,54,143,275.662714,822.948913,6.2,5102.283259,283.460181,0.274316
+src/test/kotlin/git/walhay/modweave/integration/S3CompatibilityTest.kt,`free S3 container supports bucket policies uploads downloads and deletes`,17,59,23,1,9,40,62,42,49,104,241.406449,583.929824,4.725,2759.068417,153.281579,0.194643
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,properties,49,54,6,1,6,14,32,26,20,58,68.812744,250.67183,5.571429,1396.600193,77.5889,0.083557
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,(anonymous),62,71,9,3,16,20,40,29,36,69,150.438562,356.724825,11.6,4138.007971,229.889332,0.118908
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,remove,73,76,4,2,9,9,17,12,18,29,57.05865,120.927825,6.0,725.56695,40.309275,0.040309
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,downloadVersionFile,78,80,3,1,6,5,9,7,11,16,27.119415,55.350906,4.2,232.473805,12.915211,0.01845
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,failingStorage,84,85,2,1,5,4,7,5,9,12,19.60964,38.0391,3.125,118.872188,6.60401,0.01268
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,file,101,104,3,1,6,12,15,13,18,28,58.529325,116.7579,3.25,379.463175,21.081288,0.038919
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,keys,104,110,6,1,10,17,35,20,27,55,102.706149,261.518813,5.882353,1538.345957,85.463664,0.087173
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,count,110,113,3,1,10,9,15,10,19,25,61.748606,106.198188,5.555556,589.989932,32.777218,0.035399
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,upload,113,126,13,1,10,22,37,27,32,64,131.326777,320.0,6.136364,1963.636364,109.090909,0.106667
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,prepare,126,155,30,3,9,39,76,60,48,136,234.660012,759.5549,6.923077,5258.457001,292.1365,0.253185
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,finish,158,160,3,1,5,3,7,3,8,10,16.364528,30.0,2.5,75.0,4.166667,0.01
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,`successful publication commits database references and objects with no cleanup pending`,163,171,9,1,7,19,46,34,26,80,100.362107,376.035177,6.263158,2355.16769,130.842649,0.125345
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,`checked S3 exception rolls back all database records and cleans earlier uploads`,174,185,12,1,9,26,65,44,35,109,150.740758,559.091849,7.615385,4257.699464,236.538859,0.186364
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,`lost PUT response leaves a durable intent for the object already stored`,188,197,10,1,9,20,46,31,29,77,114.967887,374.064537,6.975,2609.100143,144.950008,0.124688
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,`database COMMIT failure restores intents for all uploaded objects`,200,211,12,1,8,22,62,42,30,104,122.107496,510.316622,7.636364,3896.963295,216.497961,0.170106
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,`database failure before journaling prevents the S3 write`,214,225,12,1,10,19,41,23,29,64,113.929904,310.910784,6.052632,1881.828428,104.546024,0.103637
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,`failed cleanup survives processor restart and retries after S3 recovers`,228,247,20,1,10,36,81,61,46,142,219.336581,784.345798,8.472222,6645.151898,369.175105,0.261449
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,`delete COMMIT failure preserves both database records and S3 objects`,250,259,10,1,10,23,50,36,33,86,137.261206,433.817894,7.826087,3395.096564,188.616476,0.144606
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,`worker preserves an object that is still referenced by committed data`,262,268,7,1,8,18,30,21,26,51,99.05865,239.722426,4.666667,1118.704653,62.150258,0.079907
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,(anonymous),278,286,9,1,8,14,19,14,22,33,77.302969,147.161243,4.0,588.644974,32.702499,0.049054
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,`worker skips an active transaction even after upload grace elapsed`,271,299,21,1,11,30,81,54,41,135,185.260466,723.269521,9.9,7160.368254,397.798236,0.24109
+src/test/kotlin/git/walhay/modweave/integration/StorageTransactionsTest.kt,`game image obeys the same rollback protocol`,302,311,10,1,9,26,45,30,35,75,150.740758,384.696226,5.192308,1997.461175,110.970065,0.128232
+src/test/kotlin/git/walhay/modweave/regression/ApiRoutingTest.kt,`versioned public endpoints allow guests and mutations require authentication`,50,62,13,1,8,49,104,74,57,178,299.120782,1038.254423,6.040816,6271.904267,348.439126,0.346085
+src/test/kotlin/git/walhay/modweave/regression/CollectionAndUploadTest.kt,mod,23,27,4,1,7,13,19,15,20,34,67.757201,146.945555,4.038462,593.433973,32.968554,0.048982
+src/test/kotlin/git/walhay/modweave/regression/CollectionAndUploadTest.kt,`insert at index and delete persist the expected collection order`,27,45,19,1,12,42,136,102,54,238,269.496882,1369.663226,14.571429,19957.949858,1108.774992,0.456554
+src/test/kotlin/git/walhay/modweave/regression/CollectionAndUploadTest.kt,`invalid upload names and empty files are rejected before writing to storage`,48,62,15,2,12,27,70,43,39,113,171.401513,597.250451,9.555556,5707.059863,317.058881,0.199083
+src/test/kotlin/git/walhay/modweave/regression/HibernateMappingTest.kt,`all entity mappings can build a PostgreSQL session factory`,18,42,25,1,12,31,88,46,43,134,196.599636,727.119477,8.903226,6473.708893,359.650494,0.242373
+src/test/kotlin/git/walhay/modweave/regression/HttpAndValidationTest.kt,`game deletion binds path and comment creation has its own route`,22,37,16,1,10,45,89,57,55,146,280.35267,844.078518,6.333333,5345.830615,296.99059,0.28136
+src/test/kotlin/git/walhay/modweave/regression/HttpAndValidationTest.kt,`missing invalid and empty images are handled without exceptions`,40,56,17,1,8,30,79,58,38,137,171.206718,718.966069,7.733333,5560.00427,308.889126,0.239655
+src/test/kotlin/git/walhay/modweave/regression/JwtTest.kt,cleanup,27,29,3,1,5,3,7,3,8,10,16.364528,30.0,2.5,75.0,4.166667,0.01
+src/test/kotlin/git/walhay/modweave/regression/JwtTest.kt,`token types and issuers are enforced`,32,40,9,1,10,20,55,39,30,94,119.657843,461.247716,9.75,4497.165231,249.842513,0.153749
+src/test/kotlin/git/walhay/modweave/regression/JwtTest.kt,`disabled accounts cannot use tokens`,43,46,4,1,8,11,24,15,19,39,62.053748,165.669173,5.454545,903.650035,50.20278,0.055223
+src/test/kotlin/git/walhay/modweave/regression/JwtTest.kt,`filter uses current roles instead of stale token roles`,49,60,12,1,8,30,53,32,38,85,171.206718,446.073839,4.266667,1903.248378,105.736021,0.148691
+src/test/kotlin/git/walhay/modweave/regression/JwtTest.kt,`deleted account and malformed token do not cause server error`,63,73,11,2,11,26,54,31,37,85,160.26518,442.803536,6.557692,2903.769342,161.320519,0.147601
+src/test/kotlin/git/walhay/modweave/regression/JwtTest.kt,`bad refresh tokens produce unauthorized responses`,76,89,14,2,12,27,55,33,39,88,171.401513,465.115395,7.333333,3410.846232,189.491457,0.155038
+src/test/kotlin/git/walhay/modweave/regression/ServiceSecurityTest.kt,mods,43,45,2,1,9,5,11,6,14,17,40.138965,64.725034,5.4,349.515182,19.41751,0.021575
+src/test/kotlin/git/walhay/modweave/regression/ServiceSecurityTest.kt,versions,45,47,2,1,9,5,11,6,14,17,40.138965,64.725034,5.4,349.515182,19.41751,0.021575
+src/test/kotlin/git/walhay/modweave/regression/ServiceSecurityTest.kt,collections,47,49,2,1,9,5,11,6,14,17,40.138965,64.725034,5.4,349.515182,19.41751,0.021575
+src/test/kotlin/git/walhay/modweave/regression/ServiceSecurityTest.kt,comments,49,52,3,1,9,5,11,6,14,17,40.138965,64.725034,5.4,349.515182,19.41751,0.021575
+src/test/kotlin/git/walhay/modweave/regression/ServiceSecurityTest.kt,storage,52,55,3,1,9,9,21,16,18,37,57.05865,154.287225,8.0,1234.2978,68.5721,0.051429
+src/test/kotlin/git/walhay/modweave/regression/ServiceSecurityTest.kt,files,55,57,2,1,9,5,11,6,14,17,40.138965,64.725034,5.4,349.515182,19.41751,0.021575
+src/test/kotlin/git/walhay/modweave/regression/ServiceSecurityTest.kt,modService,57,59,2,1,9,5,11,6,14,17,40.138965,64.725034,5.4,349.515182,19.41751,0.021575
+src/test/kotlin/git/walhay/modweave/regression/ServiceSecurityTest.kt,pageSizePolicy,59,61,2,1,5,4,9,4,9,13,19.60964,41.209025,2.5,103.022563,5.723476,0.013736
+src/test/kotlin/git/walhay/modweave/regression/ServiceSecurityTest.kt,cacheManager,61,62,2,1,5,3,7,3,8,10,16.364528,30.0,2.5,75.0,4.166667,0.01
+src/test/kotlin/git/walhay/modweave/regression/ServiceSecurityTest.kt,setup,71,85,15,1,10,32,67,48,42,115,193.219281,620.116504,7.5,4650.873777,258.381877,0.206706
+src/test/kotlin/git/walhay/modweave/regression/ServiceSecurityTest.kt,cleanup,88,91,4,1,5,5,10,5,10,15,23.219281,49.828921,2.5,124.572304,6.920684,0.01661
+src/test/kotlin/git/walhay/modweave/regression/ServiceSecurityTest.kt,login,93,97,5,1,8,13,21,15,21,36,72.105716,158.123427,4.615385,729.800433,40.544469,0.052708
+src/test/kotlin/git/walhay/modweave/regression/ServiceSecurityTest.kt,`unapproved version cannot be read from cache by another user`,100,105,6,1,8,12,28,20,20,48,67.01955,207.452549,6.666667,1383.01699,76.834277,0.069151
+src/test/kotlin/git/walhay/modweave/regression/ServiceSecurityTest.kt,`guest can read approved version and cannot upload or delete`,108,118,11,1,9,28,58,40,37,98,163.135263,510.52643,6.428571,3281.95562,182.330868,0.170175
+src/test/kotlin/git/walhay/modweave/regression/ServiceSecurityTest.kt,`owner can delete but cannot moderate`,121,128,8,1,8,18,34,25,26,59,99.05865,277.325943,5.555556,1540.699685,85.594427,0.092442
+src/test/kotlin/git/walhay/modweave/regression/ServiceSecurityTest.kt,`admin can moderate only a version belonging to the path mod`,131,145,15,1,8,26,61,44,34,105,146.211433,534.183598,6.769231,3616.01205,200.889558,0.178061
+src/test/kotlin/git/walhay/modweave/regression/ServiceSecurityTest.kt,`guest list is restricted to approved versions and bounded pages`,148,154,7,1,8,26,53,41,34,94,146.211433,478.221507,6.307692,3016.474122,167.581896,0.159407
+src/test/kotlin/git/walhay/modweave/regression/ServiceSecurityTest.kt,`admin list includes pending and rejected versions`,157,168,10,1,8,29,57,44,37,101,164.881449,526.15479,6.068966,3193.215277,177.400849,0.175385
+src/test/kotlin/git/walhay/modweave/regression/StorageServiceTest.kt,(anonymous),16,23,8,2,11,17,26,20,28,46,107.540616,221.138326,6.470588,1430.895053,79.49417,0.073713
+src/test/kotlin/git/walhay/modweave/regression/StorageServiceTest.kt,`image cleanup targets the image bucket`,38,44,7,1,13,22,44,29,35,73,146.213212,374.43766,8.568182,3208.249952,178.236108,0.124813
+src/test/kotlin/git/walhay/modweave/regression/StorageServiceTest.kt,close,51,54,4,1,7,3,9,4,10,13,24.406372,43.185065,4.666667,201.530304,11.196128,0.014395
+src/test/kotlin/git/walhay/modweave/regression/StorageServiceTest.kt,getInputStream,58,59,2,1,4,2,4,2,6,6,10.0,15.509775,2.0,31.01955,1.723308,0.00517
+src/test/kotlin/git/walhay/modweave/regression/StorageServiceTest.kt,`upload input stream is closed when storage fails`,47,66,16,1,15,27,61,36,42,97,186.985321,523.05479,10.0,5230.5479,290.585994,0.174352
+src/test/kotlin/git/walhay/modweave/regression/StorageServiceTest.kt,`existing file bucket becomes private while images remain public`,14,67,20,1,18,33,69,44,51,113,241.523656,640.984064,12.0,7691.808764,427.322709,0.213661
+src/test/kotlin/git/walhay/modweave/repository/CategoryRepositoryTest.kt,seedCategory,17,23,6,1,8,12,20,15,20,35,67.01955,151.267483,5.0,756.337417,42.018745,0.050422
+src/test/kotlin/git/walhay/modweave/repository/CategoryRepositoryTest.kt,`create category`,23,28,6,1,8,13,22,15,21,37,72.105716,162.515745,4.615385,750.072668,41.670704,0.054172
+src/test/kotlin/git/walhay/modweave/repository/CategoryRepositoryTest.kt,`read category`,31,40,8,1,8,20,51,36,28,87,110.438562,418.239878,7.2,3011.327123,167.295951,0.139413
+src/test/kotlin/git/walhay/modweave/repository/CategoryRepositoryTest.kt,`update category`,43,52,8,1,8,19,42,32,27,74,104.710623,351.861675,6.736842,2370.436548,131.690919,0.117287
+src/test/kotlin/git/walhay/modweave/repository/CategoryRepositoryTest.kt,`delete category`,55,64,7,1,7,16,37,24,23,61,83.651484,275.937279,5.25,1448.670716,80.481706,0.091979
+src/test/kotlin/git/walhay/modweave/repository/CollectionRepositoryTest.kt,seedUser,35,38,3,1,7,8,13,10,15,23,43.651484,89.858484,4.375,393.130866,21.840604,0.029953
+src/test/kotlin/git/walhay/modweave/repository/CollectionRepositoryTest.kt,seedGame,38,41,3,1,7,11,15,12,18,27,57.705232,112.587975,3.818182,429.881359,23.882298,0.037529
+src/test/kotlin/git/walhay/modweave/repository/CollectionRepositoryTest.kt,seedMod,41,56,15,1,7,21,31,25,28,56,111.89015,269.211876,4.166667,1121.716148,62.317564,0.089737
+src/test/kotlin/git/walhay/modweave/repository/CollectionRepositoryTest.kt,seedCollection,56,69,13,1,10,17,36,23,27,59,102.706149,280.538363,6.764706,1897.759512,105.431084,0.093513
+src/test/kotlin/git/walhay/modweave/repository/CollectionRepositoryTest.kt,`create collection`,72,76,5,1,8,11,20,14,19,34,62.053748,144.429535,5.090909,735.277635,40.848758,0.048143
+src/test/kotlin/git/walhay/modweave/repository/CollectionRepositoryTest.kt,`read collection`,79,85,6,1,8,11,21,15,19,36,62.053748,152.92539,5.454545,834.138494,46.341027,0.050975
+src/test/kotlin/git/walhay/modweave/repository/CollectionRepositoryTest.kt,`update collection`,88,98,9,1,8,16,38,30,24,68,88.0,311.77745,7.5,2338.330875,129.907271,0.103926
+src/test/kotlin/git/walhay/modweave/repository/CollectionRepositoryTest.kt,`delete collection`,101,108,6,1,7,9,20,14,16,34,48.180809,136.0,5.444444,740.444444,41.135802,0.045333
+src/test/kotlin/git/walhay/modweave/repository/CollectionRepositoryTest.kt,`reordering and removing collection items survives reload`,113,137,25,1,9,42,132,102,51,234,255.006657,1327.34753,10.928571,14506.012292,805.889572,0.442449
+src/test/kotlin/git/walhay/modweave/repository/CollectionRepositoryTest.kt,`one mod may belong to multiple collections`,140,149,10,1,9,19,48,30,28,78,109.239948,374.973684,7.105263,2664.286702,148.015928,0.124991
+src/test/kotlin/git/walhay/modweave/repository/CommentRepositoryTest.kt,seedModAndAuthor,35,50,16,1,12,29,55,44,41,99,183.900999,530.397648,9.103448,4828.447558,268.247087,0.176799
+src/test/kotlin/git/walhay/modweave/repository/CommentRepositoryTest.kt,seedComment,52,56,5,1,10,13,25,16,23,41,81.324997,185.46604,6.153846,1141.329478,63.407193,0.061822
+src/test/kotlin/git/walhay/modweave/repository/CommentRepositoryTest.kt,`create comment`,59,63,5,1,8,11,20,14,19,34,62.053748,144.429535,5.090909,735.277635,40.848758,0.048143
+src/test/kotlin/git/walhay/modweave/repository/CommentRepositoryTest.kt,`read comment`,66,72,6,1,8,11,21,15,19,36,62.053748,152.92539,5.454545,834.138494,46.341027,0.050975
+src/test/kotlin/git/walhay/modweave/repository/CommentRepositoryTest.kt,`update comment`,75,83,7,1,8,14,27,20,22,47,77.302969,209.593286,5.714286,1197.67592,66.537551,0.069864
+src/test/kotlin/git/walhay/modweave/repository/CommentRepositoryTest.kt,`delete comment`,86,93,6,1,7,9,20,14,16,34,48.180809,136.0,5.444444,740.444444,41.135802,0.045333
+src/test/kotlin/git/walhay/modweave/repository/FileRepositoryTest.kt,seedVersion,45,61,16,1,10,32,63,49,42,112,193.219281,603.939551,7.65625,4623.91219,256.884011,0.201313
+src/test/kotlin/git/walhay/modweave/repository/FileRepositoryTest.kt,seedFile,63,72,10,1,10,14,26,16,24,42,86.52225,192.568425,5.714286,1100.391,61.132833,0.064189
+src/test/kotlin/git/walhay/modweave/repository/FileRepositoryTest.kt,`create file`,75,79,5,1,8,11,20,14,19,34,62.053748,144.429535,5.090909,735.277635,40.848758,0.048143
+src/test/kotlin/git/walhay/modweave/repository/FileRepositoryTest.kt,`read file`,82,95,11,1,9,22,55,45,31,100,126.636821,495.419631,9.204545,4560.112513,253.339584,0.16514
+src/test/kotlin/git/walhay/modweave/repository/FileRepositoryTest.kt,`update file`,98,107,8,1,8,16,36,28,24,64,88.0,293.4376,7.0,2054.0632,114.114622,0.097813
+src/test/kotlin/git/walhay/modweave/repository/FileRepositoryTest.kt,`delete file`,110,117,6,1,7,9,20,14,16,34,48.180809,136.0,5.444444,740.444444,41.135802,0.045333
+src/test/kotlin/git/walhay/modweave/repository/FileRepositoryTest.kt,`downloads are incremented in the database`,122,129,8,1,9,13,32,22,22,54,76.635041,240.809307,7.615385,1833.855495,101.880861,0.08027
+src/test/kotlin/git/walhay/modweave/repository/GameRepositoryTest.kt,seedGame,20,25,5,1,8,11,16,12,19,28,62.053748,118.94197,4.363636,519.019507,28.834417,0.039647
+src/test/kotlin/git/walhay/modweave/repository/GameRepositoryTest.kt,`create game`,25,31,6,1,7,10,21,14,17,35,52.870765,143.061199,4.9,700.999877,38.944438,0.047687
+src/test/kotlin/git/walhay/modweave/repository/GameRepositoryTest.kt,`read game`,34,41,6,1,7,12,28,19,19,47,62.671034,199.652593,5.541667,1106.40812,61.467118,0.066551
+src/test/kotlin/git/walhay/modweave/repository/GameRepositoryTest.kt,`update game`,44,60,15,1,8,23,42,30,31,72,128.041925,356.702134,5.217391,1861.054614,103.391923,0.118901
+src/test/kotlin/git/walhay/modweave/repository/JpaCategoryRepositoryTest.kt,`saves category through spring data`,21,28,7,1,10,16,41,25,26,66,97.219281,310.229021,7.8125,2423.66423,134.648013,0.10341
+src/test/kotlin/git/walhay/modweave/repository/JpaCategoryRepositoryTest.kt,`maps all categories`,32,40,8,1,8,20,58,37,28,95,110.438562,456.698718,7.4,3379.57051,187.753917,0.152233
+src/test/kotlin/git/walhay/modweave/repository/JpaCollectionRepositoryTest.kt,`saves collection and maps entity`,24,43,19,1,12,37,129,82,49,211,235.769325,1184.703777,13.297297,15753.358333,875.186574,0.394901
+src/test/kotlin/git/walhay/modweave/repository/JpaCollectionRepositoryTest.kt,`finds collections by owner`,47,61,13,1,8,29,63,47,37,110,164.881449,573.03987,6.482759,3714.879159,206.382175,0.191013
+src/test/kotlin/git/walhay/modweave/repository/JpaCommentRepositoryTest.kt,`returns missing comment as null`,21,26,5,1,7,13,27,17,20,44,67.757201,190.164836,4.576923,870.369827,48.353879,0.063388
+src/test/kotlin/git/walhay/modweave/repository/JpaCommentRepositoryTest.kt,`saves comment and maps entity`,30,36,6,1,10,15,39,24,25,63,91.82264,292.56294,8.0,2340.50352,130.027973,0.097521
+src/test/kotlin/git/walhay/modweave/repository/JpaFileRepositoryTest.kt,`finds file by path`,21,27,6,1,8,12,33,23,20,56,67.01955,242.027973,7.666667,1855.547795,103.085989,0.080676
+src/test/kotlin/git/walhay/modweave/repository/JpaFileRepositoryTest.kt,`saves file and maps entity`,31,37,6,1,10,12,38,22,22,60,76.238831,267.565897,9.166667,2452.68739,136.260411,0.089189
+src/test/kotlin/git/walhay/modweave/repository/JpaFileRepositoryTest.kt,file,39,40,2,1,6,10,15,10,16,25,48.729056,100.0,3.0,300.0,16.666667,0.033333
+src/test/kotlin/git/walhay/modweave/repository/JpaGameRepositoryTest.kt,`saves game and maps entity`,20,30,9,1,10,22,59,44,32,103,131.326777,515.0,10.0,5150.0,286.111111,0.171667
+src/test/kotlin/git/walhay/modweave/repository/JpaGameRepositoryTest.kt,`delegates case insensitive existence check`,34,39,5,1,5,11,24,16,16,40,49.663388,160.0,3.636364,581.818182,32.323232,0.053333
+src/test/kotlin/git/walhay/modweave/repository/JpaGameRepositoryTest.kt,gameId,41,42,2,1,6,9,12,10,15,22,44.0391,85.951593,3.333333,286.50531,15.916962,0.028651
+src/test/kotlin/git/walhay/modweave/repository/JpaModRepositoryTest.kt,`saves mod and maps entity`,23,29,6,1,10,12,38,22,22,60,76.238831,267.565897,9.166667,2452.68739,136.260411,0.089189
+src/test/kotlin/git/walhay/modweave/repository/JpaModRepositoryTest.kt,`checks mod existence`,33,38,5,1,5,11,24,16,16,40,49.663388,160.0,3.636364,581.818182,32.323232,0.053333
+src/test/kotlin/git/walhay/modweave/repository/JpaModRepositoryTest.kt,mod,40,48,9,1,5,15,22,15,20,37,70.212999,159.91134,2.5,399.778349,22.209908,0.053304
+src/test/kotlin/git/walhay/modweave/repository/JpaUserRepositoryTest.kt,`saves user and maps entity`,21,27,6,1,10,17,41,26,27,67,102.706149,318.577463,7.647059,2436.180597,135.343366,0.106192
+src/test/kotlin/git/walhay/modweave/repository/JpaUserRepositoryTest.kt,`checks username and email existence`,31,37,6,1,5,14,32,22,19,54,64.912609,229.388086,3.928571,901.16748,50.06486,0.076463
+src/test/kotlin/git/walhay/modweave/repository/JpaVersionRepositoryTest.kt,`saves version and maps entity`,20,26,6,1,10,17,42,26,27,68,102.706149,323.33235,7.647059,2472.541501,137.363417,0.107777
+src/test/kotlin/git/walhay/modweave/repository/JpaVersionRepositoryTest.kt,`finds version by id through spring data`,30,37,7,1,8,23,44,33,31,77,128.041925,381.473116,5.73913,2189.32397,121.629109,0.127158
+src/test/kotlin/git/walhay/modweave/repository/ModRepositoryTest.kt,seedPublisher,29,32,3,1,7,8,13,10,15,23,43.651484,89.858484,4.375,393.130866,21.840604,0.029953
+src/test/kotlin/git/walhay/modweave/repository/ModRepositoryTest.kt,seedGame,32,35,3,1,7,11,15,12,18,27,57.705232,112.587975,3.818182,429.881359,23.882298,0.037529
+src/test/kotlin/git/walhay/modweave/repository/ModRepositoryTest.kt,seedMod,35,50,14,1,10,21,37,26,31,63,125.457947,312.114368,6.190476,1932.136561,107.34092,0.104038
+src/test/kotlin/git/walhay/modweave/repository/ModRepositoryTest.kt,`create mod`,53,57,5,1,8,8,15,10,16,25,48.0,100.0,5.0,500.0,27.777778,0.033333
+src/test/kotlin/git/walhay/modweave/repository/ModRepositoryTest.kt,`read mod`,60,70,9,1,8,19,47,36,27,83,104.710623,394.655663,7.578947,2991.074496,166.170805,0.131552
+src/test/kotlin/git/walhay/modweave/repository/ModRepositoryTest.kt,`update mod`,73,82,8,1,8,18,35,26,26,61,99.05865,286.726823,5.777778,1656.643865,92.03577,0.095576
+src/test/kotlin/git/walhay/modweave/repository/ModRepositoryTest.kt,`delete mod`,85,92,6,1,7,9,20,14,16,34,48.180809,136.0,5.444444,740.444444,41.135802,0.045333
+src/test/kotlin/git/walhay/modweave/repository/UserRepositoryTest.kt,`test user insert`,19,23,4,1,9,10,19,12,19,31,61.748606,131.685753,5.4,711.103066,39.505726,0.043895
+src/test/kotlin/git/walhay/modweave/repository/VersionRepositoryTest.kt,seedMod,40,53,14,1,10,26,50,38,36,88,155.430714,454.9534,7.307692,3324.659462,184.703303,0.151651
+src/test/kotlin/git/walhay/modweave/repository/VersionRepositoryTest.kt,seedVersion,55,58,4,1,10,12,21,14,22,35,76.238831,156.080107,5.833333,910.467289,50.581516,0.052027
+src/test/kotlin/git/walhay/modweave/repository/VersionRepositoryTest.kt,`create version`,61,65,5,1,9,9,18,12,18,30,57.05865,125.09775,6.0,750.5865,41.69925,0.041699
+src/test/kotlin/git/walhay/modweave/repository/VersionRepositoryTest.kt,`read version`,68,74,6,1,9,18,32,24,27,56,103.587975,266.2737,6.0,1597.642201,88.7579,0.088758
+src/test/kotlin/git/walhay/modweave/repository/VersionRepositoryTest.kt,`delete version`,77,84,6,1,9,18,34,26,27,60,103.587975,285.29325,6.5,1854.406126,103.022563,0.095098
+src/test/kotlin/git/walhay/modweave/service/CategoryServiceTest.kt,`gets categories from repository`,19,27,7,1,8,14,32,19,22,51,77.302969,227.431013,5.428571,1234.625497,68.590305,0.07581
+src/test/kotlin/git/walhay/modweave/service/CategoryServiceTest.kt,`rejects duplicate category`,30,36,6,1,10,21,40,24,31,64,125.457947,317.068564,5.714286,1811.820365,100.656687,0.10569
+src/test/kotlin/git/walhay/modweave/service/CategoryServiceTest.kt,`uploads category`,39,48,8,1,10,23,50,34,33,84,137.261206,423.729106,7.391304,3131.910784,173.995044,0.141243
+src/test/kotlin/git/walhay/modweave/service/CategoryServiceTest.kt,`rejects update of missing category`,51,57,6,1,10,21,40,24,31,64,125.457947,317.068564,5.714286,1811.820365,100.656687,0.10569
+src/test/kotlin/git/walhay/modweave/service/CategoryServiceTest.kt,`updates existing category`,60,67,7,1,10,24,51,32,34,83,143.258381,422.259416,6.666667,2815.062772,156.392376,0.140753
+src/test/kotlin/git/walhay/modweave/service/CategoryServiceTest.kt,`rejects deleting missing category`,70,76,6,1,10,18,36,21,28,57,108.277931,274.019231,5.833333,1598.445512,88.802528,0.09134
+src/test/kotlin/git/walhay/modweave/service/CategoryServiceTest.kt,`deletes existing category`,79,86,6,1,7,13,24,17,20,41,67.757201,177.199052,4.576923,811.02643,45.057024,0.059066
+src/test/kotlin/git/walhay/modweave/service/CollectionServiceTest.kt,`gets existing collection`,25,30,5,1,8,11,25,17,19,42,62.053748,178.412956,6.181818,1102.916453,61.273136,0.059471
+src/test/kotlin/git/walhay/modweave/service/CollectionServiceTest.kt,`throws when collection is missing`,33,38,5,1,9,15,29,17,24,46,87.132684,210.908275,5.1,1075.632203,59.757345,0.070303
+src/test/kotlin/git/walhay/modweave/service/CollectionServiceTest.kt,`creates collection`,41,50,8,1,10,21,45,30,31,75,125.457947,371.564723,7.142857,2654.033738,147.446319,0.123855
+src/test/kotlin/git/walhay/modweave/service/CollectionServiceTest.kt,`adds mod to collection`,53,64,10,1,8,21,63,46,29,109,116.238666,529.519928,8.761905,4639.603183,257.755732,0.176507
+src/test/kotlin/git/walhay/modweave/service/CollectionServiceTest.kt,`rejects adding mod to missing collection`,67,75,8,1,10,24,46,27,34,73,143.258381,371.384787,5.625,2089.039429,116.057746,0.123795
+src/test/kotlin/git/walhay/modweave/service/CollectionServiceTest.kt,`propagates missing mod when adding to collection`,78,88,10,1,10,27,58,37,37,95,161.601244,494.89807,6.851852,3390.968256,188.387125,0.164966
+src/test/kotlin/git/walhay/modweave/service/CollectionServiceTest.kt,`finds collections of user`,91,97,6,1,10,22,59,35,32,94,131.326777,470.0,7.954545,3738.636364,207.70202,0.156667
+src/test/kotlin/git/walhay/modweave/service/CollectionServiceTest.kt,`deletes collection`,100,106,5,1,8,12,22,14,20,36,67.01955,155.589411,4.666667,726.08392,40.337996,0.051863
+src/test/kotlin/git/walhay/modweave/service/CollectionServiceTest.kt,`propagates collection delete failure`,109,116,7,1,10,17,34,20,27,54,102.706149,256.763925,5.882353,1510.37603,83.909779,0.085588
+src/test/kotlin/git/walhay/modweave/service/CollectionServiceTest.kt,`deletes mod from collection`,119,129,9,1,8,20,57,40,28,97,110.438562,466.313427,8.0,3730.50742,207.250412,0.155438
+src/test/kotlin/git/walhay/modweave/service/CollectionServiceTest.kt,`rejects deleting mod absent from collection`,132,140,8,1,10,21,45,27,31,72,125.457947,356.702134,6.428571,2293.085149,127.393619,0.118901
+src/test/kotlin/git/walhay/modweave/service/CommentAndFileServiceTest.kt,`finds existing comment`,20,27,8,1,10,16,42,27,26,69,97.219281,324.330341,8.4375,2736.537248,152.029847,0.10811
+src/test/kotlin/git/walhay/modweave/service/CommentAndFileServiceTest.kt,`throws when comment is missing`,31,39,8,1,12,19,45,27,31,72,123.730173,356.702134,8.526316,3041.35504,168.964169,0.118901
+src/test/kotlin/git/walhay/modweave/service/CommentAndFileServiceTest.kt,`creates comment for existing user`,43,57,13,1,12,31,79,54,43,133,196.599636,721.693212,10.451613,7542.858091,419.047672,0.240564
+src/test/kotlin/git/walhay/modweave/service/CommentAndFileServiceTest.kt,`propagates missing author when creating comment`,61,72,11,1,12,27,61,36,39,97,171.401513,512.684015,8.0,4101.472122,227.859562,0.170895
+src/test/kotlin/git/walhay/modweave/service/CommentAndFileServiceTest.kt,`deletes comment`,76,84,7,1,10,14,34,21,24,55,86.52225,252.172938,7.5,1891.297032,105.072057,0.084058
+src/test/kotlin/git/walhay/modweave/service/CommentAndFileServiceTest.kt,`propagates comment delete failure`,88,95,7,1,12,19,46,27,31,73,123.730173,361.656331,8.526316,3083.596082,171.310893,0.120552
+src/test/kotlin/git/walhay/modweave/service/FileServiceTest.kt,`uploads and saves every version file`,17,33,15,1,13,37,112,73,50,185,240.855491,1044.113395,12.824324,13390.04881,743.891601,0.348038
+src/test/kotlin/git/walhay/modweave/service/FileServiceTest.kt,`propagates upload failure`,37,52,15,1,12,30,85,52,42,137,190.226268,738.747487,10.4,7682.973864,426.831881,0.246249
+src/test/kotlin/git/walhay/modweave/service/FileServiceTest.kt,`does not save files when input is empty`,56,65,9,1,12,16,40,22,28,62,107.01955,298.056005,8.25,2458.962043,136.609002,0.099352
+src/test/kotlin/git/walhay/modweave/service/GameServiceTest.kt,`finds game`,23,28,5,1,8,11,25,17,19,42,62.053748,178.412956,6.181818,1102.916453,61.273136,0.059471
+src/test/kotlin/git/walhay/modweave/service/GameServiceTest.kt,`throws for missing game`,31,36,5,1,9,14,26,16,23,42,81.832294,189.989602,5.142857,977.089383,54.282743,0.06333
+src/test/kotlin/git/walhay/modweave/service/GameServiceTest.kt,`filters games without name`,39,45,6,1,10,22,48,33,32,81,131.326777,405.0,7.5,3037.5,168.75,0.135
+src/test/kotlin/git/walhay/modweave/service/GameServiceTest.kt,`filters games by name`,48,54,6,1,10,23,52,36,33,88,137.261206,443.906683,7.826087,3474.052298,193.002905,0.147969
+src/test/kotlin/git/walhay/modweave/service/GameServiceTest.kt,`propagates game filter repository failure`,57,63,6,1,10,17,31,18,27,49,102.706149,232.989488,5.294118,1233.473758,68.52632,0.077663
+src/test/kotlin/git/walhay/modweave/service/GameServiceTest.kt,`uploads game image and saves it`,66,78,11,1,10,34,81,54,44,135,206.193018,737.023269,7.941176,5852.831838,325.157324,0.245674
+src/test/kotlin/git/walhay/modweave/service/GameServiceTest.kt,`rejects duplicate game`,81,87,6,1,10,25,48,28,35,76,149.315686,389.825509,5.6,2183.022852,121.279047,0.129942
+src/test/kotlin/git/walhay/modweave/service/GameServiceTest.kt,`propagates image storage failure`,90,98,8,1,12,30,65,40,42,105,190.226268,566.193329,8.0,4529.546635,251.64148,0.188731
+src/test/kotlin/git/walhay/modweave/service/GameServiceTest.kt,`deletes game`,101,108,6,1,7,14,27,18,21,45,72.954453,197.654284,4.5,889.444278,49.413571,0.065885
+src/test/kotlin/git/walhay/modweave/service/ModServiceTest.kt,`finds existing mod`,37,43,6,1,8,15,35,25,23,60,82.603359,271.413717,6.666667,1809.424782,100.523599,0.090471
+src/test/kotlin/git/walhay/modweave/service/ModServiceTest.kt,`throws when mod is absent`,46,51,5,1,9,14,26,16,23,42,81.832294,189.989602,5.142857,977.089383,54.282743,0.06333
+src/test/kotlin/git/walhay/modweave/service/ModServiceTest.kt,`finds mods without a name filter`,54,60,6,1,10,24,55,36,34,91,143.258381,462.959119,7.5,3472.193389,192.899633,0.15432
+src/test/kotlin/git/walhay/modweave/service/ModServiceTest.kt,`finds mods by name`,63,70,7,1,10,24,61,40,34,101,143.258381,513.833747,8.333333,4281.947891,237.885994,0.171278
+src/test/kotlin/git/walhay/modweave/service/ModServiceTest.kt,`finds mods of user`,73,80,7,1,10,25,67,41,35,108,149.315686,553.962566,8.2,4542.49304,252.360724,0.184654
+src/test/kotlin/git/walhay/modweave/service/ModServiceTest.kt,`finds mods in collection`,83,94,11,1,10,26,72,44,36,116,155.430714,599.7113,8.461538,5074.480232,281.915568,0.199904
+src/test/kotlin/git/walhay/modweave/service/ModServiceTest.kt,`uploads mod and creates initial version`,97,122,24,1,10,51,131,88,61,219,322.512973,1298.831477,8.627451,11205.604899,622.533605,0.432944
+src/test/kotlin/git/walhay/modweave/service/ModServiceTest.kt,`rejects duplicate mod before side effects`,125,139,14,1,10,34,67,40,44,107,206.193018,584.159183,5.882353,3436.230489,190.901694,0.19472
+src/test/kotlin/git/walhay/modweave/service/ModServiceTest.kt,`removes image when version creation fails`,142,163,21,1,14,53,137,79,67,216,356.882753,1310.275265,10.433962,13671.362672,759.520148,0.436758
+src/test/kotlin/git/walhay/modweave/service/ModServiceTest.kt,`deletes mod`,166,173,6,1,8,16,30,20,24,50,88.0,229.248125,5.0,1146.240625,63.680035,0.076416
+src/test/kotlin/git/walhay/modweave/service/ModServiceTest.kt,`propagates mod delete failure`,176,182,6,1,10,20,42,26,30,68,119.657843,333.668561,6.5,2168.845643,120.491425,0.111223
+src/test/kotlin/git/walhay/modweave/service/SmtpAuthenticationMailSenderTest.kt,message,22,37,16,1,12,25,53,37,37,90,159.115955,468.850803,8.88,4163.39513,231.299729,0.156284
+src/test/kotlin/git/walhay/modweave/service/SmtpAuthenticationMailSenderTest.kt,`login email has a readable code and absolute endpoint with deployment prefix`,40,50,11,1,8,22,54,40,30,94,122.107496,461.247716,7.272727,3354.528844,186.362714,0.153749
+src/test/kotlin/git/walhay/modweave/service/SmtpAuthenticationMailSenderTest.kt,`recovery email targets recovery confirmation and describes the new password field`,53,59,7,1,8,14,35,24,22,59,77.302969,263.106465,6.857143,1804.158621,100.231034,0.087702
+src/test/kotlin/git/walhay/modweave/service/SmtpAuthenticationMailSenderTest.kt,`local email uses the actual running port and servlet context path`,62,72,11,1,8,17,32,20,25,52,93.486868,241.480522,4.705882,1136.378926,63.132163,0.080494
+src/test/kotlin/git/walhay/modweave/service/SmtpAuthenticationMailSenderTest.kt,`local email defaults to the development server address`,75,77,3,1,5,7,15,7,12,22,31.261125,78.869175,2.5,197.172938,10.954052,0.02629
+src/test/kotlin/git/walhay/modweave/service/SmtpAuthenticationMailSenderTest.kt,`public base URL rejects relative addresses and unsafe URL components`,90,94,5,1,9,8,15,9,17,24,52.529325,98.099108,5.0625,496.626735,27.590374,0.0327
+src/test/kotlin/git/walhay/modweave/service/StubStyleServiceTest.kt,`category service creates category using repository stub`,15,25,9,1,8,17,40,30,25,70,93.486868,325.069933,7.058824,2294.611294,127.478405,0.108357
+src/test/kotlin/git/walhay/modweave/service/StubStyleServiceTest.kt,`category service returns data supplied by repository stub`,28,39,10,1,8,16,35,23,24,58,88.0,265.927825,5.75,1529.084994,84.949166,0.088643
+src/test/kotlin/git/walhay/modweave/service/StubStyleServiceTest.kt,findAll,46,48,2,1,8,6,10,6,14,16,39.509775,60.917679,4.0,243.670715,13.537262,0.020306
+src/test/kotlin/git/walhay/modweave/service/StubStyleServiceTest.kt,findAllByNameIn,48,51,3,1,12,11,20,13,23,33,81.073298,149.277545,7.090909,1058.513498,58.806305,0.049759
+src/test/kotlin/git/walhay/modweave/service/StubStyleServiceTest.kt,existsByNameIgnoreCase,51,54,3,1,9,13,17,15,22,32,76.635041,142.701812,5.192308,740.951715,41.163984,0.047567
+src/test/kotlin/git/walhay/modweave/service/StubStyleServiceTest.kt,deleteByNameIgnoreCase,54,56,3,1,8,11,16,13,19,29,62.053748,123.189898,4.727273,582.352245,32.352902,0.041063
+src/test/kotlin/git/walhay/modweave/service/StubStyleServiceTest.kt,save,58,63,6,1,8,9,19,17,17,36,52.529325,147.148662,7.555556,1111.789893,61.766105,0.04905
+src/test/kotlin/git/walhay/modweave/service/SupportingComponentsTest.kt,clearSecurityContext,39,41,3,1,5,3,7,3,8,10,16.364528,30.0,2.5,75.0,4.166667,0.01
+src/test/kotlin/git/walhay/modweave/service/SupportingComponentsTest.kt,`page request rejects negative page`,44,46,3,1,9,7,15,7,16,22,48.180809,88.0,4.5,396.0,22.0,0.029333
+src/test/kotlin/git/walhay/modweave/service/SupportingComponentsTest.kt,`page request rejects non-positive size`,49,51,3,1,8,7,14,7,15,21,43.651484,82.044703,4.0,328.17881,18.232156,0.027348
+src/test/kotlin/git/walhay/modweave/service/SupportingComponentsTest.kt,`page request converts page and size`,54,59,5,1,8,11,22,16,19,38,62.053748,161.421246,5.818182,939.178156,52.176564,0.053807
+src/test/kotlin/git/walhay/modweave/service/SupportingComponentsTest.kt,`page request converts sort`,62,76,13,1,14,33,81,57,47,138,219.767975,766.533262,12.090909,9268.08398,514.893554,0.255511
+src/test/kotlin/git/walhay/modweave/service/SupportingComponentsTest.kt,`spinal case normalizes spaces and punctuation`,79,83,5,1,8,11,26,14,19,40,62.053748,169.917101,5.090909,865.032512,48.057362,0.056639
+src/test/kotlin/git/walhay/modweave/service/SupportingComponentsTest.kt,`image validator accepts supported extensions case insensitively`,86,93,7,1,8,12,41,29,20,70,67.01955,302.534967,9.666667,2924.504678,162.472482,0.100845
+src/test/kotlin/git/walhay/modweave/service/SupportingComponentsTest.kt,`image validator rejects a supported extension that disagrees with the content`,96,102,7,1,8,19,29,21,27,50,104.710623,237.744375,4.421053,1051.080395,58.393355,0.079248
+src/test/kotlin/git/walhay/modweave/service/SupportingComponentsTest.kt,`request DTOs convert to commands`,105,122,17,1,8,42,89,63,50,152,250.477332,857.866141,6.0,5147.196845,285.95538,0.285955
+src/test/kotlin/git/walhay/modweave/service/SupportingComponentsTest.kt,`user update DTO rejects empty update`,125,127,3,1,5,4,9,4,9,13,19.60964,41.209025,2.5,103.022563,5.723476,0.013736
+src/test/kotlin/git/walhay/modweave/service/SupportingComponentsTest.kt,`user update DTO converts email`,130,133,4,1,7,6,14,8,13,22,35.161259,81.409674,4.666667,379.911811,21.106212,0.027137
+src/test/kotlin/git/walhay/modweave/service/SupportingComponentsTest.kt,`game upload DTO creates spinal case id`,136,141,5,1,8,13,25,17,21,42,72.105716,184.477332,5.230769,964.958351,53.608797,0.061492
+src/test/kotlin/git/walhay/modweave/service/SupportingComponentsTest.kt,`jwt service extracts username and roles from access token`,144,158,13,1,8,38,71,48,46,119,223.421246,657.303873,5.052632,3321.114305,184.50635,0.219101
+src/test/kotlin/git/walhay/modweave/service/SupportingComponentsTest.kt,`jwt service validates token type and username`,161,178,17,1,8,38,91,64,46,155,223.421246,856.152103,6.736842,5767.761537,320.431197,0.285384
+src/test/kotlin/git/walhay/modweave/service/SupportingComponentsTest.kt,`access security allows authenticated owner`,181,201,19,1,10,39,125,77,49,202,239.349967,1134.171389,9.871795,11196.307297,622.017072,0.378057
+src/test/kotlin/git/walhay/modweave/service/SupportingComponentsTest.kt,`access security allows administrator`,204,219,15,1,10,29,78,51,39,129,174.10073,681.816886,8.793103,5995.286413,333.071467,0.227272
+src/test/kotlin/git/walhay/modweave/service/SupportingComponentsTest.kt,`access security denies missing resources`,222,237,16,1,10,31,101,63,41,164,186.799367,878.638529,10.16129,8928.101179,496.005621,0.29288
+src/test/kotlin/git/walhay/modweave/service/SupportingComponentsTest.kt,`access security denies anonymous authentication`,240,248,8,1,8,13,43,25,21,68,72.105716,298.677585,7.692308,2297.519883,127.639993,0.099559
+src/test/kotlin/git/walhay/modweave/service/UserServiceTest.kt,`finds user`,23,28,5,1,8,11,25,17,19,42,62.053748,178.412956,6.181818,1102.916453,61.273136,0.059471
+src/test/kotlin/git/walhay/modweave/service/UserServiceTest.kt,`throws when user is missing`,31,36,5,1,9,14,26,16,23,42,81.832294,189.989602,5.142857,977.089383,54.282743,0.06333
+src/test/kotlin/git/walhay/modweave/service/UserServiceTest.kt,`filters users without a name`,39,45,6,1,10,23,48,33,33,81,137.261206,408.595924,7.173913,2931.231626,162.846201,0.136199
+src/test/kotlin/git/walhay/modweave/service/UserServiceTest.kt,`filters users by name`,48,54,6,1,10,22,52,36,32,88,131.326777,440.0,8.181818,3600.0,200.0,0.146667
+src/test/kotlin/git/walhay/modweave/service/UserServiceTest.kt,`creates user with encoded password`,57,68,10,1,10,31,66,48,41,114,186.799367,610.760929,7.741935,4728.471705,262.692872,0.203587
+src/test/kotlin/git/walhay/modweave/service/UserServiceTest.kt,`rejects duplicate username`,71,77,6,1,10,24,42,26,34,68,143.258381,345.947473,5.416667,1873.882147,104.104564,0.115316
+src/test/kotlin/git/walhay/modweave/service/UserServiceTest.kt,`rejects duplicate email`,80,87,7,1,10,27,51,33,37,84,161.601244,437.594083,6.111111,2674.186061,148.565892,0.145865
+src/test/kotlin/git/walhay/modweave/service/UserServiceTest.kt,`rejects password encoding failure`,90,98,8,1,10,29,60,40,39,100,174.10073,528.540222,6.896552,3645.104979,202.505832,0.17618
+src/test/kotlin/git/walhay/modweave/service/UserServiceTest.kt,`updates user fields`,101,117,15,1,8,24,65,51,32,116,134.0391,580.0,8.5,4930.0,273.888889,0.193333
+src/test/kotlin/git/walhay/modweave/service/UserServiceTest.kt,`rejects update of missing user`,130,138,8,1,10,21,40,24,31,64,125.457947,317.068564,5.714286,1811.820365,100.656687,0.10569
+src/test/kotlin/git/walhay/modweave/service/UserServiceTest.kt,`rejects update with used email`,120,140,11,1,12,23,53,33,35,86,147.061475,441.118339,8.608696,3797.453531,210.969641,0.147039
+src/test/kotlin/git/walhay/modweave/service/VersionServiceTest.kt,set,40,49,9,1,10,14,32,21,24,53,86.52225,243.003013,7.5,1822.522594,101.251255,0.081001
+src/test/kotlin/git/walhay/modweave/service/VersionServiceTest.kt,`throws when version is missing`,53,58,5,1,9,14,28,17,23,45,81.832294,203.560288,5.464286,1112.311574,61.795087,0.067853
+src/test/kotlin/git/walhay/modweave/service/VersionServiceTest.kt,`returns all versions for owner`,62,70,8,1,10,28,69,46,38,115,167.825219,603.511664,8.214286,4957.41724,275.412069,0.201171
+src/test/kotlin/git/walhay/modweave/service/VersionServiceTest.kt,`returns approved versions for another user`,74,84,10,1,10,30,74,49,40,123,180.425999,654.597156,8.166667,5345.876771,296.993154,0.218199
+src/test/kotlin/git/walhay/modweave/service/VersionServiceTest.kt,`creates version from mod and uploads files`,88,107,18,1,10,37,79,58,47,137,225.969055,760.978673,7.837838,5964.427435,331.35708,0.25366
+src/test/kotlin/git/walhay/modweave/service/VersionServiceTest.kt,`creates version from id`,111,124,12,1,10,38,76,56,48,132,232.640526,737.21505,7.368421,5432.110895,301.783939,0.245738
+src/test/kotlin/git/walhay/modweave/service/VersionServiceTest.kt,`rejects duplicate version name`,128,136,8,1,10,30,60,40,40,100,180.425999,532.192809,6.666667,3547.952063,197.108448,0.177398
+src/test/kotlin/git/walhay/modweave/service/VersionServiceTest.kt,`changes version status`,140,151,10,1,8,20,49,37,28,86,110.438562,413.432523,7.4,3059.400672,169.966704,0.137811
+src/test/kotlin/git/walhay/modweave/service/VersionServiceTest.kt,`rejects changing status of missing version`,155,164,9,1,10,23,48,29,33,77,137.261206,388.418347,6.304348,2448.724363,136.040242,0.129473
+src/test/kotlin/git/walhay/modweave/service/VersionServiceTest.kt,`deletes version`,168,175,6,1,8,13,30,22,21,52,72.105716,228.400506,6.769231,1546.095733,85.894207,0.076134
+src/test/kotlin/git/walhay/modweave/service/VersionServiceTest.kt,`rejects deleting missing version`,179,187,8,1,10,19,43,25,29,68,113.929904,330.342708,6.578947,2173.307287,120.739294,0.110114
+src/test/kotlin/git/walhay/modweave/testutils/PostgresTestTemplate.kt,databaseProperties,30,45,16,4,12,20,60,42,32,102,129.458112,510.0,12.6,6426.0,357.0,0.17
+src/test/kotlin/git/walhay/modweave/testutils/StorageTestInfrastructure.kt,trackSession,14,18,5,1,7,13,20,13,20,33,67.757201,142.623627,3.5,499.182695,27.732372,0.047541
+src/test/kotlin/git/walhay/modweave/testutils/StorageTestInfrastructure.kt,get,59,60,2,1,4,1,4,1,5,5,8.0,11.60964,2.0,23.219281,1.28996,0.00387
+src/test/kotlin/git/walhay/modweave/testutils/TestFixtures.kt,category,20,25,5,1,6,9,15,11,15,26,44.0391,101.579155,3.666667,372.456903,20.69205,0.03386
+src/test/kotlin/git/walhay/modweave/testutils/TestFixtures.kt,user,25,30,5,1,6,9,15,12,15,27,44.0391,105.486046,4.0,421.944184,23.441344,0.035162
+src/test/kotlin/git/walhay/modweave/testutils/TestFixtures.kt,game,30,33,3,1,6,9,13,10,15,23,44.0391,89.858484,3.333333,299.528279,16.64046,0.029953
+src/test/kotlin/git/walhay/modweave/testutils/TestFixtures.kt,mod,33,50,17,1,8,27,48,36,35,84,152.381963,430.859773,5.333333,2297.918792,127.662155,0.14362
+src/test/kotlin/git/walhay/modweave/testutils/TestFixtures.kt,version,50,55,5,1,6,9,16,12,15,28,44.0391,109.392937,4.0,437.571747,24.309541,0.036464
+src/test/kotlin/git/walhay/modweave/testutils/TestFixtures.kt,collection,55,57,2,1,6,7,12,9,13,21,35.161259,77.709234,3.857143,299.735617,16.651979,0.025903
+src/test/kotlin/git/walhay/modweave/testutils/TestFixtures.kt,comment,57,60,3,1,5,10,15,10,15,25,44.828921,97.672265,2.5,244.180662,13.565592,0.032557
+src/test/kotlin/git/walhay/modweave/testutils/TestFixtures.kt,image,60,79,19,3,13,23,52,33,36,85,152.147641,439.443625,9.326087,4098.28946,227.682748,0.146481
+src/test/kotlin/git/walhay/modweave/testutils/TestFixtures.kt,archive,79,83,5,1,7,10,18,13,17,31,52.870765,126.711348,4.55,576.536634,32.029813,0.042237
+src/test/kotlin/git/walhay/modweave/testutils/TestTypeDisplayNameGenerator.kt,generateDisplayNameForClass,17,19,2,1,9,6,10,7,15,17,44.0391,66.41714,5.25,348.689986,19.371666,0.022139
+src/test/kotlin/git/walhay/modweave/testutils/TestTypeDisplayNameGenerator.kt,generateDisplayNameForNestedClass,19,22,3,1,9,6,10,7,15,17,44.0391,66.41714,5.25,348.689986,19.371666,0.022139
+src/test/kotlin/git/walhay/modweave/testutils/TestTypeDisplayNameGenerator.kt,generateDisplayNameForMethod,22,28,6,1,9,10,22,13,19,35,61.748606,148.677463,5.85,869.763158,48.320175,0.049559
+src/test/kotlin/git/walhay/modweave/testutils/TestTypeDisplayNameGeneratorTest.kt,`unannotated method uses the default label`,10,12,3,1,8,6,12,6,14,18,39.509775,68.532389,4.0,274.129554,15.22942,0.022844
+src/test/kotlin/git/walhay/modweave/testutils/TestTypeDisplayNameGeneratorTest.kt,`method annotations keep their priority when several are present`,15,17,3,1,8,6,12,6,14,18,39.509775,68.532389,4.0,274.129554,15.22942,0.022844
+src/test/kotlin/git/walhay/modweave/testutils/TestTypeDisplayNameGeneratorTest.kt,`class and method annotations participate in the same priority order`,20,22,3,1,8,6,12,6,14,18,39.509775,68.532389,4.0,274.129554,15.22942,0.022844
+src/test/kotlin/git/walhay/modweave/testutils/TestTypeDisplayNameGeneratorTest.kt,label,24,27,3,1,10,10,19,12,20,31,66.438562,133.979771,6.0,803.878626,44.659924,0.04466
+src/test/kotlin/git/walhay/modweave/testutils/TestTypeDisplayNameGeneratorTest.kt,example,28,28,1,1,4,1,4,1,5,5,8.0,11.60964,2.0,23.219281,1.28996,0.00387
+src/test/kotlin/git/walhay/modweave/testutils/TestTypeDisplayNameGeneratorTest.kt,example,32,32,1,1,4,1,4,1,5,5,8.0,11.60964,2.0,23.219281,1.28996,0.00387
+src/test/kotlin/git/walhay/modweave/testutils/TestTypeDisplayNameGeneratorTest.kt,example,37,37,1,1,4,1,4,1,5,5,8.0,11.60964,2.0,23.219281,1.28996,0.00387
