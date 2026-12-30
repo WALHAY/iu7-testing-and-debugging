@@ -13,4 +13,4 @@ python3 benchmarks/report.py
 
 Для просмотра скачайте HTML и откройте его в браузере. Новый отчёт создаётся в `build/lab03/results/`. Параметр `--iterations 100` задаёт число прогонов полного эксперимента.
 
-Исходная ветка GitLab `testing/lab03`, коммит `2897ec6`. [Все работы](https://github.com/WALHAY/iu7-testing/tree/main)
+Исходная ветка GitLab `testing/lab03`, коммит `2897ec6`. [Все работы](https://github.com/WALHAY/iu7-testing-and-debugging/tree/main)
