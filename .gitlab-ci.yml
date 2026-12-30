@@ -1,0 +1,10 @@
+stages:
+  - test
+
+lab04:
+  stage: test
+  tags:
+    - shell
+  script:
+    - python3 -m unittest discover -s loadtests -p 'test_*.py'
+    - node --test loadtests/test_charts.cjs

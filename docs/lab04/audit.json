@@ -1,0 +1,782 @@
+{
+  "experiment": "experiment-20261029-152008-87f959",
+  "passed": true,
+  "errors": [],
+  "runs": [
+    {
+      "name": "ramp-01",
+      "passed": true,
+      "errors": [],
+      "requests": 15461,
+      "raw_sha256": "13aa7743dd88680353e6d2b7ffe05d7524b18c7e28bc85086709bb336254b2c1",
+      "outcomes": {
+        "success": 13831,
+        "failure": 1630
+      },
+      "http_statuses": {
+        "200": 13831,
+        "0": 1630
+      },
+      "clock_drift_seconds": 0.0008139610290527344,
+      "steady_invalid_fraction": null,
+      "resources": {
+        "app": {
+          "samples": 101,
+          "max_gap_seconds": 4.584326267242432,
+          "first_seconds": 2.275568962097168,
+          "last_seconds": 458.0388722419739
+        },
+        "postgres": {
+          "samples": 101,
+          "max_gap_seconds": 4.584326267242432,
+          "first_seconds": 2.275568962097168,
+          "last_seconds": 458.0388722419739
+        },
+        "redis": {
+          "samples": 101,
+          "max_gap_seconds": 4.584326267242432,
+          "first_seconds": 2.275568962097168,
+          "last_seconds": 458.0388722419739
+        },
+        "seaweedfs": {
+          "samples": 101,
+          "max_gap_seconds": 4.584326267242432,
+          "first_seconds": 2.275568962097168,
+          "last_seconds": 458.0388722419739
+        },
+        "k6": {
+          "samples": 101,
+          "max_gap_seconds": 4.584326267242432,
+          "first_seconds": 2.275568962097168,
+          "last_seconds": 458.0388722419739
+        }
+      },
+      "teardown_counter_resets": []
+    },
+    {
+      "name": "stress-01",
+      "passed": true,
+      "errors": [],
+      "requests": 12184,
+      "raw_sha256": "806484ec1d01ac8e8aa2ffb63fb66b54df5b26255002651db28244a17d435cfa",
+      "outcomes": {
+        "success": 5258,
+        "failure": 6926
+      },
+      "http_statuses": {
+        "200": 5258,
+        "0": 6926
+      },
+      "clock_drift_seconds": 0.0007791519165039062,
+      "steady_invalid_fraction": null,
+      "resources": {
+        "app": {
+          "samples": 131,
+          "max_gap_seconds": 4.581557035446167,
+          "first_seconds": 2.363798141479492,
+          "last_seconds": 594.8052592277527
+        },
+        "postgres": {
+          "samples": 131,
+          "max_gap_seconds": 4.581557035446167,
+          "first_seconds": 2.363798141479492,
+          "last_seconds": 594.8052592277527
+        },
+        "redis": {
+          "samples": 131,
+          "max_gap_seconds": 4.581557035446167,
+          "first_seconds": 2.363798141479492,
+          "last_seconds": 594.8052592277527
+        },
+        "seaweedfs": {
+          "samples": 131,
+          "max_gap_seconds": 4.581557035446167,
+          "first_seconds": 2.363798141479492,
+          "last_seconds": 594.8052592277527
+        },
+        "k6": {
+          "samples": 131,
+          "max_gap_seconds": 4.581557035446167,
+          "first_seconds": 2.363798141479492,
+          "last_seconds": 594.8052592277527
+        }
+      },
+      "teardown_counter_resets": []
+    },
+    {
+      "name": "soak-01",
+      "passed": true,
+      "errors": [],
+      "requests": 69342,
+      "raw_sha256": "b2bb2719e21a6c9753af5c0bbb05b964cb13aaf63bc7ec21aa9b1f4f6ea114c8",
+      "outcomes": {
+        "success": 69342
+      },
+      "http_statuses": {
+        "200": 69342
+      },
+      "clock_drift_seconds": 0.0008552074432373047,
+      "steady_invalid_fraction": 0.0,
+      "resources": {
+        "app": {
+          "samples": 404,
+          "max_gap_seconds": 4.609835863113403,
+          "first_seconds": 2.423532009124756,
+          "last_seconds": 1844.1750798225403
+        },
+        "postgres": {
+          "samples": 404,
+          "max_gap_seconds": 4.609835863113403,
+          "first_seconds": 2.423532009124756,
+          "last_seconds": 1844.1750798225403
+        },
+        "redis": {
+          "samples": 404,
+          "max_gap_seconds": 4.609835863113403,
+          "first_seconds": 2.423532009124756,
+          "last_seconds": 1844.1750798225403
+        },
+        "seaweedfs": {
+          "samples": 404,
+          "max_gap_seconds": 4.609835863113403,
+          "first_seconds": 2.423532009124756,
+          "last_seconds": 1844.1750798225403
+        },
+        "k6": {
+          "samples": 404,
+          "max_gap_seconds": 4.609835863113403,
+          "first_seconds": 2.423532009124756,
+          "last_seconds": 1844.1750798225403
+        }
+      },
+      "teardown_counter_resets": [
+        {
+          "component": "k6",
+          "seconds": 1844.1750798225403,
+          "counter": "disk_read_bytes"
+        }
+      ]
+    },
+    {
+      "name": "soak10-01",
+      "passed": true,
+      "errors": [],
+      "requests": 71508,
+      "raw_sha256": "508ffa3d48397b504b9397333848191fa7a6af6c2d18c79adf8d4d1108e45df0",
+      "outcomes": {
+        "success": 64367,
+        "rejected": 7141
+      },
+      "http_statuses": {
+        "200": 64367,
+        "400": 4297,
+        "401": 1433,
+        "404": 1411
+      },
+      "clock_drift_seconds": 0.000759124755859375,
+      "steady_invalid_fraction": 0.09992776306284613,
+      "resources": {
+        "app": {
+          "samples": 403,
+          "max_gap_seconds": 4.598384141921997,
+          "first_seconds": 2.4367570877075195,
+          "last_seconds": 1840.0843238830566
+        },
+        "postgres": {
+          "samples": 403,
+          "max_gap_seconds": 4.598384141921997,
+          "first_seconds": 2.4367570877075195,
+          "last_seconds": 1840.0843238830566
+        },
+        "redis": {
+          "samples": 403,
+          "max_gap_seconds": 4.598384141921997,
+          "first_seconds": 2.4367570877075195,
+          "last_seconds": 1840.0843238830566
+        },
+        "seaweedfs": {
+          "samples": 403,
+          "max_gap_seconds": 4.598384141921997,
+          "first_seconds": 2.4367570877075195,
+          "last_seconds": 1840.0843238830566
+        },
+        "k6": {
+          "samples": 403,
+          "max_gap_seconds": 4.598384141921997,
+          "first_seconds": 2.4367570877075195,
+          "last_seconds": 1840.0843238830566
+        }
+      },
+      "teardown_counter_resets": []
+    },
+    {
+      "name": "soak20-01",
+      "passed": true,
+      "errors": [],
+      "requests": 74232,
+      "raw_sha256": "56fcbf2b4272f0bc0fde405b3433d4481ba168bb4e6e02a1567a4762b5289e23",
+      "outcomes": {
+        "success": 59397,
+        "rejected": 14835
+      },
+      "http_statuses": {
+        "200": 59397,
+        "400": 8910,
+        "404": 2965,
+        "401": 2960
+      },
+      "clock_drift_seconds": 0.0008530616760253906,
+      "steady_invalid_fraction": 0.1998991372142789,
+      "resources": {
+        "app": {
+          "samples": 404,
+          "max_gap_seconds": 4.609796047210693,
+          "first_seconds": 2.427901029586792,
+          "last_seconds": 1844.474655866623
+        },
+        "postgres": {
+          "samples": 404,
+          "max_gap_seconds": 4.609796047210693,
+          "first_seconds": 2.427901029586792,
+          "last_seconds": 1844.474655866623
+        },
+        "redis": {
+          "samples": 404,
+          "max_gap_seconds": 4.609796047210693,
+          "first_seconds": 2.427901029586792,
+          "last_seconds": 1844.474655866623
+        },
+        "seaweedfs": {
+          "samples": 404,
+          "max_gap_seconds": 4.609796047210693,
+          "first_seconds": 2.427901029586792,
+          "last_seconds": 1844.474655866623
+        },
+        "k6": {
+          "samples": 404,
+          "max_gap_seconds": 4.609796047210693,
+          "first_seconds": 2.427901029586792,
+          "last_seconds": 1844.474655866623
+        }
+      },
+      "teardown_counter_resets": []
+    },
+    {
+      "name": "ramp-02",
+      "passed": true,
+      "errors": [],
+      "requests": 15397,
+      "raw_sha256": "6de1f5822a406caba9ca4724a97c39a527c44d2861303a22f03b1d09334aa338",
+      "outcomes": {
+        "success": 13687,
+        "failure": 1710
+      },
+      "http_statuses": {
+        "200": 13687,
+        "0": 1710
+      },
+      "clock_drift_seconds": 0.0006420612335205078,
+      "steady_invalid_fraction": null,
+      "resources": {
+        "app": {
+          "samples": 101,
+          "max_gap_seconds": 4.604621171951294,
+          "first_seconds": 2.389962911605835,
+          "last_seconds": 459.70387601852417
+        },
+        "postgres": {
+          "samples": 101,
+          "max_gap_seconds": 4.604621171951294,
+          "first_seconds": 2.389962911605835,
+          "last_seconds": 459.70387601852417
+        },
+        "redis": {
+          "samples": 101,
+          "max_gap_seconds": 4.604621171951294,
+          "first_seconds": 2.389962911605835,
+          "last_seconds": 459.70387601852417
+        },
+        "seaweedfs": {
+          "samples": 101,
+          "max_gap_seconds": 4.604621171951294,
+          "first_seconds": 2.389962911605835,
+          "last_seconds": 459.70387601852417
+        },
+        "k6": {
+          "samples": 101,
+          "max_gap_seconds": 4.604621171951294,
+          "first_seconds": 2.389962911605835,
+          "last_seconds": 459.70387601852417
+        }
+      },
+      "teardown_counter_resets": []
+    },
+    {
+      "name": "stress-02",
+      "passed": true,
+      "errors": [],
+      "requests": 12031,
+      "raw_sha256": "8765b6571d6e6f9492200837855b8ead5733664d82c257d13110910dc894453b",
+      "outcomes": {
+        "success": 5102,
+        "failure": 6929
+      },
+      "http_statuses": {
+        "200": 5102,
+        "0": 6929
+      },
+      "clock_drift_seconds": 0.001280069351196289,
+      "steady_invalid_fraction": null,
+      "resources": {
+        "app": {
+          "samples": 131,
+          "max_gap_seconds": 4.594455003738403,
+          "first_seconds": 2.3605639934539795,
+          "last_seconds": 596.4918677806854
+        },
+        "postgres": {
+          "samples": 131,
+          "max_gap_seconds": 4.594455003738403,
+          "first_seconds": 2.3605639934539795,
+          "last_seconds": 596.4918677806854
+        },
+        "redis": {
+          "samples": 131,
+          "max_gap_seconds": 4.594455003738403,
+          "first_seconds": 2.3605639934539795,
+          "last_seconds": 596.4918677806854
+        },
+        "seaweedfs": {
+          "samples": 131,
+          "max_gap_seconds": 4.594455003738403,
+          "first_seconds": 2.3605639934539795,
+          "last_seconds": 596.4918677806854
+        },
+        "k6": {
+          "samples": 131,
+          "max_gap_seconds": 4.594455003738403,
+          "first_seconds": 2.3605639934539795,
+          "last_seconds": 596.4918677806854
+        }
+      },
+      "teardown_counter_resets": []
+    },
+    {
+      "name": "soak-02",
+      "passed": true,
+      "errors": [],
+      "requests": 69078,
+      "raw_sha256": "aa878bdc91a5d1784da428d5992ff4b1e3d5c46701a09801fe174261a469b910",
+      "outcomes": {
+        "success": 69078
+      },
+      "http_statuses": {
+        "200": 69078
+      },
+      "clock_drift_seconds": 0.0007851123809814453,
+      "steady_invalid_fraction": 0.0,
+      "resources": {
+        "app": {
+          "samples": 403,
+          "max_gap_seconds": 4.608360052108765,
+          "first_seconds": 2.436314821243286,
+          "last_seconds": 1841.08780503273
+        },
+        "postgres": {
+          "samples": 403,
+          "max_gap_seconds": 4.608360052108765,
+          "first_seconds": 2.436314821243286,
+          "last_seconds": 1841.08780503273
+        },
+        "redis": {
+          "samples": 403,
+          "max_gap_seconds": 4.608360052108765,
+          "first_seconds": 2.436314821243286,
+          "last_seconds": 1841.08780503273
+        },
+        "seaweedfs": {
+          "samples": 403,
+          "max_gap_seconds": 4.608360052108765,
+          "first_seconds": 2.436314821243286,
+          "last_seconds": 1841.08780503273
+        },
+        "k6": {
+          "samples": 403,
+          "max_gap_seconds": 4.608360052108765,
+          "first_seconds": 2.436314821243286,
+          "last_seconds": 1841.08780503273
+        }
+      },
+      "teardown_counter_resets": []
+    },
+    {
+      "name": "soak10-02",
+      "passed": true,
+      "errors": [],
+      "requests": 72180,
+      "raw_sha256": "267e703ce332b6d1d700ef114d7fcc04ba27e8348ba9b5cd91de4cc2fbbfce71",
+      "outcomes": {
+        "success": 64965,
+        "rejected": 7215
+      },
+      "http_statuses": {
+        "200": 64965,
+        "400": 4341,
+        "401": 1447,
+        "404": 1427
+      },
+      "clock_drift_seconds": 0.0007901191711425781,
+      "steady_invalid_fraction": 0.09997194557441437,
+      "resources": {
+        "app": {
+          "samples": 403,
+          "max_gap_seconds": 4.6037070751190186,
+          "first_seconds": 2.434494972229004,
+          "last_seconds": 1840.4536430835724
+        },
+        "postgres": {
+          "samples": 403,
+          "max_gap_seconds": 4.6037070751190186,
+          "first_seconds": 2.434494972229004,
+          "last_seconds": 1840.4536430835724
+        },
+        "redis": {
+          "samples": 403,
+          "max_gap_seconds": 4.6037070751190186,
+          "first_seconds": 2.434494972229004,
+          "last_seconds": 1840.4536430835724
+        },
+        "seaweedfs": {
+          "samples": 403,
+          "max_gap_seconds": 4.6037070751190186,
+          "first_seconds": 2.434494972229004,
+          "last_seconds": 1840.4536430835724
+        },
+        "k6": {
+          "samples": 403,
+          "max_gap_seconds": 4.6037070751190186,
+          "first_seconds": 2.434494972229004,
+          "last_seconds": 1840.4536430835724
+        }
+      },
+      "teardown_counter_resets": []
+    },
+    {
+      "name": "soak20-02",
+      "passed": true,
+      "errors": [],
+      "requests": 74202,
+      "raw_sha256": "688dab1f63f6d738b4120d282bf8f53dead0f7ef6a38dc73b066f9f873d79ab3",
+      "outcomes": {
+        "success": 59375,
+        "rejected": 14827
+      },
+      "http_statuses": {
+        "200": 59375,
+        "400": 8904,
+        "404": 2961,
+        "401": 2962
+      },
+      "clock_drift_seconds": 0.005944967269897461,
+      "steady_invalid_fraction": 0.1998036060118382,
+      "resources": {
+        "app": {
+          "samples": 403,
+          "max_gap_seconds": 4.602731943130493,
+          "first_seconds": 2.4527859687805176,
+          "last_seconds": 1840.9447569847107
+        },
+        "postgres": {
+          "samples": 403,
+          "max_gap_seconds": 4.602731943130493,
+          "first_seconds": 2.4527859687805176,
+          "last_seconds": 1840.9447569847107
+        },
+        "redis": {
+          "samples": 403,
+          "max_gap_seconds": 4.602731943130493,
+          "first_seconds": 2.4527859687805176,
+          "last_seconds": 1840.9447569847107
+        },
+        "seaweedfs": {
+          "samples": 403,
+          "max_gap_seconds": 4.602731943130493,
+          "first_seconds": 2.4527859687805176,
+          "last_seconds": 1840.9447569847107
+        },
+        "k6": {
+          "samples": 403,
+          "max_gap_seconds": 4.602731943130493,
+          "first_seconds": 2.4527859687805176,
+          "last_seconds": 1840.9447569847107
+        }
+      },
+      "teardown_counter_resets": []
+    },
+    {
+      "name": "ramp-03",
+      "passed": true,
+      "errors": [],
+      "requests": 15446,
+      "raw_sha256": "f3132270435ae80f5261fcd92fd01e7a4d6e9c7da3516046b77f7e12e233a23f",
+      "outcomes": {
+        "success": 13807,
+        "failure": 1639
+      },
+      "http_statuses": {
+        "200": 13807,
+        "0": 1639
+      },
+      "clock_drift_seconds": 0.0006191730499267578,
+      "steady_invalid_fraction": null,
+      "resources": {
+        "app": {
+          "samples": 101,
+          "max_gap_seconds": 4.612813711166382,
+          "first_seconds": 2.390619993209839,
+          "last_seconds": 459.76613092422485
+        },
+        "postgres": {
+          "samples": 101,
+          "max_gap_seconds": 4.612813711166382,
+          "first_seconds": 2.390619993209839,
+          "last_seconds": 459.76613092422485
+        },
+        "redis": {
+          "samples": 101,
+          "max_gap_seconds": 4.612813711166382,
+          "first_seconds": 2.390619993209839,
+          "last_seconds": 459.76613092422485
+        },
+        "seaweedfs": {
+          "samples": 101,
+          "max_gap_seconds": 4.612813711166382,
+          "first_seconds": 2.390619993209839,
+          "last_seconds": 459.76613092422485
+        },
+        "k6": {
+          "samples": 101,
+          "max_gap_seconds": 4.612813711166382,
+          "first_seconds": 2.390619993209839,
+          "last_seconds": 459.76613092422485
+        }
+      },
+      "teardown_counter_resets": []
+    },
+    {
+      "name": "stress-03",
+      "passed": true,
+      "errors": [],
+      "requests": 11981,
+      "raw_sha256": "a45dad5bdf37d4ef8ada828a6dbb36c9ac586122d1546b5c24af5fdf4a40b622",
+      "outcomes": {
+        "success": 5051,
+        "failure": 6930
+      },
+      "http_statuses": {
+        "200": 5051,
+        "0": 6930
+      },
+      "clock_drift_seconds": 0.0009179115295410156,
+      "steady_invalid_fraction": null,
+      "resources": {
+        "app": {
+          "samples": 131,
+          "max_gap_seconds": 4.593647003173828,
+          "first_seconds": 2.3582777976989746,
+          "last_seconds": 596.5276160240173
+        },
+        "postgres": {
+          "samples": 131,
+          "max_gap_seconds": 4.593647003173828,
+          "first_seconds": 2.3582777976989746,
+          "last_seconds": 596.5276160240173
+        },
+        "redis": {
+          "samples": 131,
+          "max_gap_seconds": 4.593647003173828,
+          "first_seconds": 2.3582777976989746,
+          "last_seconds": 596.5276160240173
+        },
+        "seaweedfs": {
+          "samples": 131,
+          "max_gap_seconds": 4.593647003173828,
+          "first_seconds": 2.3582777976989746,
+          "last_seconds": 596.5276160240173
+        },
+        "k6": {
+          "samples": 131,
+          "max_gap_seconds": 4.593647003173828,
+          "first_seconds": 2.3582777976989746,
+          "last_seconds": 596.5276160240173
+        }
+      },
+      "teardown_counter_resets": []
+    },
+    {
+      "name": "soak-03",
+      "passed": true,
+      "errors": [],
+      "requests": 68796,
+      "raw_sha256": "4a250d853e03edd1ec1c2fe7321ad635a18b4cad4b241b09f2c8115b6391afd0",
+      "outcomes": {
+        "success": 68796
+      },
+      "http_statuses": {
+        "200": 68796
+      },
+      "clock_drift_seconds": 0.0008952617645263672,
+      "steady_invalid_fraction": 0.0,
+      "resources": {
+        "app": {
+          "samples": 405,
+          "max_gap_seconds": 4.601034164428711,
+          "first_seconds": 2.4284279346466064,
+          "last_seconds": 1843.305995941162
+        },
+        "postgres": {
+          "samples": 405,
+          "max_gap_seconds": 4.601034164428711,
+          "first_seconds": 2.4284279346466064,
+          "last_seconds": 1843.305995941162
+        },
+        "redis": {
+          "samples": 405,
+          "max_gap_seconds": 4.601034164428711,
+          "first_seconds": 2.4284279346466064,
+          "last_seconds": 1843.305995941162
+        },
+        "seaweedfs": {
+          "samples": 405,
+          "max_gap_seconds": 4.601034164428711,
+          "first_seconds": 2.4284279346466064,
+          "last_seconds": 1843.305995941162
+        },
+        "k6": {
+          "samples": 405,
+          "max_gap_seconds": 4.601034164428711,
+          "first_seconds": 2.4284279346466064,
+          "last_seconds": 1843.305995941162
+        }
+      },
+      "teardown_counter_resets": []
+    },
+    {
+      "name": "soak10-03",
+      "passed": true,
+      "errors": [],
+      "requests": 72006,
+      "raw_sha256": "4971d5f777e8c507da5861dea8d68eb8faa530ff21362d413f6d18151823edff",
+      "outcomes": {
+        "success": 64809,
+        "rejected": 7197
+      },
+      "http_statuses": {
+        "200": 64809,
+        "400": 4330,
+        "401": 1444,
+        "404": 1423
+      },
+      "clock_drift_seconds": 0.0008461475372314453,
+      "steady_invalid_fraction": 0.09994237607342131,
+      "resources": {
+        "app": {
+          "samples": 405,
+          "max_gap_seconds": 4.593843221664429,
+          "first_seconds": 2.423677921295166,
+          "last_seconds": 1843.6605308055878
+        },
+        "postgres": {
+          "samples": 405,
+          "max_gap_seconds": 4.593843221664429,
+          "first_seconds": 2.423677921295166,
+          "last_seconds": 1843.6605308055878
+        },
+        "redis": {
+          "samples": 405,
+          "max_gap_seconds": 4.593843221664429,
+          "first_seconds": 2.423677921295166,
+          "last_seconds": 1843.6605308055878
+        },
+        "seaweedfs": {
+          "samples": 405,
+          "max_gap_seconds": 4.593843221664429,
+          "first_seconds": 2.423677921295166,
+          "last_seconds": 1843.6605308055878
+        },
+        "k6": {
+          "samples": 405,
+          "max_gap_seconds": 4.593843221664429,
+          "first_seconds": 2.423677921295166,
+          "last_seconds": 1843.6605308055878
+        }
+      },
+      "teardown_counter_resets": []
+    },
+    {
+      "name": "soak20-03",
+      "passed": true,
+      "errors": [],
+      "requests": 74448,
+      "raw_sha256": "54351d780368cd3d1b9c3504ee26ec817e27cc194a4117251682a306ba18cb31",
+      "outcomes": {
+        "success": 59566,
+        "rejected": 14882
+      },
+      "http_statuses": {
+        "200": 59566,
+        "400": 8937,
+        "404": 2972,
+        "401": 2973
+      },
+      "clock_drift_seconds": 0.00090789794921875,
+      "steady_invalid_fraction": 0.19994561892461424,
+      "resources": {
+        "app": {
+          "samples": 404,
+          "max_gap_seconds": 4.627586126327515,
+          "first_seconds": 2.410945177078247,
+          "last_seconds": 1842.1755380630493
+        },
+        "postgres": {
+          "samples": 404,
+          "max_gap_seconds": 4.627586126327515,
+          "first_seconds": 2.410945177078247,
+          "last_seconds": 1842.1755380630493
+        },
+        "redis": {
+          "samples": 404,
+          "max_gap_seconds": 4.627586126327515,
+          "first_seconds": 2.410945177078247,
+          "last_seconds": 1842.1755380630493
+        },
+        "seaweedfs": {
+          "samples": 404,
+          "max_gap_seconds": 4.627586126327515,
+          "first_seconds": 2.410945177078247,
+          "last_seconds": 1842.1755380630493
+        },
+        "k6": {
+          "samples": 404,
+          "max_gap_seconds": 4.627586126327515,
+          "first_seconds": 2.410945177078247,
+          "last_seconds": 1842.1755380630493
+        }
+      },
+      "teardown_counter_resets": []
+    }
+  ],
+  "scenario_counts": {
+    "ramp": 3,
+    "stress": 3,
+    "soak": 3,
+    "soak10": 3,
+    "soak20": 3
+  },
+  "limitations": [
+    "Docker на macOS: разделение физических ядер из п. 12 не подтверждено.",
+    "docker stats: округлённые отсчёты, ожидание 2 с плюс время команды; короткие пики между отсчётами не видны.",
+    "Задержка HTTP не включает установление соединения и ожидание свободного соединения."
+  ],
+  "rejected_newer_experiments": []
+}
