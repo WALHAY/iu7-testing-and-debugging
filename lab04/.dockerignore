@@ -1,0 +1,12 @@
+.git
+.gradle
+.kotlin
+**/build
+builds
+artifacts
+logs
+.idea
+.env
+venv
+.venv
+**/__pycache__

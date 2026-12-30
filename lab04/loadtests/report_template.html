@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title · ModWeave</title>
+<style>
+:root { color-scheme: light; font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; color: #17263c; background: #f4f6fa; font-synthesis: none; --header-height: 92px; scroll-padding-top: var(--header-height); }
+* { box-sizing: border-box; } body { margin: 0; font-size: 14px; line-height: 1.6; }
+main { max-width: 1200px; margin: auto; padding: 40px 28px 32px; }
+.report-header { position: sticky; top: 0; z-index: 5; background: white; border-bottom: 1px solid #dfe5ee; box-shadow: 0 3px 12px #17263c08; }
+.header-content { display: flex; align-items: center; gap: 24px; max-width: 1200px; margin: auto; padding: 12px 28px; }
+.header-brand { flex-shrink: 0; color: #17263c; font-size: 16px; font-weight: 700; }
+.header-brand span { display: block; color: #5b6d85; font-size: 11px; font-weight: 400; }
+h1 { font-size: clamp(27px, 3.3vw, 36px); letter-spacing: -1.2px; line-height: 1.2; margin: 9px 0 12px; }
+h2 { font-size: 20px; letter-spacing: -.3px; line-height: 1.35; margin: 0 0 12px; } h3 { font-size: 17px; line-height: 1.4; }
+p { margin: 0 0 14px; } p:last-child { margin-bottom: 0; }
+a { color: #2563eb; text-decoration: none; text-underline-offset: 3px; } a:hover { text-decoration: underline; }
+p a, footer a { text-decoration: underline; }
+.eyebrow { color: #5b6d85; font-size: 11px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; }
+.page-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
+.intro { color: #5b6d85; max-width: 78ch; font-size: 14px; }
+.run-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; flex-shrink: 0; color: #5b6d85; font-size: 12px; }
+.page-nav { display: flex; flex-wrap: wrap; gap: 12px 24px; border-block: 1px solid #dfe5ee; padding: 14px 0; margin-bottom: 24px; font-size: 13px; }
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 0 0 24px; }
+.kpis > div { min-width: 0; background: white; border: 1px solid #dfe5ee; border-radius: 12px; padding: 18px 20px; }
+.kpis strong { display: block; font-size: clamp(22px, 2.4vw, 28px); font-weight: 650; line-height: 1.25; letter-spacing: -.8px; font-variant-numeric: tabular-nums; }
+.kpis span { display: block; color: #5b6d85; font-size: 12px; margin-top: 8px; }
+.card, .chart-card, details { min-width: 0; background: white; border: 1px solid #dfe5ee; border-radius: 12px; margin: 0 0 16px; }
+.card { padding: 22px; } .section-intro, .note, .chart-help { color: #5b6d85; font-size: 13px; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 34px 0 16px; }
+.section-heading h2 { margin: 4px 0 0; } .section-heading > a { font-size: 13px; flex-shrink: 0; }
+.filters { display: grid; flex: 1; min-width: 0; grid-template-columns: 1.5fr 1fr 1.15fr .8fr; gap: 14px; }
+.filters > div { min-width: 0; } label { display: block; font-size: 12px; color: #52647c; margin-bottom: 4px; }
+select, button { font: inherit; border: 1px solid #cbd5e1; border-radius: 8px; background: white; color: #17263c; padding: 9px 12px; }
+select { width: 100%; min-height: 42px; font-size: 13px; font-weight: 600; } button { cursor: pointer; }
+:focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; } [hidden] { display: none !important; }
+.selected-summary { margin: 0; font-size: 15px; font-weight: 600; }
+#shown { margin-top: 8px; } .note { border-left: 3px solid #cbd5e1; padding-left: 12px; }
+.result-panel { margin-top: 32px; } .chart-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
+.chart-nav a { border: 1px solid #dfe5ee; background: white; border-radius: 7px; padding: 7px 12px; font-size: 13px; }
+.chart-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; margin: 0 0 16px; }
+.chart-card { margin: 0; padding: 22px 18px 14px; scroll-margin-top: 20px; }
+.chart-card h3 { font-size: 18px; margin: 0 0 8px; } .chart-card figcaption p { margin: 0 0 14px; font-size: 13px; color: #5b6d85; max-width: 105ch; }
+.chart-host { overflow-x: auto; } svg { display: block; width: 100%; min-width: 640px; height: auto; }
+svg text { font: 14px system-ui, sans-serif; fill: #52647c; } svg .axis-label { font-size: 13px; } svg [tabindex]:focus { outline: 2px solid #17263c; }
+.export { font-size: 12px; padding: 6px 10px; margin-top: 6px; } .export:hover { background: #f4f6fa; border-color: #94a3b8; }
+.table-scroll { overflow-x: auto; margin: 14px 0 0; } table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; font-size: 13px; }
+caption { text-align: left; font-size: 12px; color: #5b6d85; padding: 0 0 12px; }
+th, td { text-align: right; padding: 12px 10px; border-bottom: 1px solid #edf1f5; white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; } thead th { font-size: 11px; color: #52647c; font-weight: 600; background: #fafbfd; }
+tbody th { font-weight: 500; } tbody tr:last-child > * { border-bottom: 0; } tbody tr:hover > * { background: #f8faff; }
+.overview-table th:first-child { white-space: normal; min-width: 205px; } .overview-table a { font-weight: 600; }
+.selected-percentile { background: #eff5ff; box-shadow: inset 0 -2px #2563eb; }
+#comparison-table table + table { margin-top: 24px; }
+details { overflow: hidden; } details.card { padding: 0; } summary { padding: 18px 22px; cursor: pointer; font-size: 14px; font-weight: 600; }
+details[open] > summary { border-bottom: 1px solid #edf1f5; } details > p { margin: 16px 22px; }
+details > .table-scroll { margin: 18px 22px; } details > pre { margin: 18px 22px; }
+.detail-content { padding: 20px 22px; } .detail-content > .table-scroll:first-child { margin-top: 0; }
+#conclusions details { border-left: 3px solid #2563eb; } #conclusions p { color: #44566a; }
+#details details { overflow-x: auto; } #details table { margin: 18px 0; } #details details > table { width: calc(100% - 44px); margin-inline: 22px; }
+.status { display: inline-block; padding: 4px 9px; border-radius: 6px; font-size: 12px; font-weight: 600; background: #e9eef5; color: #52647c; }
+.ok { color: #16603e; background: #e8f5ed; } .bad { color: #9b3525; background: #fff0e9; }
+pre { max-height: 340px; overflow: auto; font-size: 12px; background: #f8fafc; border-radius: 6px; padding: 14px; }
+.data-links { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 13px; margin: 18px 0; }
+.tooltip { position: fixed; z-index: 10; max-width: min(360px, calc(100vw - 24px)); padding: 10px 12px; color: white; background: #17263c; border-radius: 7px; font-size: 13px; pointer-events: none; white-space: pre-line; box-shadow: 0 3px 16px #17263c22; }
+footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px 20px; border-top: 1px solid #dfe5ee; margin-top: 30px; padding-top: 18px; font-size: 12px; color: #5b6d85; }
+.skip-link { position: absolute; top: -80px; left: 16px; z-index: 20; padding: 12px; background: white; } .skip-link:focus { top: 8px; }
+#overview, #filters, #comparison, #methodology, #sources { scroll-margin-top: 20px; }
+@media(max-width: 1000px) { .header-brand { display: none; } .run-meta { align-items: flex-start; } .page-header { flex-direction: column; gap: 14px; } .run-meta { flex-direction: row; align-items: center; } }
+@media(max-width: 650px) { :root { --header-height: 155px; } main { padding: 24px 14px; } .header-content { padding: 10px 14px; } h1 { letter-spacing: -.8px; } h2 { font-size: 19px; } .page-nav { gap: 10px 18px; } .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .kpis > div { padding: 16px 14px; } .kpis strong { font-size: 22px; } .filters { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 10px; } .filters label { font-size: 11px; } .filters select { min-height: 40px; padding: 8px 9px; font-size: 12px; } .card { padding: 16px; } .chart-card { padding: 17px 12px 12px; } .chart-card h3 { font-size: 17px; } summary { padding: 16px; } .detail-content { padding: 16px; } details > p, details > .table-scroll, details > pre { margin-inline: 16px; } .section-heading { margin-top: 28px; } .section-heading > a { display: none; } .data-links { display: block; overflow-wrap: anywhere; } footer { font-size: 11px; } }
+@media print { body { background: white; } main { max-width: none; margin: 0; padding: 0; } .report-header, .page-nav, .chart-nav, .filters, .export, .tooltip, .skip-link { display: none; } svg { min-width: 0; } .table-scroll { overflow: visible; } .chart-card, .kpis, tr { break-inside: avoid; } .chart-card { border-color: #dfe5ee; } }
+</style></head>
+<body><a class="skip-link" href="#scenario">К выбору прогона</a>
+<header class="report-header" aria-label="Настройки отчёта"><div class="header-content">
+<a class="header-brand" href="#top">ModWeave<span>Нагрузочный отчёт</span></a>
+<div class="filters" role="group" aria-label="Выбор прогона">
+<div><label for="scenario">Сценарий</label><select id="scenario"></select></div>
+<div><label for="trial">Повтор</label><select id="trial"></select></div>
+<div><label for="population">HTTP-операции</label><select id="population"><option value="all">Все операции</option><option value="valid">Валидные операции</option><option value="invalid">Ошибочные операции</option></select></div>
+<div><label for="percentile">Перцентиль</label><select id="percentile"><option value="50">p50 · 50%</option><option value="75">p75 · 75%</option><option value="90">p90 · 90%</option><option value="95" selected>p95 · 95%</option><option value="99">p99 · 99%</option></select></div>
+</div></div></header><main id="top">
+<header class="page-header"><div><div class="eyebrow">ModWeave / Лабораторная работа №4</div><h1>$title</h1>
+<p class="intro">Рост нагрузки, восстановление после перегруза и длительная работа HTTP API с 0%, 10% и 20% ошибочных действий.</p></div>
+<div class="run-meta">$audit_badge<span>Эксперимент · $date</span></div></header>
+<nav class="page-nav" aria-label="Разделы отчёта"><a href="#overview">Обзор</a><a href="#filters">Разбор прогона</a><a href="#comparison">Сравнение 0 / 10 / 20%</a><a href="#methodology">Методика</a><a href="#sources">Исходные данные</a></nav>
+<div class="kpis" role="group" aria-label="Итоги эксперимента"><div><strong>$scenario_count</strong><span>сценариев в полном эксперименте</span></div><div><strong>$count</strong><span>завершённых полных прогонов</span></div><div><strong>$samples</strong><span>HTTP-операций после прогрева</span></div><div><strong>$measurement_time</strong><span>измерений суммарно, без прогрева</span></div></div>
+<section class="card" id="overview" aria-labelledby="overview-heading"><h2 id="overview-heading">Сводка по сценариям</h2>
+<p class="section-intro">Выберите сценарий, чтобы открыть его последний полный повтор. Все сохранённые повторы доступны в подробном отчёте.</p>
+<div class="table-scroll"><table class="overview-table"><caption>Полные прогоны, все HTTP-операции после прогрева. p95 и средний полезный RPS показаны диапазоном между повторами; перцентили не усредняются.</caption><thead><tr><th scope="col">Сценарий</th><th scope="col">Повторы</th><th scope="col">HTTP-операции</th><th scope="col">p95, мс</th><th scope="col">Полезный RPS</th></tr></thead><tbody>$overview_rows</tbody></table></div></section>
+<div class="section-heading"><div><div class="eyebrow">Детальный отчёт</div><h2 id="run-heading">Разбор прогона</h2></div><a href="#overview">К сводке ↑</a></div>
+<section class="card" id="filters" aria-labelledby="run-heading"><p id="selected-summary" class="selected-summary" aria-live="polite"></p><p id="shown" class="section-intro" aria-live="polite"></p></section>
+<div id="run-kpis" class="kpis" role="group" aria-label="Показатели выбранного прогона"></div>
+<div id="conclusions"></div>
+<section class="card" aria-labelledby="statistics-heading"><h2 id="statistics-heading">Статистика прогона</h2><div id="run-statistics" class="table-scroll" tabindex="0" role="region" aria-label="Статистика прогона, таблица с прокруткой"></div></section>
+<details class="card" open><summary>Ступени нагрузки и выполнение SLA</summary><div id="phase-table" class="table-scroll" tabindex="0" role="region" aria-label="Ступени нагрузки, таблица с прокруткой"></div><p class="section-intro">SLA оценивается на постоянных фазах. Прогрев и переходы показаны для контекста; короткие и незавершённые прогоны не подтверждают устойчивость.</p></details>
+<details class="card"><summary>Сравнить все повторы выбранного сценария</summary><div id="percentile-table" class="table-scroll" tabindex="0" role="region" aria-label="Сравнение повторов, таблица с прокруткой"></div></details>
+<section class="result-panel" aria-labelledby="results-heading"><h2 id="results-heading">Задержки, нагрузка и ресурсы</h2>
+<p class="section-intro">На графиках — один повтор; ресурсы всех компонентов показаны отдельными линиями. Настройки прогона доступны в закреплённом хедере. Наведите на точку или перейдите к ней клавишей Tab, чтобы увидеть значение. Каждый график можно сохранить в SVG. На узком экране графики и таблицы можно прокрутить по горизонтали.</p>
+<nav class="chart-nav" aria-label="Группы графиков"><a href="#chart-latency-time">Задержки</a><a href="#chart-throughput">RPS и отказы</a><a href="#chart-resource-cpu_percent">Ресурсы</a></nav>
+<div id="charts" class="chart-grid"></div>
+<p class="chart-help">Временная шкала — минуты и секунды от начала сценария. Полоса над графиком показывает фазы и число виртуальных пользователей (VU). Прогрев виден на графиках и исключён из итогов; нулевые окна RPS сохранены, пустые окна задержки показаны разрывами.</p></section>
+<section class="result-panel" id="comparison" aria-labelledby="comparison-heading"><h2 id="comparison-heading">Влияние ошибочных действий · 0 / 10 / 20%</h2>
+<p class="section-intro">Каждая строка — отдельный полный повтор, только постоянная фаза. Сравнивайте задержку валидных действий и полезный RPS: общий RPS включает быстрые ожидаемые 4xx. Перцентиль выбирается в хедере; ресурсы приведены для всех компонентов.</p>
+<div class="card"><div id="comparison-table" class="table-scroll" tabindex="0" role="region" aria-label="Влияние ошибочных действий, таблицы с прокруткой"></div></div></section>
+<section class="result-panel" aria-labelledby="details-heading"><h2 id="details-heading">Подробности выбранного прогона</h2><p class="section-intro">Статистика отдельных операций, ресурсы всех компонентов, сравнение начала и конца постоянной нагрузки и ссылки на измерения.</p><div id="details"></div></section>
+<section class="result-panel" id="methodology" aria-labelledby="methodology-heading"><h2 id="methodology-heading">Методика и чтение графиков</h2>
+<details><summary id="reading">Как читать этот отчёт</summary><div class="detail-content">
+<p>Начните с «Рост нагрузки»: смотрите, на какой ступени p95 пересёк SLA и появились отказы. Затем откройте «Стресс и восстановление»: вернулись ли задержка, RPS и отказы к норме после перегруза. В трёх длительных сценариях сравните начало и конец нагрузки и влияние ошибочных действий.</p>
+<p>На графиках показаны <strong>один сценарий и один повтор</strong>; ресурсы всех компонентов — отдельными линиями с подписями. По умолчанию выбран последний повтор. Сценарий, повтор, операции и перцентиль можно менять в закреплённом хедере при прокрутке. Таблицы сохраняют результаты всех повторов; их перцентили не усредняются. Полоска над временными графиками отмечает фазы и число виртуальных пользователей (VU). На узком экране график можно прокрутить по горизонтали.</p>
+<p><strong>VU (Virtual User) — виртуальный пользователь.</strong> Каждый выполняет сценарий: вход → действия → ожидание. При нагрузке 10 VU одновременно работают 10 таких пользователей. RPS показывает, сколько запросов в секунду они выполняют; это число зависит от скорости ответов и пауз между действиями.</p>
+<p>p95 — задержка, в которую уложились 95% измеренных запросов. Выберите любой из пяти перцентилей задания: p50, p75, p90, p95, p99. Таймауты и неожиданные ответы включены; выбросы не обрезаются. Распределения взвешены по запросам, перцентили повторов не усредняются.</p>
+<p>«Ошибочные операции» — заранее подставленные некорректные действия. Ожидаемые 400/401/404 учитываются отдельно от отказов системы. Для оценки скорости полезных действий выберите «Валидные операции»: быстрые ожидаемые 4xx могут снижать общий p95.</p>
+<p>Наведение на линию, фазу или столбец показывает значение; точки доступны клавишей Tab. Кнопка «Сохранить SVG» выгружает текущий график. Страница работает без интернета. Фильтр операций меняет задержки и число запросов в выбранной группе; RPS, отказы и ресурсы описывают весь выбранный прогон.</p></div></details>
+<details><summary>Сценарий пользователя и условия измерений</summary><div class="detail-content">
+<p>Сессия HTTP API: вход → каталог игр и поиск модов → карточка и версии мода → чтение или изменение профиля → ожидание. Стенд: Spring Boot / Kotlin, PostgreSQL, Redis и SeaweedFS.</p>
+<p>Генератор k6; ресурсы — docker stats, ожидание 2 секунды плюс время команды (около 4,6 с между отсчётами в проверенном эксперименте). На каждый прогон — новые контейнеры, образы из одинаковых базовых слоёв и свежие данные. Приложение, PostgreSQL, Redis, SeaweedFS и k6 ограничены одним CPU; RAM соответственно 1 ГБ, 512 МБ, 128 МБ, 512 МБ и 512 МБ, swap отключён.</p>
+<p class="note">$cpu_note</p>
+<p>Задержка — время HTTP-операции k6 (отправка + ожидание + получение), без TCP connect и ожидания пользователя. На временной шкале запрос попадает в окно завершения; таблицы фаз используют фазу начала запроса. Пограничные запросы могут завершиться в следующей фазе.</p>
+<p>RAM — рабочий набор Docker в MiB, CPU — % одного ядра; дисковый I/O — накопленные байты и скорости из разностей отсчётов. Итоги ресурсов исключают прогрев и завершение; отдельное сравнение начала/конца использует равные первую и последнюю треть постоянной фазы. Рост RAM сам по себе не доказывает утечку. GPU не используется; SeaweedFS может простаивать, поскольку файловые операции в сессии отсутствуют.</p></div></details>
+<details><summary>Критерии устойчивости и восстановления</summary><div class="detail-content">
+<p>Рабочий SLA: p95 ≤ выбранного порога (по умолчанию 1000 мс) и неожиданные отказы ≤1%, минимум 200 запросов на постоянной фазе, полный завершённый прогон. Прогрев и переходы не подтверждают SLA. 200 запросов — нижняя проверка, для устойчивого p99 нужны тысячи запросов и независимые повторы.</p>
+<p>Восстановление: три полных окна подряд с p95 в пределах baseline +20% (допуск минимум 20 мс), отказами ≤1% и полезным RPS ≥80% baseline. До этого должны быть подтверждены устойчивый baseline и сам перегруз. Время восстановления не установлено, если критерий не выполнен.</p></div></details></section>
+<section class="result-panel" id="sources" aria-labelledby="sources-heading"><h2 id="sources-heading">Сохранённые результаты</h2>
+<div class="card"><p>$audit_note</p><p class="data-links">$links</p><p class="note">В отчёте $attempts прогонов с измерениями. Все данные для графиков встроены в HTML — его можно открыть без сервера и интернета. Исходные запросы и логи хранятся локально в build/lab04/; ссылки на них работают при наличии исходного эксперимента.</p></div>
+<details><summary>Таблица всех прогонов</summary><div class="table-scroll"><table><caption>Все операции после прогрева. Выберите имя прогона, чтобы открыть его графики.</caption><thead><tr><th scope="col">Прогон</th><th scope="col">Статус</th><th scope="col">N</th><th scope="col">p50, мс</th><th scope="col">p75</th><th scope="col">p90</th><th scope="col">p95</th><th scope="col">p99</th><th scope="col">Медиана полезного RPS</th><th scope="col">Восстановление, с</th></tr></thead><tbody>$rows</tbody></table></div></details>
+<details><summary>Конфигурация эксперимента</summary><pre tabindex="0" role="region" aria-label="Конфигурация эксперимента, JSON">$environment</pre></details></section>
+<noscript><p class="note">Для переключателей и графиков нужен JavaScript. Сводка, таблица всех прогонов в разделе «Сохранённые результаты» и ссылки на JSON доступны без него.</p></noscript>
+<footer><span>$pdf_reference</span><span>Структура по образцу <a href="https://github.com/ofdun/JobFinder/tree/5ada3270cbdb20f5776cc8ee1548428da7da4ed4/load-testing">JobFinder</a> · измерения ModWeave</span><a href="#top">Наверх ↑</a></footer>
+</main><div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+<script id="chart-data" type="application/json">$chart_data</script>
+<script>$chart_script</script></body></html>

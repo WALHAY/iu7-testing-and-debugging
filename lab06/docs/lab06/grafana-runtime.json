@@ -1,0 +1,8 @@
+{
+  "project": "lab06-grafana",
+  "runtime": "build/lab06-grafana/lab06-grafana",
+  "grafana_url": "http://127.0.0.1:3000",
+  "dashboard_url": "http://127.0.0.1:3000/d/modweave-lab06",
+  "traces_url": "http://127.0.0.1:3000/d/modweave-lab06-traces",
+  "running": true
+}

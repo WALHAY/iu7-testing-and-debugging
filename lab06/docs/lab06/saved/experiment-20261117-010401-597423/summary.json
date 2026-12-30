@@ -1,0 +1,3464 @@
+{
+  "experiment": "experiment-20261117-010401-597423",
+  "status": "completed",
+  "scale": 0.02,
+  "repeats": 1,
+  "cpu_isolation": "docker-vm-vcpu",
+  "runs": [
+    {
+      "scenario": "ramp",
+      "mode": "tracing-logging",
+      "repeat": 1,
+      "folder": "ramp-01-tracing-logging",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 20,
+      "operations": 458,
+      "failures": 0,
+      "expected_rejections": 0,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.0,
+      "operations_per_second": 22.9,
+      "p95_ms": 776.885167,
+      "resources": {
+        "app": {
+          "cpu_seconds": 16.63206739605898,
+          "mean_cpu_percent": 83.16033698029489,
+          "mean_ram_mib": 578.2660361842105,
+          "peak_ram_mib": 651.58203125,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 36.31455763331655
+        },
+        "postgres": {
+          "cpu_seconds": 6.505578235673136,
+          "mean_cpu_percent": 32.52789117836568,
+          "mean_ram_mib": 53.04502467105263,
+          "peak_ram_mib": 56.9296875,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 14.204319291862742
+        },
+        "redis": {
+          "cpu_seconds": 0.08664859072933487,
+          "mean_cpu_percent": 0.4332429536466743,
+          "mean_ram_mib": 9.018297697368421,
+          "peak_ram_mib": 9.2265625,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.1891890627278054
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.026296040664680775,
+          "mean_cpu_percent": 0.13148020332340388,
+          "mean_ram_mib": 90.05879934210526,
+          "peak_ram_mib": 90.0625,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.057414935949084665
+        },
+        "mailpit": {
+          "cpu_seconds": 0.015023868662098525,
+          "mean_cpu_percent": 0.07511934331049262,
+          "mean_ram_mib": 7.513774671052632,
+          "peak_ram_mib": 7.51953125,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.03280320668580464
+        },
+        "collector": {
+          "cpu_seconds": 2.038394142677284,
+          "mean_cpu_percent": 10.191970713386421,
+          "mean_ram_mib": 49.47224506578947,
+          "peak_ram_mib": 54.8125,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 4.450642232919834
+        },
+        "k6": {
+          "cpu_seconds": 0.2792342154504849,
+          "mean_cpu_percent": 1.3961710772524243,
+          "mean_ram_mib": 15.885279605263158,
+          "peak_ram_mib": 18.25390625,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.6096816931233294
+        },
+        "monitor": {
+          "cpu_seconds": 0.09738493321913873,
+          "mean_cpu_percent": 0.4869246660956937,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 24.171875,
+          "samples": 19,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.21263085855707148
+        }
+      },
+      "tracing": {
+        "spans": 269591,
+        "traces": 610,
+        "error_spans": 3,
+        "names": {
+          "production": 110,
+          "SELECT pg_catalog.pg_get_keywords": 1,
+          "SELECT production": 814,
+          "SELECT pg_catalog.pg_settings": 1,
+          "SELECT information_schema.sequences": 1,
+          "JdbcAuthenticationProtection.cleanup": 1,
+          "StorageCleanupProcessor.scheduledCleanup": 36,
+          "Transaction.commit": 1031,
+          "DELETE modweave.auth_challenges": 11,
+          "DELETE modweave.auth_captchas": 1,
+          "DELETE modweave.auth_protection_counters": 1,
+          "SELECT modweave.storage_cleanup_tasks": 36,
+          "HEAD": 2,
+          "PUT": 3,
+          "DELETE": 1,
+          "SpringDataGameRepository.findAll": 89,
+          "SpringDataUserRepository.existsByUsernameIgnoreCase": 1,
+          "SpringDataUserRepository.existsByEmailIgnoreCase": 1,
+          "SELECT git.walhay.modweave.api.game.repository.GameEntity": 89,
+          "SELECT git.walhay.modweave.api.user.repository.UserEntity": 63,
+          "SELECT modweave.games": 89,
+          "SELECT modweave.users": 64,
+          "GET /api/{version}/games": 87,
+          "SpringDataUserRepository.save": 21,
+          "Session.merge git.walhay.modweave.api.user.repository.UserEntity": 21,
+          "INSERT modweave.users": 1,
+          "HELLO": 2,
+          "CLIENT": 4,
+          "KEYS": 21,
+          "INSERT modweave.auth_protection_counters": 60,
+          "SELECT modweave.auth_protection_counters": 20,
+          "INSERT modweave.auth_accounts": 547,
+          "SELECT modweave.auth_accounts": 20,
+          "INSERT modweave.auth_challenges": 10,
+          "POST /api/{version}/users": 1,
+          "SELECT modweave.auth_challenges": 20,
+          "POST /api/{version}/auth/login": 10,
+          "POST /api/{version}/auth/verify": 10,
+          "SELECT modweave.mods": 1008,
+          "SELECT modweave.mods_categories": 87958,
+          "SELECT modweave.mod_versions": 88044,
+          "SELECT modweave.mod_files": 87954,
+          "POST /api/{version}/auth/refresh": 87,
+          "SpringDataModRepository.findAllWithVersionStatus": 87,
+          "SELECT": 173,
+          "SpringDataModRepository.findByIdWithVersionStatus": 86,
+          "SpringDataModRepository.findById": 87,
+          "SpringDataVersionRepository.findAllByModIdAndStatus": 87,
+          "SpringDataUserRepository.findByUsernameIgnoreCase": 61,
+          "Session.find git.walhay.modweave.api.mod.repository.ModEntity": 87,
+          "SELECT git.walhay.modweave.api.version.repository.VersionEntity": 87,
+          "UPDATE modweave.users": 20,
+          "GET /api/{version}/mods": 87,
+          "GET /api/{version}/mods/{modId}": 85,
+          "GET /api/{version}/mods/{modId}/versions": 87,
+          "PATCH /api/{version}/users": 20,
+          "GET": 68,
+          "SET": 41,
+          "GET /api/{version}/users/{id}": 68,
+          "UNLINK": 8
+        },
+        "uncompressed_bytes": 282302011
+      },
+      "log_bytes": 1111195,
+      "trace_bytes": 13445678,
+      "monitor_total": {
+        "start": 1794866681.11648,
+        "end": 1794866711.9906402,
+        "errors": [],
+        "cpu_seconds": 0.214396,
+        "peak_rss_bytes": 25346048
+      },
+      "plan": {
+        "name": "ramp",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "ramp-5",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "hold-5",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "ramp-10",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "hold-10",
+            "seconds": 5,
+            "vus": 10
+          }
+        ],
+        "error_percent": 0,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    },
+    {
+      "scenario": "ramp",
+      "mode": "logging",
+      "repeat": 1,
+      "folder": "ramp-01-logging",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 20,
+      "operations": 547,
+      "failures": 0,
+      "expected_rejections": 0,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.0,
+      "operations_per_second": 27.35,
+      "p95_ms": 408.542833,
+      "resources": {
+        "app": {
+          "cpu_seconds": 14.17722300083188,
+          "mean_cpu_percent": 70.8861150041594,
+          "mean_ram_mib": 467.0055509868421,
+          "peak_ram_mib": 482.41796875,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 25.918140769345303
+        },
+        "postgres": {
+          "cpu_seconds": 7.888541262574185,
+          "mean_cpu_percent": 39.442706312870925,
+          "mean_ram_mib": 52.68688322368421,
+          "peak_ram_mib": 55.1484375,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 14.421464831031416
+        },
+        "redis": {
+          "cpu_seconds": 0.0858084908632622,
+          "mean_cpu_percent": 0.429042454316311,
+          "mean_ram_mib": 9.269120065789474,
+          "peak_ram_mib": 9.484375,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.1568710984703148
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.020135168974410478,
+          "mean_cpu_percent": 0.10067584487205239,
+          "mean_ram_mib": 80.13240131578948,
+          "peak_ram_mib": 80.3671875,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.03681018094042134
+        },
+        "mailpit": {
+          "cpu_seconds": 0.022379999999999997,
+          "mean_cpu_percent": 0.11189999999999997,
+          "mean_ram_mib": 7.5365953947368425,
+          "peak_ram_mib": 7.62890625,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.040914076782449724
+        },
+        "k6": {
+          "cpu_seconds": 0.327464429296546,
+          "mean_cpu_percent": 1.63732214648273,
+          "mean_ram_mib": 15.763980263157896,
+          "peak_ram_mib": 18.0859375,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.598655263796245
+        },
+        "monitor": {
+          "cpu_seconds": 0.08512903771012446,
+          "mean_cpu_percent": 0.42564518855062233,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 24.125,
+          "samples": 19,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.15562895376622388
+        }
+      },
+      "tracing": {},
+      "log_bytes": 1044137,
+      "trace_bytes": 0,
+      "monitor_total": {
+        "start": 1794866747.989046,
+        "end": 1794866775.53089,
+        "errors": [],
+        "cpu_seconds": 0.191652,
+        "peak_rss_bytes": 25296896
+      },
+      "plan": {
+        "name": "ramp",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "ramp-5",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "hold-5",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "ramp-10",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "hold-10",
+            "seconds": 5,
+            "vus": 10
+          }
+        ],
+        "error_percent": 0,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    },
+    {
+      "scenario": "ramp",
+      "mode": "tracing",
+      "repeat": 1,
+      "folder": "ramp-01-tracing",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 20,
+      "operations": 513,
+      "failures": 0,
+      "expected_rejections": 0,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.0,
+      "operations_per_second": 25.65,
+      "p95_ms": 510.388251,
+      "resources": {
+        "app": {
+          "cpu_seconds": 16.325736713082108,
+          "mean_cpu_percent": 81.62868356541054,
+          "mean_ram_mib": 573.6500822368421,
+          "peak_ram_mib": 673.32421875,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 31.82404817364933
+        },
+        "postgres": {
+          "cpu_seconds": 6.841568422240272,
+          "mean_cpu_percent": 34.20784211120136,
+          "mean_ram_mib": 52.581003289473685,
+          "peak_ram_mib": 55.0859375,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 13.33639068662821
+        },
+        "redis": {
+          "cpu_seconds": 0.08447011529084342,
+          "mean_cpu_percent": 0.42235057645421714,
+          "mean_ram_mib": 9.260279605263158,
+          "peak_ram_mib": 9.48046875,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.1646590941341977
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.02017472662678879,
+          "mean_cpu_percent": 0.10087363313394396,
+          "mean_ram_mib": 82.3665707236842,
+          "peak_ram_mib": 82.6015625,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.039326952488867035
+        },
+        "mailpit": {
+          "cpu_seconds": 0.009561883932804147,
+          "mean_cpu_percent": 0.04780941966402073,
+          "mean_ram_mib": 7.520703125,
+          "peak_ram_mib": 7.5234375,
+          "samples": 20,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.01863914996647982
+        },
+        "collector": {
+          "cpu_seconds": 2.0910962744156403,
+          "mean_cpu_percent": 10.4554813720782,
+          "mean_ram_mib": 49.934765625,
+          "peak_ram_mib": 57.8671875,
+          "samples": 20,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 4.076211061239065
+        },
+        "k6": {
+          "cpu_seconds": 0.29349973102358423,
+          "mean_cpu_percent": 1.4674986551179212,
+          "mean_ram_mib": 15.603515625,
+          "peak_ram_mib": 18.10546875,
+          "samples": 20,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.572124232014784
+        },
+        "monitor": {
+          "cpu_seconds": 0.11383312670557522,
+          "mean_cpu_percent": 0.5691656335278761,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 24.140625,
+          "samples": 20,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.22189693314926945
+        }
+      },
+      "tracing": {
+        "spans": 280946,
+        "traces": 638,
+        "error_spans": 3,
+        "names": {
+          "production": 108,
+          "SELECT pg_catalog.pg_get_keywords": 1,
+          "SELECT production": 850,
+          "SELECT pg_catalog.pg_settings": 1,
+          "SELECT information_schema.sequences": 1,
+          "JdbcAuthenticationProtection.cleanup": 1,
+          "StorageCleanupProcessor.scheduledCleanup": 35,
+          "Transaction.commit": 1068,
+          "DELETE modweave.auth_challenges": 11,
+          "DELETE modweave.auth_captchas": 1,
+          "DELETE modweave.auth_protection_counters": 1,
+          "SELECT modweave.storage_cleanup_tasks": 35,
+          "HEAD": 2,
+          "PUT": 3,
+          "DELETE": 1,
+          "SpringDataGameRepository.findAll": 94,
+          "SpringDataUserRepository.existsByUsernameIgnoreCase": 1,
+          "SpringDataUserRepository.existsByEmailIgnoreCase": 1,
+          "SELECT git.walhay.modweave.api.game.repository.GameEntity": 94,
+          "SELECT git.walhay.modweave.api.user.repository.UserEntity": 60,
+          "SELECT modweave.games": 94,
+          "SELECT modweave.users": 61,
+          "GET /api/{version}/games": 89,
+          "HELLO": 2,
+          "CLIENT": 4,
+          "SpringDataUserRepository.save": 21,
+          "Session.merge git.walhay.modweave.api.user.repository.UserEntity": 21,
+          "INSERT modweave.users": 1,
+          "KEYS": 21,
+          "INSERT modweave.auth_protection_counters": 60,
+          "SELECT modweave.auth_protection_counters": 20,
+          "INSERT modweave.auth_accounts": 573,
+          "SELECT modweave.auth_accounts": 20,
+          "INSERT modweave.auth_challenges": 10,
+          "SELECT modweave.auth_challenges": 20,
+          "POST /api/{version}/users": 1,
+          "POST /api/{version}/auth/login": 10,
+          "POST /api/{version}/auth/verify": 10,
+          "SELECT modweave.mods": 1050,
+          "SELECT modweave.mods_categories": 91675,
+          "SELECT modweave.mod_versions": 91764,
+          "SELECT modweave.mod_files": 91670,
+          "POST /api/{version}/auth/refresh": 92,
+          "SpringDataModRepository.findAllWithVersionStatus": 90,
+          "SELECT": 180,
+          "SpringDataModRepository.findByIdWithVersionStatus": 89,
+          "SpringDataModRepository.findById": 92,
+          "SpringDataVersionRepository.findAllByModIdAndStatus": 92,
+          "SpringDataUserRepository.findByUsernameIgnoreCase": 58,
+          "Session.find git.walhay.modweave.api.mod.repository.ModEntity": 92,
+          "SELECT git.walhay.modweave.api.version.repository.VersionEntity": 92,
+          "UPDATE modweave.users": 20,
+          "GET /api/{version}/mods": 92,
+          "GET /api/{version}/mods/{modId}": 90,
+          "GET /api/{version}/mods/{modId}/versions": 92,
+          "PATCH /api/{version}/users": 20,
+          "GET": 72,
+          "SET": 38,
+          "GET /api/{version}/users/{id}": 72,
+          "UNLINK": 7
+        },
+        "uncompressed_bytes": 294172943
+      },
+      "log_bytes": 222656,
+      "trace_bytes": 13814747,
+      "monitor_total": {
+        "start": 1794866821.709156,
+        "end": 1794866852.674515,
+        "errors": [],
+        "cpu_seconds": 0.23665599999999998,
+        "peak_rss_bytes": 25313280
+      },
+      "plan": {
+        "name": "ramp",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "ramp-5",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "hold-5",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "ramp-10",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "hold-10",
+            "seconds": 5,
+            "vus": 10
+          }
+        ],
+        "error_percent": 0,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    },
+    {
+      "scenario": "ramp",
+      "mode": "plain",
+      "repeat": 1,
+      "folder": "ramp-01-plain",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 20,
+      "operations": 571,
+      "failures": 0,
+      "expected_rejections": 0,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.0,
+      "operations_per_second": 28.55,
+      "p95_ms": 386.64375,
+      "resources": {
+        "app": {
+          "cpu_seconds": 13.433302818208688,
+          "mean_cpu_percent": 67.16651409104344,
+          "mean_ram_mib": 476.5092516447368,
+          "peak_ram_mib": 519.77734375,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 23.525924375146563
+        },
+        "postgres": {
+          "cpu_seconds": 7.863287808909238,
+          "mean_cpu_percent": 39.316439044546186,
+          "mean_ram_mib": 53.666940789473685,
+          "peak_ram_mib": 56.8203125,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 13.77108197707397
+        },
+        "redis": {
+          "cpu_seconds": 0.08881971532259658,
+          "mean_cpu_percent": 0.4440985766129829,
+          "mean_ram_mib": 9.28967927631579,
+          "peak_ram_mib": 9.48046875,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.15555116518843534
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.020632448669591102,
+          "mean_cpu_percent": 0.10316224334795551,
+          "mean_ram_mib": 82.38384046052632,
+          "peak_ram_mib": 82.62109375,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.03613388558597391
+        },
+        "mailpit": {
+          "cpu_seconds": 0.019776000000000002,
+          "mean_cpu_percent": 0.09888000000000001,
+          "mean_ram_mib": 7.527549342105263,
+          "peak_ram_mib": 7.53125,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.03463397548161121
+        },
+        "k6": {
+          "cpu_seconds": 0.3211560005981901,
+          "mean_cpu_percent": 1.6057800029909504,
+          "mean_ram_mib": 15.911800986842104,
+          "peak_ram_mib": 18.24609375,
+          "samples": 19,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.5624448346728373
+        },
+        "monitor": {
+          "cpu_seconds": 0.10706175669003884,
+          "mean_cpu_percent": 0.5353087834501942,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 24.171875,
+          "samples": 19,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.1874986982312414
+        }
+      },
+      "tracing": {},
+      "log_bytes": 197557,
+      "trace_bytes": 0,
+      "monitor_total": {
+        "start": 1794866888.191349,
+        "end": 1794866915.66785,
+        "errors": [],
+        "cpu_seconds": 0.21340599999999998,
+        "peak_rss_bytes": 25346048
+      },
+      "plan": {
+        "name": "ramp",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "ramp-5",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "hold-5",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "ramp-10",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "hold-10",
+            "seconds": 5,
+            "vus": 10
+          }
+        ],
+        "error_percent": 0,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    },
+    {
+      "scenario": "stress",
+      "mode": "tracing",
+      "repeat": 1,
+      "folder": "stress-01-tracing",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 31,
+      "operations": 1077,
+      "failures": 0,
+      "expected_rejections": 0,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.0,
+      "operations_per_second": 34.74193548387097,
+      "p95_ms": 1123.702959,
+      "resources": {
+        "app": {
+          "cpu_seconds": 29.082398924943384,
+          "mean_cpu_percent": 93.81419008046252,
+          "mean_ram_mib": 713.2125538793103,
+          "peak_ram_mib": 834.91796875,
+          "samples": 29,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 27.003155919167487
+        },
+        "postgres": {
+          "cpu_seconds": 13.463724941948412,
+          "mean_cpu_percent": 43.43137078047875,
+          "mean_ram_mib": 58.27155172413793,
+          "peak_ram_mib": 61.828125,
+          "samples": 29,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 12.501137364854607
+        },
+        "redis": {
+          "cpu_seconds": 0.13219503800638224,
+          "mean_cpu_percent": 0.42643560647220075,
+          "mean_ram_mib": 9.311287715517242,
+          "peak_ram_mib": 9.4765625,
+          "samples": 29,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.12274376787964925
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.04187795559764734,
+          "mean_cpu_percent": 0.1350901793472495,
+          "mean_ram_mib": 89.91338900862068,
+          "peak_ram_mib": 92.68359375,
+          "samples": 29,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.03888389563384154
+        },
+        "mailpit": {
+          "cpu_seconds": 0.022590999999999986,
+          "mean_cpu_percent": 0.07287419354838706,
+          "mean_ram_mib": 9.108836206896552,
+          "peak_ram_mib": 9.11328125,
+          "samples": 29,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.020975858867223758
+        },
+        "collector": {
+          "cpu_seconds": 4.424565541546245,
+          "mean_cpu_percent": 14.272792069504016,
+          "mean_ram_mib": 48.697467672413794,
+          "peak_ram_mib": 60.5625,
+          "samples": 29,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 4.108231700600041
+        },
+        "k6": {
+          "cpu_seconds": 0.580202654065997,
+          "mean_cpu_percent": 1.8716214647290228,
+          "mean_ram_mib": 19.83728448275862,
+          "peak_ram_mib": 22.6640625,
+          "samples": 29,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.5387211272664783
+        },
+        "monitor": {
+          "cpu_seconds": 0.17129039331845733,
+          "mean_cpu_percent": 0.5525496558659914,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 24.140625,
+          "samples": 29,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.1590440049382148
+        }
+      },
+      "tracing": {
+        "spans": 566104,
+        "traces": 1235,
+        "error_spans": 3,
+        "names": {
+          "production": 107,
+          "SELECT pg_catalog.pg_get_keywords": 1,
+          "SELECT production": 1718,
+          "SELECT pg_catalog.pg_settings": 1,
+          "SELECT information_schema.sequences": 1,
+          "JdbcAuthenticationProtection.cleanup": 1,
+          "StorageCleanupProcessor.scheduledCleanup": 46,
+          "Transaction.commit": 2163,
+          "DELETE modweave.auth_challenges": 21,
+          "DELETE modweave.auth_captchas": 1,
+          "DELETE modweave.auth_protection_counters": 1,
+          "SELECT modweave.storage_cleanup_tasks": 46,
+          "HEAD": 2,
+          "PUT": 3,
+          "DELETE": 1,
+          "SpringDataGameRepository.findAll": 186,
+          "SpringDataUserRepository.existsByUsernameIgnoreCase": 1,
+          "SpringDataUserRepository.existsByEmailIgnoreCase": 1,
+          "SpringDataUserRepository.save": 48,
+          "SELECT git.walhay.modweave.api.game.repository.GameEntity": 186,
+          "SELECT git.walhay.modweave.api.user.repository.UserEntity": 174,
+          "Session.merge git.walhay.modweave.api.user.repository.UserEntity": 48,
+          "SELECT modweave.games": 186,
+          "SELECT modweave.users": 175,
+          "INSERT modweave.users": 1,
+          "GET /api/{version}/games": 181,
+          "HELLO": 2,
+          "CLIENT": 4,
+          "KEYS": 48,
+          "POST /api/{version}/users": 1,
+          "INSERT modweave.auth_protection_counters": 120,
+          "SELECT modweave.auth_protection_counters": 40,
+          "INSERT modweave.auth_accounts": 1159,
+          "SELECT modweave.auth_accounts": 40,
+          "INSERT modweave.auth_challenges": 20,
+          "SELECT modweave.auth_challenges": 40,
+          "POST /api/{version}/auth/login": 20,
+          "POST /api/{version}/auth/verify": 20,
+          "SELECT modweave.mods": 2161,
+          "SELECT modweave.mods_categories": 184686,
+          "SELECT modweave.mod_versions": 184869,
+          "SELECT modweave.mod_files": 184656,
+          "POST /api/{version}/auth/refresh": 180,
+          "SpringDataModRepository.findAllWithVersionStatus": 186,
+          "SELECT": 367,
+          "SpringDataModRepository.findByIdWithVersionStatus": 183,
+          "SpringDataModRepository.findById": 185,
+          "SpringDataVersionRepository.findAllByModIdAndStatus": 185,
+          "SpringDataUserRepository.findByUsernameIgnoreCase": 172,
+          "Session.find git.walhay.modweave.api.mod.repository.ModEntity": 185,
+          "SELECT git.walhay.modweave.api.version.repository.VersionEntity": 185,
+          "UPDATE modweave.users": 47,
+          "GET /api/{version}/mods": 183,
+          "GET /api/{version}/mods/{modId}": 186,
+          "GET /api/{version}/mods/{modId}/versions": 185,
+          "PATCH /api/{version}/users": 47,
+          "GET": 140,
+          "SET": 125,
+          "GET /api/{version}/users/{id}": 142,
+          "UNLINK": 35
+        },
+        "uncompressed_bytes": 592946046
+      },
+      "log_bytes": 443924,
+      "trace_bytes": 29609985,
+      "monitor_total": {
+        "start": 1794866964.7089112,
+        "end": 1794867010.1734452,
+        "errors": [],
+        "cpu_seconds": 0.304211,
+        "peak_rss_bytes": 25313280
+      },
+      "plan": {
+        "name": "stress",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "normal-ramp",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "baseline",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "spike",
+            "seconds": 5,
+            "vus": 20
+          },
+          {
+            "name": "overload",
+            "seconds": 5,
+            "vus": 20
+          },
+          {
+            "name": "return",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "recovery",
+            "seconds": 6,
+            "vus": 10
+          }
+        ],
+        "error_percent": 0,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    },
+    {
+      "scenario": "stress",
+      "mode": "logging",
+      "repeat": 1,
+      "folder": "stress-01-logging",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 31,
+      "operations": 1355,
+      "failures": 0,
+      "expected_rejections": 0,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.0,
+      "operations_per_second": 43.70967741935484,
+      "p95_ms": 722.719319,
+      "resources": {
+        "app": {
+          "cpu_seconds": 24.769873307049682,
+          "mean_cpu_percent": 79.9028171195151,
+          "mean_ram_mib": 639.9202586206897,
+          "peak_ram_mib": 776.29296875,
+          "samples": 29,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 18.280349304095704
+        },
+        "postgres": {
+          "cpu_seconds": 16.2556777231228,
+          "mean_cpu_percent": 52.43767007458968,
+          "mean_ram_mib": 58.90880926724138,
+          "peak_ram_mib": 62.515625,
+          "samples": 29,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 11.996810127765906
+        },
+        "redis": {
+          "cpu_seconds": 0.1428818181354948,
+          "mean_cpu_percent": 0.46090909075966063,
+          "mean_ram_mib": 9.286772629310345,
+          "peak_ram_mib": 9.484375,
+          "samples": 29,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.10544783626235779
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.03520299362115187,
+          "mean_cpu_percent": 0.11355804393919958,
+          "mean_ram_mib": 90.64601293103448,
+          "peak_ram_mib": 94.65234375,
+          "samples": 29,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.02598006909310101
+        },
+        "mailpit": {
+          "cpu_seconds": 0.019399,
+          "mean_cpu_percent": 0.06257741935483871,
+          "mean_ram_mib": 9.100080818965518,
+          "peak_ram_mib": 9.10546875,
+          "samples": 29,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.01431660516605166
+        },
+        "k6": {
+          "cpu_seconds": 0.6843906601581559,
+          "mean_cpu_percent": 2.207711806961793,
+          "mean_ram_mib": 20.383755387931036,
+          "peak_ram_mib": 22.58984375,
+          "samples": 29,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.5050853580502995
+        },
+        "monitor": {
+          "cpu_seconds": 0.15599403270099207,
+          "mean_cpu_percent": 0.5032065570999744,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 24.140625,
+          "samples": 29,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.11512474738080596
+        }
+      },
+      "tracing": {},
+      "log_bytes": 2368923,
+      "trace_bytes": 0,
+      "monitor_total": {
+        "start": 1794867050.041879,
+        "end": 1794867088.3408158,
+        "errors": [],
+        "cpu_seconds": 0.269628,
+        "peak_rss_bytes": 25313280
+      },
+      "plan": {
+        "name": "stress",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "normal-ramp",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "baseline",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "spike",
+            "seconds": 5,
+            "vus": 20
+          },
+          {
+            "name": "overload",
+            "seconds": 5,
+            "vus": 20
+          },
+          {
+            "name": "return",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "recovery",
+            "seconds": 6,
+            "vus": 10
+          }
+        ],
+        "error_percent": 0,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    },
+    {
+      "scenario": "stress",
+      "mode": "tracing-logging",
+      "repeat": 1,
+      "folder": "stress-01-tracing-logging",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 31,
+      "operations": 1166,
+      "failures": 0,
+      "expected_rejections": 0,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.0,
+      "operations_per_second": 37.61290322580645,
+      "p95_ms": 930.773084,
+      "resources": {
+        "app": {
+          "cpu_seconds": 28.935254265074526,
+          "mean_cpu_percent": 93.33952988733718,
+          "mean_ram_mib": 734.0166666666667,
+          "peak_ram_mib": 853.03125,
+          "samples": 30,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 24.815826985484154
+        },
+        "postgres": {
+          "cpu_seconds": 14.427186788260634,
+          "mean_cpu_percent": 46.5393122201956,
+          "mean_ram_mib": 59.18046875,
+          "peak_ram_mib": 62.72265625,
+          "samples": 30,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 12.373230521664352
+        },
+        "redis": {
+          "cpu_seconds": 0.1315349573243554,
+          "mean_cpu_percent": 0.4243063139495336,
+          "mean_ram_mib": 9.267578125,
+          "peak_ram_mib": 9.4765625,
+          "samples": 30,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.11280871125587942
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.03342494660771675,
+          "mean_cpu_percent": 0.10782240841198952,
+          "mean_ram_mib": 81.81940104166667,
+          "peak_ram_mib": 84.5078125,
+          "samples": 30,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.028666334998041807
+        },
+        "mailpit": {
+          "cpu_seconds": 0.02093600000000001,
+          "mean_cpu_percent": 0.06753548387096778,
+          "mean_ram_mib": 9.100130208333333,
+          "peak_ram_mib": 9.10546875,
+          "samples": 30,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.017955403087478568
+        },
+        "collector": {
+          "cpu_seconds": 5.280830232215255,
+          "mean_cpu_percent": 17.034936232952436,
+          "mean_ram_mib": 50.45911458333333,
+          "peak_ram_mib": 55.0859375,
+          "samples": 30,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 4.529013921282379
+        },
+        "k6": {
+          "cpu_seconds": 0.5702760291149545,
+          "mean_cpu_percent": 1.8396000939192079,
+          "mean_ram_mib": 19.588932291666666,
+          "peak_ram_mib": 22.1875,
+          "samples": 30,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.48908750352912045
+        },
+        "monitor": {
+          "cpu_seconds": 0.11154202840332436,
+          "mean_cpu_percent": 0.3598129948494334,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 24.0625,
+          "samples": 30,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.09566211698398316
+        }
+      },
+      "tracing": {
+        "spans": 600421,
+        "traces": 1344,
+        "error_spans": 3,
+        "names": {
+          "production": 115,
+          "SELECT pg_catalog.pg_get_keywords": 1,
+          "SELECT production": 1845,
+          "SELECT pg_catalog.pg_settings": 1,
+          "SELECT information_schema.sequences": 1,
+          "JdbcAuthenticationProtection.cleanup": 1,
+          "StorageCleanupProcessor.scheduledCleanup": 48,
+          "Transaction.commit": 2333,
+          "DELETE modweave.auth_challenges": 21,
+          "DELETE modweave.auth_captchas": 1,
+          "DELETE modweave.auth_protection_counters": 1,
+          "SELECT modweave.storage_cleanup_tasks": 48,
+          "HEAD": 2,
+          "PUT": 3,
+          "DELETE": 1,
+          "SpringDataGameRepository.findAll": 198,
+          "SpringDataUserRepository.existsByUsernameIgnoreCase": 1,
+          "SpringDataUserRepository.existsByEmailIgnoreCase": 1,
+          "SpringDataUserRepository.save": 48,
+          "SELECT git.walhay.modweave.api.game.repository.GameEntity": 198,
+          "SELECT git.walhay.modweave.api.user.repository.UserEntity": 194,
+          "Session.merge git.walhay.modweave.api.user.repository.UserEntity": 48,
+          "SELECT modweave.games": 200,
+          "SELECT modweave.users": 195,
+          "INSERT modweave.users": 1,
+          "GET /api/{version}/games": 194,
+          "HELLO": 2,
+          "CLIENT": 4,
+          "KEYS": 49,
+          "POST /api/{version}/users": 1,
+          "INSERT modweave.auth_protection_counters": 120,
+          "SELECT modweave.auth_protection_counters": 40,
+          "INSERT modweave.auth_accounts": 1253,
+          "SELECT modweave.auth_accounts": 40,
+          "INSERT modweave.auth_challenges": 20,
+          "SELECT modweave.auth_challenges": 40,
+          "POST /api/{version}/auth/login": 20,
+          "POST /api/{version}/auth/verify": 20,
+          "SELECT modweave.mods": 2325,
+          "SELECT modweave.mods_categories": 195802,
+          "SELECT modweave.mod_versions": 196021,
+          "SELECT modweave.mod_files": 195807,
+          "POST /api/{version}/auth/refresh": 201,
+          "SpringDataModRepository.findAllWithVersionStatus": 194,
+          "SELECT": 393,
+          "SpringDataModRepository.findByIdWithVersionStatus": 199,
+          "SpringDataModRepository.findById": 200,
+          "SpringDataVersionRepository.findAllByModIdAndStatus": 200,
+          "SpringDataUserRepository.findByUsernameIgnoreCase": 192,
+          "Session.find git.walhay.modweave.api.mod.repository.ModEntity": 200,
+          "SELECT git.walhay.modweave.api.version.repository.VersionEntity": 200,
+          "UPDATE modweave.users": 47,
+          "GET /api/{version}/mods": 196,
+          "GET /api/{version}/mods/{modId}": 202,
+          "GET /api/{version}/mods/{modId}/versions": 199,
+          "PATCH /api/{version}/users": 47,
+          "GET": 153,
+          "SET": 147,
+          "GET /api/{version}/users/{id}": 152,
+          "UNLINK": 35
+        },
+        "uncompressed_bytes": 628820899
+      },
+      "log_bytes": 2595482,
+      "trace_bytes": 31246818,
+      "monitor_total": {
+        "start": 1794867137.320111,
+        "end": 1794867183.1827998,
+        "errors": [],
+        "cpu_seconds": 0.239638,
+        "peak_rss_bytes": 25231360
+      },
+      "plan": {
+        "name": "stress",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "normal-ramp",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "baseline",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "spike",
+            "seconds": 5,
+            "vus": 20
+          },
+          {
+            "name": "overload",
+            "seconds": 5,
+            "vus": 20
+          },
+          {
+            "name": "return",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "recovery",
+            "seconds": 6,
+            "vus": 10
+          }
+        ],
+        "error_percent": 0,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    },
+    {
+      "scenario": "stress",
+      "mode": "plain",
+      "repeat": 1,
+      "folder": "stress-01-plain",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 31,
+      "operations": 1467,
+      "failures": 0,
+      "expected_rejections": 0,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.0,
+      "operations_per_second": 47.32258064516129,
+      "p95_ms": 607.925333,
+      "resources": {
+        "app": {
+          "cpu_seconds": 24.79270233396557,
+          "mean_cpu_percent": 79.9764591418244,
+          "mean_ram_mib": 634.09140625,
+          "peak_ram_mib": 790.93359375,
+          "samples": 30,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 16.900274256281914
+        },
+        "postgres": {
+          "cpu_seconds": 17.537593033714302,
+          "mean_cpu_percent": 56.572880753917104,
+          "mean_ram_mib": 58.27708333333333,
+          "peak_ram_mib": 63.14453125,
+          "samples": 30,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 11.954732810984527
+        },
+        "redis": {
+          "cpu_seconds": 0.1364449404015607,
+          "mean_cpu_percent": 0.44014496903729255,
+          "mean_ram_mib": 9.292708333333334,
+          "peak_ram_mib": 9.484375,
+          "samples": 30,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.09300950265955057
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.030584317231945685,
+          "mean_cpu_percent": 0.09865908784498607,
+          "mean_ram_mib": 82.3625,
+          "peak_ram_mib": 86.28125,
+          "samples": 30,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.020848205338749617
+        },
+        "mailpit": {
+          "cpu_seconds": 0.026989051771695513,
+          "mean_cpu_percent": 0.08706145732805004,
+          "mean_ram_mib": 9.043359375,
+          "peak_ram_mib": 9.15234375,
+          "samples": 30,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.018397444970480924
+        },
+        "k6": {
+          "cpu_seconds": 0.6474557605506843,
+          "mean_cpu_percent": 2.0885669695183364,
+          "mean_ram_mib": 20.433854166666666,
+          "peak_ram_mib": 22.57421875,
+          "samples": 30,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.4413468033746996
+        },
+        "monitor": {
+          "cpu_seconds": 0.10719705127694373,
+          "mean_cpu_percent": 0.3457969396030443,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 24.140625,
+          "samples": 30,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.07307229125899369
+        }
+      },
+      "tracing": {},
+      "log_bytes": 460319,
+      "trace_bytes": 0,
+      "monitor_total": {
+        "start": 1794867220.742372,
+        "end": 1794867259.121475,
+        "errors": [],
+        "cpu_seconds": 0.203338,
+        "peak_rss_bytes": 25313280
+      },
+      "plan": {
+        "name": "stress",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "normal-ramp",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "baseline",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "spike",
+            "seconds": 5,
+            "vus": 20
+          },
+          {
+            "name": "overload",
+            "seconds": 5,
+            "vus": 20
+          },
+          {
+            "name": "return",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "recovery",
+            "seconds": 6,
+            "vus": 10
+          }
+        ],
+        "error_percent": 0,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    },
+    {
+      "scenario": "soak",
+      "mode": "plain",
+      "repeat": 1,
+      "folder": "soak-01-plain",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 41,
+      "operations": 1728,
+      "failures": 0,
+      "expected_rejections": 0,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.0,
+      "operations_per_second": 42.146341463414636,
+      "p95_ms": 318.012751,
+      "resources": {
+        "app": {
+          "cpu_seconds": 30.094109897797424,
+          "mean_cpu_percent": 73.40026804340836,
+          "mean_ram_mib": 519.4298878205128,
+          "peak_ram_mib": 578.38671875,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 17.41557285752166
+        },
+        "postgres": {
+          "cpu_seconds": 22.21535710712442,
+          "mean_cpu_percent": 54.18379782225468,
+          "mean_ram_mib": 54.86838942307692,
+          "peak_ram_mib": 56.1796875,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 12.856109436993298
+        },
+        "redis": {
+          "cpu_seconds": 0.17689296488034384,
+          "mean_cpu_percent": 0.43144625580571666,
+          "mean_ram_mib": 9.276542467948717,
+          "peak_ram_mib": 9.48046875,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.10236861393538417
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.04632454692097937,
+          "mean_cpu_percent": 0.11298669980726676,
+          "mean_ram_mib": 77.0087139423077,
+          "peak_ram_mib": 80.31640625,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.026808186875566766
+        },
+        "mailpit": {
+          "cpu_seconds": 0.03266899999999999,
+          "mean_cpu_percent": 0.07968048780487802,
+          "mean_ram_mib": 9.08623798076923,
+          "peak_ram_mib": 9.08984375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.018905671296296292
+        },
+        "k6": {
+          "cpu_seconds": 0.8133818740830858,
+          "mean_cpu_percent": 1.983858229470941,
+          "mean_ram_mib": 17.709535256410255,
+          "peak_ram_mib": 18.33984375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.4707071030573413
+        },
+        "monitor": {
+          "cpu_seconds": 0.1666254974090837,
+          "mean_cpu_percent": 0.40640365221727726,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 24.21875,
+          "samples": 39,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.09642679248210863
+        }
+      },
+      "tracing": {},
+      "log_bytes": 529796,
+      "trace_bytes": 0,
+      "monitor_total": {
+        "start": 1794867293.3949,
+        "end": 1794867341.680418,
+        "errors": [],
+        "cpu_seconds": 0.263032,
+        "peak_rss_bytes": 25395200
+      },
+      "plan": {
+        "name": "soak",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "normal-ramp",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "steady",
+            "seconds": 36,
+            "vus": 10
+          }
+        ],
+        "error_percent": 0,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    },
+    {
+      "scenario": "soak",
+      "mode": "tracing",
+      "repeat": 1,
+      "folder": "soak-01-tracing",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 41,
+      "operations": 1461,
+      "failures": 0,
+      "expected_rejections": 0,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.0,
+      "operations_per_second": 35.63414634146341,
+      "p95_ms": 605.654194,
+      "resources": {
+        "app": {
+          "cpu_seconds": 35.68884725221495,
+          "mean_cpu_percent": 87.04596890784134,
+          "mean_ram_mib": 737.0934495192307,
+          "peak_ram_mib": 846.9765625,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 24.427684635328507
+        },
+        "postgres": {
+          "cpu_seconds": 18.108325054624128,
+          "mean_cpu_percent": 44.166646474692996,
+          "mean_ram_mib": 58.87349759615385,
+          "peak_ram_mib": 61.8359375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 12.394473001111656
+        },
+        "redis": {
+          "cpu_seconds": 0.17905219289033447,
+          "mean_cpu_percent": 0.4367126655861816,
+          "mean_ram_mib": 9.278145032051283,
+          "peak_ram_mib": 9.484375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.12255454681063277
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.049394312325436396,
+          "mean_cpu_percent": 0.12047393250106438,
+          "mean_ram_mib": 84.29316907051282,
+          "peak_ram_mib": 86.59375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.03380856422001122
+        },
+        "mailpit": {
+          "cpu_seconds": 0.030273999999999995,
+          "mean_cpu_percent": 0.0738390243902439,
+          "mean_ram_mib": 7.530078125,
+          "peak_ram_mib": 7.53125,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.020721423682409305
+        },
+        "collector": {
+          "cpu_seconds": 6.174766249289586,
+          "mean_cpu_percent": 15.060405486072161,
+          "mean_ram_mib": 50.53388671875,
+          "peak_ram_mib": 57.890625,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 4.2263971589935565
+        },
+        "k6": {
+          "cpu_seconds": 0.7705890966164127,
+          "mean_cpu_percent": 1.8794856015034456,
+          "mean_ram_mib": 17.80419921875,
+          "peak_ram_mib": 19.5390625,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.5274394911816651
+        },
+        "monitor": {
+          "cpu_seconds": 0.23209271811540888,
+          "mean_cpu_percent": 0.5660798002814851,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 24.140625,
+          "samples": 40,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.15885880774497527
+        }
+      },
+      "tracing": {
+        "spans": 763519,
+        "traces": 1598,
+        "error_spans": 3,
+        "names": {
+          "production": 84,
+          "SELECT pg_catalog.pg_get_keywords": 1,
+          "SELECT production": 2265,
+          "SELECT pg_catalog.pg_settings": 1,
+          "SELECT information_schema.sequences": 1,
+          "JdbcAuthenticationProtection.cleanup": 1,
+          "StorageCleanupProcessor.scheduledCleanup": 56,
+          "Transaction.commit": 2851,
+          "DELETE modweave.auth_challenges": 11,
+          "DELETE modweave.auth_captchas": 1,
+          "DELETE modweave.auth_protection_counters": 1,
+          "SELECT modweave.storage_cleanup_tasks": 56,
+          "HEAD": 2,
+          "PUT": 3,
+          "DELETE": 1,
+          "SpringDataGameRepository.findAll": 251,
+          "SpringDataUserRepository.existsByUsernameIgnoreCase": 1,
+          "SpringDataUserRepository.existsByEmailIgnoreCase": 1,
+          "SpringDataUserRepository.save": 54,
+          "SELECT git.walhay.modweave.api.game.repository.GameEntity": 251,
+          "SELECT git.walhay.modweave.api.user.repository.UserEntity": 234,
+          "Session.merge git.walhay.modweave.api.user.repository.UserEntity": 54,
+          "SELECT modweave.games": 251,
+          "SELECT modweave.users": 235,
+          "INSERT modweave.users": 1,
+          "GET /api/{version}/games": 248,
+          "HELLO": 2,
+          "CLIENT": 4,
+          "KEYS": 56,
+          "POST /api/{version}/users": 1,
+          "INSERT modweave.auth_protection_counters": 60,
+          "SELECT modweave.auth_protection_counters": 20,
+          "INSERT modweave.auth_accounts": 1515,
+          "SELECT modweave.auth_accounts": 20,
+          "INSERT modweave.auth_challenges": 10,
+          "SELECT modweave.auth_challenges": 20,
+          "POST /api/{version}/auth/login": 10,
+          "POST /api/{version}/auth/verify": 10,
+          "SELECT modweave.mods": 2924,
+          "SELECT modweave.mods_categories": 249266,
+          "SELECT modweave.mod_versions": 249510,
+          "SELECT modweave.mod_files": 249257,
+          "POST /api/{version}/auth/refresh": 245,
+          "SpringDataModRepository.findAllWithVersionStatus": 248,
+          "SELECT": 497,
+          "SpringDataModRepository.findByIdWithVersionStatus": 249,
+          "SpringDataModRepository.findById": 248,
+          "SpringDataVersionRepository.findAllByModIdAndStatus": 248,
+          "SpringDataUserRepository.findByUsernameIgnoreCase": 232,
+          "Session.find git.walhay.modweave.api.mod.repository.ModEntity": 248,
+          "SELECT git.walhay.modweave.api.version.repository.VersionEntity": 248,
+          "UPDATE modweave.users": 54,
+          "GET /api/{version}/mods": 247,
+          "GET /api/{version}/mods/{modId}": 247,
+          "GET /api/{version}/mods/{modId}/versions": 248,
+          "PATCH /api/{version}/users": 55,
+          "GET": 194,
+          "SET": 180,
+          "GET /api/{version}/users/{id}": 195,
+          "UNLINK": 35
+        },
+        "uncompressed_bytes": 799482361
+      },
+      "log_bytes": 568861,
+      "trace_bytes": 38341093,
+      "monitor_total": {
+        "start": 1794867388.721819,
+        "end": 1794867446.781499,
+        "errors": [],
+        "cpu_seconds": 0.38130499999999995,
+        "peak_rss_bytes": 25313280
+      },
+      "plan": {
+        "name": "soak",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "normal-ramp",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "steady",
+            "seconds": 36,
+            "vus": 10
+          }
+        ],
+        "error_percent": 0,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    },
+    {
+      "scenario": "soak",
+      "mode": "logging",
+      "repeat": 1,
+      "folder": "soak-01-logging",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 41,
+      "operations": 1695,
+      "failures": 0,
+      "expected_rejections": 0,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.0,
+      "operations_per_second": 41.34146341463415,
+      "p95_ms": 326.777583,
+      "resources": {
+        "app": {
+          "cpu_seconds": 31.38807565263536,
+          "mean_cpu_percent": 76.55628207959845,
+          "mean_ram_mib": 508.98507612179486,
+          "peak_ram_mib": 539.35546875,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 18.51803873311821
+        },
+        "postgres": {
+          "cpu_seconds": 21.548405632053324,
+          "mean_cpu_percent": 52.55708690744713,
+          "mean_ram_mib": 55.060596955128204,
+          "peak_ram_mib": 57.3359375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 12.712923676727625
+        },
+        "redis": {
+          "cpu_seconds": 0.17848166925317446,
+          "mean_cpu_percent": 0.4353211445199377,
+          "mean_ram_mib": 9.256510416666666,
+          "peak_ram_mib": 9.48828125,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.10529891991337727
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.04480581458942015,
+          "mean_cpu_percent": 0.10928247460834183,
+          "mean_ram_mib": 81.09395032051282,
+          "peak_ram_mib": 84.3359375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.026434108902312774
+        },
+        "mailpit": {
+          "cpu_seconds": 0.029231999999999994,
+          "mean_cpu_percent": 0.07129756097560974,
+          "mean_ram_mib": 7.531550480769231,
+          "peak_ram_mib": 7.53515625,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.017246017699115043
+        },
+        "k6": {
+          "cpu_seconds": 0.851887855533332,
+          "mean_cpu_percent": 2.077775257398371,
+          "mean_ram_mib": 17.26943108974359,
+          "peak_ram_mib": 18.765625,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.5025887053293994
+        },
+        "monitor": {
+          "cpu_seconds": 0.19487051471858813,
+          "mean_cpu_percent": 0.4752939383380198,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 24.1875,
+          "samples": 39,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.11496785529120243
+        }
+      },
+      "tracing": {},
+      "log_bytes": 2902943,
+      "trace_bytes": 0,
+      "monitor_total": {
+        "start": 1794867482.361299,
+        "end": 1794867531.109044,
+        "errors": [],
+        "cpu_seconds": 0.296525,
+        "peak_rss_bytes": 25362432
+      },
+      "plan": {
+        "name": "soak",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "normal-ramp",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "steady",
+            "seconds": 36,
+            "vus": 10
+          }
+        ],
+        "error_percent": 0,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    },
+    {
+      "scenario": "soak",
+      "mode": "tracing-logging",
+      "repeat": 1,
+      "folder": "soak-01-tracing-logging",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 41,
+      "operations": 1441,
+      "failures": 0,
+      "expected_rejections": 0,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.0,
+      "operations_per_second": 35.146341463414636,
+      "p95_ms": 607.690292,
+      "resources": {
+        "app": {
+          "cpu_seconds": 35.43735790921111,
+          "mean_cpu_percent": 86.43258026636856,
+          "mean_ram_mib": 731.7368790064103,
+          "peak_ram_mib": 856.609375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 24.592198410278357
+        },
+        "postgres": {
+          "cpu_seconds": 17.740463866328632,
+          "mean_cpu_percent": 43.269424064216174,
+          "mean_ram_mib": 59.10516826923077,
+          "peak_ram_mib": 62.03515625,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 12.311217117507725
+        },
+        "redis": {
+          "cpu_seconds": 0.18067765107044603,
+          "mean_cpu_percent": 0.44067719773279523,
+          "mean_ram_mib": 9.306790865384615,
+          "peak_ram_mib": 9.48046875,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.12538351913285636
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.04879127673302913,
+          "mean_cpu_percent": 0.11900311398299789,
+          "mean_ram_mib": 82.28966346153847,
+          "peak_ram_mib": 84.4765625,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.03385931764956914
+        },
+        "mailpit": {
+          "cpu_seconds": 0.030798000000000006,
+          "mean_cpu_percent": 0.07511707317073173,
+          "mean_ram_mib": 7.483673878205129,
+          "peak_ram_mib": 7.578125,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.021372657876474677
+        },
+        "collector": {
+          "cpu_seconds": 5.9108773918039414,
+          "mean_cpu_percent": 14.416774126351076,
+          "mean_ram_mib": 50.55008012820513,
+          "peak_ram_mib": 60.15234375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 4.101927405832021
+        },
+        "k6": {
+          "cpu_seconds": 0.7654460384694668,
+          "mean_cpu_percent": 1.866941557242602,
+          "mean_ram_mib": 17.357271634615383,
+          "peak_ram_mib": 18.34375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.5311908663910249
+        },
+        "monitor": {
+          "cpu_seconds": 0.235237912677269,
+          "mean_cpu_percent": 0.5737510065299244,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 24.125,
+          "samples": 39,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.1632462960980354
+        }
+      },
+      "tracing": {
+        "spans": 763383,
+        "traces": 1591,
+        "error_spans": 3,
+        "names": {
+          "production": 97,
+          "SELECT pg_catalog.pg_get_keywords": 1,
+          "SELECT production": 2246,
+          "SELECT pg_catalog.pg_settings": 1,
+          "SELECT information_schema.sequences": 1,
+          "JdbcAuthenticationProtection.cleanup": 1,
+          "StorageCleanupProcessor.scheduledCleanup": 55,
+          "Transaction.commit": 2826,
+          "DELETE modweave.auth_challenges": 11,
+          "DELETE modweave.auth_captchas": 1,
+          "DELETE modweave.auth_protection_counters": 1,
+          "SELECT modweave.storage_cleanup_tasks": 55,
+          "HEAD": 2,
+          "PUT": 3,
+          "DELETE": 1,
+          "SpringDataGameRepository.findAll": 248,
+          "SpringDataUserRepository.existsByUsernameIgnoreCase": 1,
+          "SpringDataUserRepository.existsByEmailIgnoreCase": 1,
+          "SpringDataUserRepository.save": 56,
+          "SELECT git.walhay.modweave.api.game.repository.GameEntity": 248,
+          "SELECT git.walhay.modweave.api.user.repository.UserEntity": 232,
+          "Session.merge git.walhay.modweave.api.user.repository.UserEntity": 56,
+          "SELECT modweave.games": 249,
+          "SELECT modweave.users": 233,
+          "INSERT modweave.users": 1,
+          "GET /api/{version}/games": 243,
+          "HELLO": 2,
+          "CLIENT": 4,
+          "KEYS": 56,
+          "POST /api/{version}/users": 1,
+          "INSERT modweave.auth_protection_counters": 60,
+          "SELECT modweave.auth_protection_counters": 20,
+          "INSERT modweave.auth_accounts": 1503,
+          "SELECT modweave.auth_accounts": 20,
+          "INSERT modweave.auth_challenges": 10,
+          "SELECT modweave.auth_challenges": 20,
+          "POST /api/{version}/auth/login": 10,
+          "POST /api/{version}/auth/verify": 10,
+          "SELECT modweave.mods": 2921,
+          "SELECT modweave.mods_categories": 249254,
+          "SELECT modweave.mod_versions": 249493,
+          "SELECT modweave.mod_files": 249240,
+          "POST /api/{version}/auth/refresh": 246,
+          "SpringDataModRepository.findAllWithVersionStatus": 246,
+          "SELECT": 490,
+          "SpringDataModRepository.findByIdWithVersionStatus": 244,
+          "SpringDataModRepository.findById": 247,
+          "SpringDataVersionRepository.findAllByModIdAndStatus": 247,
+          "SpringDataUserRepository.findByUsernameIgnoreCase": 230,
+          "Session.find git.walhay.modweave.api.mod.repository.ModEntity": 247,
+          "SELECT git.walhay.modweave.api.version.repository.VersionEntity": 247,
+          "UPDATE modweave.users": 55,
+          "GET /api/{version}/mods": 244,
+          "GET /api/{version}/mods/{modId}": 246,
+          "GET /api/{version}/mods/{modId}/versions": 247,
+          "PATCH /api/{version}/users": 55,
+          "GET": 193,
+          "SET": 176,
+          "GET /api/{version}/users/{id}": 194,
+          "UNLINK": 35
+        },
+        "uncompressed_bytes": 799389337
+      },
+      "log_bytes": 3076891,
+      "trace_bytes": 38444379,
+      "monitor_total": {
+        "start": 1794867577.0577228,
+        "end": 1794867634.8514361,
+        "errors": [],
+        "cpu_seconds": 0.37268799999999996,
+        "peak_rss_bytes": 25296896
+      },
+      "plan": {
+        "name": "soak",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "normal-ramp",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "steady",
+            "seconds": 36,
+            "vus": 10
+          }
+        ],
+        "error_percent": 0,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    },
+    {
+      "scenario": "soak10",
+      "mode": "tracing-logging",
+      "repeat": 1,
+      "folder": "soak10-01-tracing-logging",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 41,
+      "operations": 1564,
+      "failures": 0,
+      "expected_rejections": 151,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.09654731457800511,
+      "operations_per_second": 38.146341463414636,
+      "p95_ms": 471.660042,
+      "resources": {
+        "app": {
+          "cpu_seconds": 34.43731099923532,
+          "mean_cpu_percent": 83.99344146154957,
+          "mean_ram_mib": 675.2729366987179,
+          "peak_ram_mib": 778.86328125,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 22.018741048104424
+        },
+        "postgres": {
+          "cpu_seconds": 18.07706821527539,
+          "mean_cpu_percent": 44.090410281159485,
+          "mean_ram_mib": 58.14863782051282,
+          "peak_ram_mib": 63.29296875,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 11.558227759127487
+        },
+        "redis": {
+          "cpu_seconds": 0.17054006808052166,
+          "mean_cpu_percent": 0.4159513855622479,
+          "mean_ram_mib": 9.25751201923077,
+          "peak_ram_mib": 9.4765625,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.10904096424585784
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.044738966419435616,
+          "mean_cpu_percent": 0.10911943029130637,
+          "mean_ram_mib": 83.94571314102564,
+          "peak_ram_mib": 86.5859375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.028605477250278528
+        },
+        "mailpit": {
+          "cpu_seconds": 0.034209,
+          "mean_cpu_percent": 0.08343658536585367,
+          "mean_ram_mib": 7.532451923076923,
+          "peak_ram_mib": 7.53515625,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.0218727621483376
+        },
+        "collector": {
+          "cpu_seconds": 5.9484531158982294,
+          "mean_cpu_percent": 14.50842223389812,
+          "mean_ram_mib": 50.49258814102564,
+          "peak_ram_mib": 61.58984375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 3.803358769755901
+        },
+        "k6": {
+          "cpu_seconds": 0.7610991708280376,
+          "mean_cpu_percent": 1.8563394410439942,
+          "mean_ram_mib": 17.291466346153847,
+          "peak_ram_mib": 18.38671875,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.48663629848339995
+        },
+        "monitor": {
+          "cpu_seconds": 0.1615400194943928,
+          "mean_cpu_percent": 0.3940000475472995,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 24.140625,
+          "samples": 39,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.10328645747723326
+        }
+      },
+      "tracing": {
+        "spans": 751585,
+        "traces": 1750,
+        "error_spans": 3,
+        "names": {
+          "production": 117,
+          "SELECT pg_catalog.pg_get_keywords": 1,
+          "SELECT production": 2404,
+          "SELECT pg_catalog.pg_settings": 1,
+          "SELECT information_schema.sequences": 1,
+          "JdbcAuthenticationProtection.cleanup": 1,
+          "StorageCleanupProcessor.scheduledCleanup": 56,
+          "Transaction.commit": 2947,
+          "DELETE modweave.auth_challenges": 11,
+          "DELETE modweave.auth_captchas": 1,
+          "DELETE modweave.auth_protection_counters": 1,
+          "SELECT modweave.storage_cleanup_tasks": 56,
+          "HEAD": 2,
+          "PUT": 3,
+          "DELETE": 1,
+          "SpringDataGameRepository.findAll": 245,
+          "SpringDataUserRepository.existsByUsernameIgnoreCase": 1,
+          "SpringDataUserRepository.existsByEmailIgnoreCase": 1,
+          "SpringDataUserRepository.save": 58,
+          "SELECT git.walhay.modweave.api.game.repository.GameEntity": 245,
+          "SELECT git.walhay.modweave.api.user.repository.UserEntity": 228,
+          "Session.merge git.walhay.modweave.api.user.repository.UserEntity": 58,
+          "SELECT modweave.games": 245,
+          "SELECT modweave.users": 229,
+          "INSERT modweave.users": 1,
+          "GET /api/{version}/games": 273,
+          "HELLO": 2,
+          "CLIENT": 4,
+          "KEYS": 58,
+          "POST /api/{version}/users": 1,
+          "INSERT modweave.auth_protection_counters": 60,
+          "SELECT modweave.auth_protection_counters": 20,
+          "INSERT modweave.auth_accounts": 1638,
+          "SELECT modweave.auth_accounts": 20,
+          "INSERT modweave.auth_challenges": 10,
+          "SELECT modweave.auth_challenges": 20,
+          "POST /api/{version}/auth/login": 10,
+          "POST /api/{version}/auth/verify": 10,
+          "SpringDataModRepository.findByIdWithVersionStatus": 273,
+          "SpringDataModRepository.findAllWithVersionStatus": 243,
+          "SELECT": 517,
+          "SELECT modweave.mods": 2932,
+          "SELECT modweave.mods_categories": 245033,
+          "SELECT modweave.mod_versions": 245271,
+          "SELECT modweave.mod_files": 245024,
+          "POST /api/{version}/auth/refresh": 274,
+          "GET /api/{version}/mods": 273,
+          "GET /api/{version}/mods/{modId}": 274,
+          "OnCommittedResponseWrapper.sendError": 125,
+          "SpringDataModRepository.findById": 302,
+          "SpringDataVersionRepository.findAllByModIdAndStatus": 241,
+          "Session.find git.walhay.modweave.api.mod.repository.ModEntity": 302,
+          "SELECT git.walhay.modweave.api.version.repository.VersionEntity": 241,
+          "GET /api/{version}/mods/{modId}/versions": 271,
+          "SpringDataUserRepository.findByUsernameIgnoreCase": 226,
+          "UPDATE modweave.users": 57,
+          "PATCH /api/{version}/users": 89,
+          "GET": 183,
+          "SET": 170,
+          "GET /api/{version}/users/{id}": 185,
+          "UNLINK": 39
+        },
+        "uncompressed_bytes": 786758899
+      },
+      "log_bytes": 3433965,
+      "trace_bytes": 37278158,
+      "monitor_total": {
+        "start": 1794867680.077367,
+        "end": 1794867737.741602,
+        "errors": [],
+        "cpu_seconds": 0.284342,
+        "peak_rss_bytes": 25313280
+      },
+      "plan": {
+        "name": "soak10",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "normal-ramp",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "steady",
+            "seconds": 36,
+            "vus": 10
+          }
+        ],
+        "error_percent": 10,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    },
+    {
+      "scenario": "soak10",
+      "mode": "tracing",
+      "repeat": 1,
+      "folder": "soak10-01-tracing",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 41,
+      "operations": 1590,
+      "failures": 0,
+      "expected_rejections": 155,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.09748427672955975,
+      "operations_per_second": 38.78048780487805,
+      "p95_ms": 425.320334,
+      "resources": {
+        "app": {
+          "cpu_seconds": 33.77083213746699,
+          "mean_cpu_percent": 82.36788326211462,
+          "mean_ram_mib": 697.505078125,
+          "peak_ram_mib": 803.0,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 21.2395170675893
+        },
+        "postgres": {
+          "cpu_seconds": 17.459244671188507,
+          "mean_cpu_percent": 42.583523588264654,
+          "mean_ram_mib": 58.247265625,
+          "peak_ram_mib": 61.1640625,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 10.980657025904723
+        },
+        "redis": {
+          "cpu_seconds": 0.1744511987432869,
+          "mean_cpu_percent": 0.42549072864216314,
+          "mean_ram_mib": 9.29658203125,
+          "peak_ram_mib": 9.484375,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.10971773505867101
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.043041477731387445,
+          "mean_cpu_percent": 0.10497921397899376,
+          "mean_ram_mib": 87.08212890625,
+          "peak_ram_mib": 89.73046875,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.027070111780746822
+        },
+        "mailpit": {
+          "cpu_seconds": 0.028576000000000004,
+          "mean_cpu_percent": 0.06969756097560977,
+          "mean_ram_mib": 7.53115234375,
+          "peak_ram_mib": 7.53515625,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.01797232704402516
+        },
+        "collector": {
+          "cpu_seconds": 5.692414007009761,
+          "mean_cpu_percent": 13.883936602462832,
+          "mean_ram_mib": 51.06376953125,
+          "peak_ram_mib": 59.2265625,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 3.5801345956036235
+        },
+        "k6": {
+          "cpu_seconds": 0.7257048353643214,
+          "mean_cpu_percent": 1.7700117935715154,
+          "mean_ram_mib": 17.90029296875,
+          "peak_ram_mib": 18.7890625,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.45641813544925874
+        },
+        "monitor": {
+          "cpu_seconds": 0.14465383174634153,
+          "mean_cpu_percent": 0.35281422377156474,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 23.890625,
+          "samples": 40,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.09097725267065505
+        }
+      },
+      "tracing": {
+        "spans": 735647,
+        "traces": 1744,
+        "error_spans": 3,
+        "names": {
+          "production": 164,
+          "SELECT pg_catalog.pg_get_keywords": 1,
+          "SELECT production": 2368,
+          "SELECT pg_catalog.pg_settings": 1,
+          "SELECT information_schema.sequences": 1,
+          "JdbcAuthenticationProtection.cleanup": 1,
+          "StorageCleanupProcessor.scheduledCleanup": 56,
+          "Transaction.commit": 2911,
+          "DELETE modweave.auth_challenges": 11,
+          "DELETE modweave.auth_captchas": 1,
+          "DELETE modweave.auth_protection_counters": 1,
+          "SELECT modweave.storage_cleanup_tasks": 56,
+          "HEAD": 2,
+          "PUT": 3,
+          "DELETE": 1,
+          "SpringDataGameRepository.findAll": 242,
+          "SpringDataUserRepository.existsByUsernameIgnoreCase": 1,
+          "SpringDataUserRepository.existsByEmailIgnoreCase": 1,
+          "SpringDataUserRepository.save": 59,
+          "SELECT git.walhay.modweave.api.game.repository.GameEntity": 243,
+          "SELECT git.walhay.modweave.api.user.repository.UserEntity": 227,
+          "Session.merge git.walhay.modweave.api.user.repository.UserEntity": 59,
+          "SELECT modweave.games": 243,
+          "SELECT modweave.users": 228,
+          "INSERT modweave.users": 1,
+          "GET /api/{version}/games": 269,
+          "HELLO": 2,
+          "CLIENT": 4,
+          "KEYS": 58,
+          "INSERT modweave.auth_protection_counters": 60,
+          "SELECT modweave.auth_protection_counters": 20,
+          "INSERT modweave.auth_accounts": 1623,
+          "SELECT modweave.auth_accounts": 20,
+          "POST /api/{version}/users": 1,
+          "INSERT modweave.auth_challenges": 10,
+          "SELECT modweave.auth_challenges": 20,
+          "POST /api/{version}/auth/login": 10,
+          "POST /api/{version}/auth/verify": 10,
+          "SELECT modweave.mods": 2883,
+          "SELECT modweave.mods_categories": 239771,
+          "POST /api/{version}/auth/refresh": 272,
+          "OnCommittedResponseWrapper.sendError": 128,
+          "SpringDataModRepository.findByIdWithVersionStatus": 269,
+          "SpringDataModRepository.findAllWithVersionStatus": 235,
+          "SpringDataModRepository.findById": 299,
+          "SELECT": 505,
+          "Session.find git.walhay.modweave.api.mod.repository.ModEntity": 299,
+          "SELECT modweave.mod_versions": 240014,
+          "SELECT modweave.mod_files": 239761,
+          "GET /api/{version}/mods": 266,
+          "GET /api/{version}/mods/{modId}": 269,
+          "SpringDataVersionRepository.findAllByModIdAndStatus": 238,
+          "SELECT git.walhay.modweave.api.version.repository.VersionEntity": 239,
+          "GET /api/{version}/mods/{modId}/versions": 269,
+          "SpringDataUserRepository.findByUsernameIgnoreCase": 225,
+          "UPDATE modweave.users": 57,
+          "PATCH /api/{version}/users": 89,
+          "GET": 180,
+          "SET": 168,
+          "GET /api/{version}/users/{id}": 182,
+          "UNLINK": 40
+        },
+        "uncompressed_bytes": 770041720
+      },
+      "log_bytes": 615629,
+      "trace_bytes": 36550704,
+      "monitor_total": {
+        "start": 1794867782.395967,
+        "end": 1794867839.661206,
+        "errors": [],
+        "cpu_seconds": 0.269908,
+        "peak_rss_bytes": 25051136
+      },
+      "plan": {
+        "name": "soak10",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "normal-ramp",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "steady",
+            "seconds": 36,
+            "vus": 10
+          }
+        ],
+        "error_percent": 10,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    },
+    {
+      "scenario": "soak10",
+      "mode": "plain",
+      "repeat": 1,
+      "folder": "soak10-01-plain",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 41,
+      "operations": 1809,
+      "failures": 0,
+      "expected_rejections": 177,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.0978441127694859,
+      "operations_per_second": 44.1219512195122,
+      "p95_ms": 311.336833,
+      "resources": {
+        "app": {
+          "cpu_seconds": 27.38793836626813,
+          "mean_cpu_percent": 66.79984967382471,
+          "mean_ram_mib": 526.028125,
+          "peak_ram_mib": 587.4375,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 15.139822203575529
+        },
+        "postgres": {
+          "cpu_seconds": 20.57875943207431,
+          "mean_cpu_percent": 50.19209617579101,
+          "mean_ram_mib": 56.0486328125,
+          "peak_ram_mib": 58.16796875,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 11.375765302418081
+        },
+        "redis": {
+          "cpu_seconds": 0.17549773983627306,
+          "mean_cpu_percent": 0.42804326789334896,
+          "mean_ram_mib": 9.3109375,
+          "peak_ram_mib": 9.4921875,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.09701367597361696
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.04037704917643378,
+          "mean_cpu_percent": 0.09848060774739946,
+          "mean_ram_mib": 83.99287109375,
+          "peak_ram_mib": 86.33203125,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.0223200935193111
+        },
+        "mailpit": {
+          "cpu_seconds": 0.02817199999999999,
+          "mean_cpu_percent": 0.06871219512195119,
+          "mean_ram_mib": 9.09013671875,
+          "peak_ram_mib": 9.09375,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.015573244886677717
+        },
+        "k6": {
+          "cpu_seconds": 0.7914867616791649,
+          "mean_cpu_percent": 1.930455516290646,
+          "mean_ram_mib": 17.471955128205128,
+          "peak_ram_mib": 18.62890625,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.4375272314423244
+        },
+        "monitor": {
+          "cpu_seconds": 0.13673339842924298,
+          "mean_cpu_percent": 0.33349609372986094,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 24.15625,
+          "samples": 39,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.0755850737585644
+        }
+      },
+      "tracing": {},
+      "log_bytes": 545718,
+      "trace_bytes": 0,
+      "monitor_total": {
+        "start": 1794867874.998222,
+        "end": 1794867923.0361779,
+        "errors": [],
+        "cpu_seconds": 0.235529,
+        "peak_rss_bytes": 25329664
+      },
+      "plan": {
+        "name": "soak10",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "normal-ramp",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "steady",
+            "seconds": 36,
+            "vus": 10
+          }
+        ],
+        "error_percent": 10,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    },
+    {
+      "scenario": "soak10",
+      "mode": "logging",
+      "repeat": 1,
+      "folder": "soak10-01-logging",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 41,
+      "operations": 1807,
+      "failures": 0,
+      "expected_rejections": 174,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.09629219701162148,
+      "operations_per_second": 44.073170731707314,
+      "p95_ms": 300.600542,
+      "resources": {
+        "app": {
+          "cpu_seconds": 28.76672164584546,
+          "mean_cpu_percent": 70.1627357215743,
+          "mean_ram_mib": 499.36005859375,
+          "peak_ram_mib": 537.23046875,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 15.91960246034613
+        },
+        "postgres": {
+          "cpu_seconds": 21.142787493916043,
+          "mean_cpu_percent": 51.56777437540499,
+          "mean_ram_mib": 53.67880859375,
+          "peak_ram_mib": 56.0,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 11.700491142178219
+        },
+        "redis": {
+          "cpu_seconds": 0.16864477806351086,
+          "mean_cpu_percent": 0.41132872698417283,
+          "mean_ram_mib": 9.29912109375,
+          "peak_ram_mib": 9.48046875,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.09332859881765958
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.04098901889359949,
+          "mean_cpu_percent": 0.09997321681365728,
+          "mean_ram_mib": 80.9517578125,
+          "peak_ram_mib": 84.53125,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.022683463693192855
+        },
+        "mailpit": {
+          "cpu_seconds": 0.028391999999999994,
+          "mean_cpu_percent": 0.06924878048780486,
+          "mean_ram_mib": 7.52421875,
+          "peak_ram_mib": 7.5390625,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.015712230215827336
+        },
+        "k6": {
+          "cpu_seconds": 0.782117792142064,
+          "mean_cpu_percent": 1.907604371078205,
+          "mean_ram_mib": 17.671484375,
+          "peak_ram_mib": 18.52734375,
+          "samples": 40,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.43282666969677036
+        },
+        "monitor": {
+          "cpu_seconds": 0.13137567197144887,
+          "mean_cpu_percent": 0.320428468223046,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 24.140625,
+          "samples": 40,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.07270374763223511
+        }
+      },
+      "tracing": {},
+      "log_bytes": 3174559,
+      "trace_bytes": 0,
+      "monitor_total": {
+        "start": 1794867957.094316,
+        "end": 1794868005.333725,
+        "errors": [],
+        "cpu_seconds": 0.224972,
+        "peak_rss_bytes": 25313280
+      },
+      "plan": {
+        "name": "soak10",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "normal-ramp",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "steady",
+            "seconds": 36,
+            "vus": 10
+          }
+        ],
+        "error_percent": 10,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    },
+    {
+      "scenario": "soak20",
+      "mode": "logging",
+      "repeat": 1,
+      "folder": "soak20-01-logging",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 41,
+      "operations": 1797,
+      "failures": 0,
+      "expected_rejections": 346,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.19254312743461324,
+      "operations_per_second": 43.829268292682926,
+      "p95_ms": 309.007542,
+      "resources": {
+        "app": {
+          "cpu_seconds": 28.810228095416722,
+          "mean_cpu_percent": 70.26884901321152,
+          "mean_ram_mib": 536.6803886217949,
+          "peak_ram_mib": 600.9296875,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 16.032402946809526
+        },
+        "postgres": {
+          "cpu_seconds": 18.260170474486312,
+          "mean_cpu_percent": 44.53700115728369,
+          "mean_ram_mib": 56.580729166666664,
+          "peak_ram_mib": 58.96484375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 10.161474944065837
+        },
+        "redis": {
+          "cpu_seconds": 0.17339163068144126,
+          "mean_cpu_percent": 0.42290641629619813,
+          "mean_ram_mib": 9.055989583333334,
+          "peak_ram_mib": 9.23046875,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.09648949954448595
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.050580024211092506,
+          "mean_cpu_percent": 0.12336591270998172,
+          "mean_ram_mib": 81.07191506410257,
+          "peak_ram_mib": 84.3515625,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.028146924992260715
+        },
+        "mailpit": {
+          "cpu_seconds": 0.031104000000000007,
+          "mean_cpu_percent": 0.07586341463414636,
+          "mean_ram_mib": 7.5303485576923075,
+          "peak_ram_mib": 7.546875,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.017308848080133558
+        },
+        "k6": {
+          "cpu_seconds": 0.8648181808895186,
+          "mean_cpu_percent": 2.1093126363158987,
+          "mean_ram_mib": 17.83653846153846,
+          "peak_ram_mib": 18.49609375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.4812566393375173
+        },
+        "monitor": {
+          "cpu_seconds": 0.20990495589428892,
+          "mean_cpu_percent": 0.5119633070592413,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 24.109375,
+          "samples": 39,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.1168085452945403
+        }
+      },
+      "tracing": {},
+      "log_bytes": 3138909,
+      "trace_bytes": 0,
+      "monitor_total": {
+        "start": 1794868040.138827,
+        "end": 1794868088.3539531,
+        "errors": [],
+        "cpu_seconds": 0.32031299999999996,
+        "peak_rss_bytes": 25280512
+      },
+      "plan": {
+        "name": "soak20",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "normal-ramp",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "steady",
+            "seconds": 36,
+            "vus": 10
+          }
+        ],
+        "error_percent": 20,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    },
+    {
+      "scenario": "soak20",
+      "mode": "tracing",
+      "repeat": 1,
+      "folder": "soak20-01-tracing",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 41,
+      "operations": 1639,
+      "failures": 0,
+      "expected_rejections": 315,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.1921903599755949,
+      "operations_per_second": 39.97560975609756,
+      "p95_ms": 393.855167,
+      "resources": {
+        "app": {
+          "cpu_seconds": 34.61308132878719,
+          "mean_cpu_percent": 84.42214958240778,
+          "mean_ram_mib": 686.9910857371794,
+          "peak_ram_mib": 790.40234375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 21.11841447760048
+        },
+        "postgres": {
+          "cpu_seconds": 16.781441537872205,
+          "mean_cpu_percent": 40.93034521432245,
+          "mean_ram_mib": 57.5078125,
+          "peak_ram_mib": 62.4140625,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 10.238829492295427
+        },
+        "redis": {
+          "cpu_seconds": 0.17320990784993398,
+          "mean_cpu_percent": 0.4224631898778878,
+          "mean_ram_mib": 9.267828525641026,
+          "peak_ram_mib": 9.48046875,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.10568023663815374
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.042741001784775356,
+          "mean_cpu_percent": 0.10424634581652525,
+          "mean_ram_mib": 82.17447916666667,
+          "peak_ram_mib": 84.390625,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.026077487361058787
+        },
+        "mailpit": {
+          "cpu_seconds": 0.029452999999999993,
+          "mean_cpu_percent": 0.07183658536585363,
+          "mean_ram_mib": 7.544471153846154,
+          "peak_ram_mib": 7.546875,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.01797010372178157
+        },
+        "collector": {
+          "cpu_seconds": 5.496763755775696,
+          "mean_cpu_percent": 13.4067408677456,
+          "mean_ram_mib": 49.82411858974359,
+          "peak_ram_mib": 55.74609375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 3.3537301743597903
+        },
+        "k6": {
+          "cpu_seconds": 0.8419938886435608,
+          "mean_cpu_percent": 2.053643630837953,
+          "mean_ram_mib": 17.729066506410255,
+          "peak_ram_mib": 18.58203125,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.5137241541449425
+        },
+        "monitor": {
+          "cpu_seconds": 0.22872737540650678,
+          "mean_cpu_percent": 0.5578716473329434,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 24.1875,
+          "samples": 39,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.13955300512904625
+        }
+      },
+      "tracing": {
+        "spans": 675041,
+        "traces": 1812,
+        "error_spans": 3,
+        "names": {
+          "production": 116,
+          "SELECT pg_catalog.pg_get_keywords": 1,
+          "SELECT production": 2390,
+          "SELECT pg_catalog.pg_settings": 1,
+          "SELECT information_schema.sequences": 1,
+          "JdbcAuthenticationProtection.cleanup": 1,
+          "StorageCleanupProcessor.scheduledCleanup": 55,
+          "Transaction.commit": 2827,
+          "DELETE modweave.auth_challenges": 11,
+          "DELETE modweave.auth_captchas": 1,
+          "DELETE modweave.auth_protection_counters": 1,
+          "SELECT modweave.storage_cleanup_tasks": 55,
+          "HEAD": 2,
+          "PUT": 3,
+          "DELETE": 1,
+          "SpringDataGameRepository.findAll": 221,
+          "SELECT git.walhay.modweave.api.game.repository.GameEntity": 221,
+          "SELECT modweave.games": 221,
+          "SpringDataUserRepository.existsByUsernameIgnoreCase": 1,
+          "SpringDataUserRepository.existsByEmailIgnoreCase": 1,
+          "SpringDataUserRepository.save": 55,
+          "SELECT git.walhay.modweave.api.user.repository.UserEntity": 178,
+          "Session.merge git.walhay.modweave.api.user.repository.UserEntity": 55,
+          "SELECT modweave.users": 179,
+          "INSERT modweave.users": 1,
+          "GET /api/{version}/games": 283,
+          "HELLO": 2,
+          "CLIENT": 4,
+          "KEYS": 55,
+          "INSERT modweave.auth_protection_counters": 60,
+          "SELECT modweave.auth_protection_counters": 20,
+          "INSERT modweave.auth_accounts": 1667,
+          "SELECT modweave.auth_accounts": 20,
+          "POST /api/{version}/users": 1,
+          "INSERT modweave.auth_challenges": 10,
+          "SELECT modweave.auth_challenges": 20,
+          "POST /api/{version}/auth/login": 10,
+          "POST /api/{version}/auth/verify": 10,
+          "POST /api/{version}/auth/refresh": 284,
+          "OnCommittedResponseWrapper.sendError": 260,
+          "SpringDataModRepository.findByIdWithVersionStatus": 284,
+          "SpringDataModRepository.findById": 350,
+          "SpringDataModRepository.findAllWithVersionStatus": 218,
+          "SpringDataVersionRepository.findAllByModIdAndStatus": 220,
+          "SpringDataUserRepository.findByUsernameIgnoreCase": 176,
+          "SELECT": 502,
+          "Session.find git.walhay.modweave.api.mod.repository.ModEntity": 350,
+          "SELECT git.walhay.modweave.api.version.repository.VersionEntity": 220,
+          "SELECT modweave.mods": 2676,
+          "SELECT modweave.mods_categories": 219672,
+          "SELECT modweave.mod_versions": 219888,
+          "SELECT modweave.mod_files": 219674,
+          "UPDATE modweave.users": 54,
+          "GET /api/{version}/mods": 285,
+          "GET /api/{version}/mods/{modId}": 282,
+          "GET /api/{version}/mods/{modId}/versions": 284,
+          "PATCH /api/{version}/users": 118,
+          "GET": 165,
+          "SET": 122,
+          "GET /api/{version}/users/{id}": 166,
+          "UNLINK": 30
+        },
+        "uncompressed_bytes": 706375517
+      },
+      "log_bytes": 613919,
+      "trace_bytes": 33311332,
+      "monitor_total": {
+        "start": 1794868134.121446,
+        "end": 1794868190.576088,
+        "errors": [],
+        "cpu_seconds": 0.36169999999999997,
+        "peak_rss_bytes": 25362432
+      },
+      "plan": {
+        "name": "soak20",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "normal-ramp",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "steady",
+            "seconds": 36,
+            "vus": 10
+          }
+        ],
+        "error_percent": 20,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    },
+    {
+      "scenario": "soak20",
+      "mode": "plain",
+      "repeat": 1,
+      "folder": "soak20-01-plain",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 41,
+      "operations": 1826,
+      "failures": 0,
+      "expected_rejections": 363,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.19879518072289157,
+      "operations_per_second": 44.53658536585366,
+      "p95_ms": 296.223292,
+      "resources": {
+        "app": {
+          "cpu_seconds": 28.217154262939818,
+          "mean_cpu_percent": 68.82232747058492,
+          "mean_ram_mib": 491.85987580128204,
+          "peak_ram_mib": 555.20703125,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 15.452987000514687
+        },
+        "postgres": {
+          "cpu_seconds": 18.962309799750027,
+          "mean_cpu_percent": 46.24953609695129,
+          "mean_ram_mib": 55.14042467948718,
+          "peak_ram_mib": 56.37109375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 10.384616538745908
+        },
+        "redis": {
+          "cpu_seconds": 0.17219688531745328,
+          "mean_cpu_percent": 0.41999240321330067,
+          "mean_ram_mib": 9.276542467948717,
+          "peak_ram_mib": 9.4765625,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.09430278494931724
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.043451671615221926,
+          "mean_cpu_percent": 0.10597968686639495,
+          "mean_ram_mib": 81.12520032051282,
+          "peak_ram_mib": 84.3359375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.02379609617482033
+        },
+        "mailpit": {
+          "cpu_seconds": 0.028666999999999998,
+          "mean_cpu_percent": 0.06991951219512195,
+          "mean_ram_mib": 7.491386217948718,
+          "peak_ram_mib": 7.49609375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.01569934282584885
+        },
+        "k6": {
+          "cpu_seconds": 0.8696442649360612,
+          "mean_cpu_percent": 2.1210835730147832,
+          "mean_ram_mib": 18.05919471153846,
+          "peak_ram_mib": 18.7578125,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.4762564430098911
+        },
+        "monitor": {
+          "cpu_seconds": 0.21571479664357268,
+          "mean_cpu_percent": 0.5261336503501773,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 24.0,
+          "samples": 39,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.11813515697895546
+        }
+      },
+      "tracing": {},
+      "log_bytes": 536731,
+      "trace_bytes": 0,
+      "monitor_total": {
+        "start": 1794868226.295012,
+        "end": 1794868274.503937,
+        "errors": [],
+        "cpu_seconds": 0.331346,
+        "peak_rss_bytes": 25165824
+      },
+      "plan": {
+        "name": "soak20",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "normal-ramp",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "steady",
+            "seconds": 36,
+            "vus": 10
+          }
+        ],
+        "error_percent": 20,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    },
+    {
+      "scenario": "soak20",
+      "mode": "tracing-logging",
+      "repeat": 1,
+      "folder": "soak20-01-tracing-logging",
+      "status": "completed",
+      "quality": "short",
+      "measured_seconds": 41,
+      "operations": 1623,
+      "failures": 0,
+      "expected_rejections": 309,
+      "unexpected_failure_rate": 0.0,
+      "expected_rejection_rate": 0.19038817005545286,
+      "operations_per_second": 39.58536585365854,
+      "p95_ms": 439.358917,
+      "resources": {
+        "app": {
+          "cpu_seconds": 34.14843345120291,
+          "mean_cpu_percent": 83.28886207610466,
+          "mean_ram_mib": 670.5297475961538,
+          "peak_ram_mib": 772.328125,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 21.04031635933636
+        },
+        "postgres": {
+          "cpu_seconds": 16.43404601527672,
+          "mean_cpu_percent": 40.08303906165054,
+          "mean_ram_mib": 56.98838141025641,
+          "peak_ram_mib": 59.53125,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 10.12572151280143
+        },
+        "redis": {
+          "cpu_seconds": 0.17018094587343552,
+          "mean_cpu_percent": 0.41507547774008663,
+          "mean_ram_mib": 9.3125,
+          "peak_ram_mib": 9.484375,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.10485578920113095
+        },
+        "seaweedfs": {
+          "cpu_seconds": 0.043845146623575276,
+          "mean_cpu_percent": 0.10693938200872018,
+          "mean_ram_mib": 81.88070913461539,
+          "peak_ram_mib": 84.3828125,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.02701487777176542
+        },
+        "mailpit": {
+          "cpu_seconds": 0.032205,
+          "mean_cpu_percent": 0.07854878048780488,
+          "mean_ram_mib": 7.626402243589744,
+          "peak_ram_mib": 12.546875,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.019842883548983364
+        },
+        "collector": {
+          "cpu_seconds": 5.384489621017665,
+          "mean_cpu_percent": 13.132901514677231,
+          "mean_ram_mib": 48.85186298076923,
+          "peak_ram_mib": 55.85546875,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 3.317615293294926
+        },
+        "k6": {
+          "cpu_seconds": 0.805319997181434,
+          "mean_cpu_percent": 1.964195115076668,
+          "mean_ram_mib": 17.752403846153847,
+          "peak_ram_mib": 18.59765625,
+          "samples": 39,
+          "memory_metric": "cgroup_working_set",
+          "cpu_seconds_per_1000_operations": 0.4961922348622514
+        },
+        "monitor": {
+          "cpu_seconds": 0.21806719678070585,
+          "mean_cpu_percent": 0.5318712116602582,
+          "mean_ram_mib": null,
+          "peak_ram_mib": 24.15625,
+          "samples": 39,
+          "memory_metric": "process_peak_rss",
+          "cpu_seconds_per_1000_operations": 0.1343605648679642
+        }
+      },
+      "tracing": {
+        "spans": 664476,
+        "traces": 1795,
+        "error_spans": 3,
+        "names": {
+          "production": 122,
+          "SELECT pg_catalog.pg_get_keywords": 1,
+          "SELECT production": 2371,
+          "SELECT pg_catalog.pg_settings": 1,
+          "SELECT information_schema.sequences": 1,
+          "JdbcAuthenticationProtection.cleanup": 1,
+          "StorageCleanupProcessor.scheduledCleanup": 56,
+          "Transaction.commit": 2800,
+          "DELETE modweave.auth_challenges": 11,
+          "DELETE modweave.auth_captchas": 1,
+          "DELETE modweave.auth_protection_counters": 1,
+          "SELECT modweave.storage_cleanup_tasks": 56,
+          "HEAD": 2,
+          "PUT": 3,
+          "DELETE": 1,
+          "SpringDataGameRepository.findAll": 217,
+          "SpringDataUserRepository.existsByUsernameIgnoreCase": 1,
+          "SpringDataUserRepository.existsByEmailIgnoreCase": 1,
+          "SELECT git.walhay.modweave.api.game.repository.GameEntity": 217,
+          "SELECT git.walhay.modweave.api.user.repository.UserEntity": 168,
+          "SELECT modweave.games": 217,
+          "SELECT modweave.users": 169,
+          "GET /api/{version}/games": 282,
+          "HELLO": 2,
+          "CLIENT": 4,
+          "SpringDataUserRepository.save": 56,
+          "Session.merge git.walhay.modweave.api.user.repository.UserEntity": 56,
+          "INSERT modweave.users": 1,
+          "KEYS": 56,
+          "INSERT modweave.auth_protection_counters": 60,
+          "SELECT modweave.auth_protection_counters": 20,
+          "INSERT modweave.auth_accounts": 1653,
+          "SELECT modweave.auth_accounts": 20,
+          "INSERT modweave.auth_challenges": 10,
+          "SELECT modweave.auth_challenges": 20,
+          "POST /api/{version}/users": 1,
+          "POST /api/{version}/auth/login": 10,
+          "POST /api/{version}/auth/verify": 10,
+          "SpringDataModRepository.findByIdWithVersionStatus": 280,
+          "SpringDataModRepository.findById": 344,
+          "SpringDataModRepository.findAllWithVersionStatus": 216,
+          "SpringDataVersionRepository.findAllByModIdAndStatus": 219,
+          "SpringDataUserRepository.findByUsernameIgnoreCase": 166,
+          "SELECT": 496,
+          "Session.find git.walhay.modweave.api.mod.repository.ModEntity": 344,
+          "SELECT git.walhay.modweave.api.version.repository.VersionEntity": 219,
+          "SELECT modweave.mods": 2624,
+          "SELECT modweave.mods_categories": 216213,
+          "SELECT modweave.mod_versions": 216434,
+          "SELECT modweave.mod_files": 216219,
+          "UPDATE modweave.users": 55,
+          "POST /api/{version}/auth/refresh": 281,
+          "GET /api/{version}/mods": 281,
+          "GET /api/{version}/mods/{modId}": 280,
+          "GET /api/{version}/mods/{modId}/versions": 282,
+          "PATCH /api/{version}/users": 118,
+          "OnCommittedResponseWrapper.sendError": 257,
+          "GET": 164,
+          "SET": 111,
+          "GET /api/{version}/users/{id}": 163,
+          "UNLINK": 31
+        },
+        "uncompressed_bytes": 695325806
+      },
+      "log_bytes": 3585322,
+      "trace_bytes": 32851636,
+      "monitor_total": {
+        "start": 1794868320.553633,
+        "end": 1794868376.9762208,
+        "errors": [],
+        "cpu_seconds": 0.353352,
+        "peak_rss_bytes": 25329664
+      },
+      "plan": {
+        "name": "soak20",
+        "phases": [
+          {
+            "name": "warmup",
+            "seconds": 5,
+            "vus": 5
+          },
+          {
+            "name": "normal-ramp",
+            "seconds": 5,
+            "vus": 10
+          },
+          {
+            "name": "steady",
+            "seconds": 36,
+            "vus": 10
+          }
+        ],
+        "error_percent": 20,
+        "think_seconds": 1,
+        "scale": 0.02,
+        "sla_ms": 1000,
+        "max_failure_rate": 0.01,
+        "minimum_samples": 200,
+        "bucket_seconds": 2
+      }
+    }
+  ],
+  "errors": [],
+  "agent_sha256": "e43a270df53c6f423e0ab157be9c27ccc01d5dc3232e162fe54777573db2f149",
+  "images": {
+    "app": "sha256:27617835d65818fe7c5673acabcf5e13ed4c107804b8dbae5db6bcb63848268a",
+    "postgres": "sha256:1a6ab3f5345eb6dbe04a1349529caabdb0ab09293a09590fad07b2246bfa4b54",
+    "redis": "sha256:858f009f9709ce576febc734aa78b8f6d624b82571f9ddb6bda4377c833b3499",
+    "seaweedfs": "sha256:4e61d15fd35994cb1e43e1e553dff106794841fd9a99ade2fc8c8bfce4d7872d",
+    "mailpit": "sha256:6abc8e633df15eaf785cfcf38bae48e66f64beecdc03121e249d0f9ec15f0707",
+    "k6": "sha256:3ddc8b1a33a2c3d8edc6e99b6a762ae36cba08788463458f5e6a7703e14eb77d",
+    "collector": "sha256:faf125d656fa47cea568b2f3b4494efd2525083bc75c1e96038bc23f05cd68fd"
+  },
+  "source_sha256": {
+    "build.gradle": "aee6adca2a464a9fb55e9a8720ef89ddcd7cf8e0efeac987d889a8c04199c0d8",
+    "settings.gradle": "e790a200d695dc3c198845b741893eeb29eeeae50c4ce4f454f287c83808b383",
+    "gradlew": "fb68debc1b1acf8ec55dc0d5e5495e1dedd0bd6b61f304bee61613eeb2bd9b92",
+    "loadtests/report_charts.js": "ea9841991f87ff9ebbdeab80fec82acc41c95069bf21385871c318190bdcc65a",
+    "loadtests/run.py": "b5234ecda9178fc654accaf211e231dc2506398391e9a1956d417c65cfdcb07e",
+    "loadtests/audit.py": "7f97892c1a15cd7e893feaf67a1c8103d54043ea294c0788d835fbc1f83f26bf",
+    "loadtests/scenarios.js": "cd091d0dc8b8d7dc6b38ef4481772fc192dd066f73798d11dc943f0076b5e56c",
+    "loadtests/Dockerfile.trial": "297d3b464eeadcf99d5bb96a291f984a3fcdc202146ef3d679da179649b4dab7",
+    "loadtests/presentation.py": "9721d3361b7fcc4d7da7530929e28596696b019a1000783517445b7b761122c5",
+    "loadtests/test_audit.py": "cc5cf40930c922deaa2a3a93a3ec441bcb01703dc80a2ec7c97572332389d763",
+    "loadtests/test_loadtests.py": "e99474aaad5b3e1dd23fc3f2cab79b51e29c7d762208b900c5c1f925998b959e",
+    "loadtests/test_charts.cjs": "10615f6cff4fc1f083bde97acc4463069b382b2c9aa6ed339c4b31849de78bae",
+    "loadtests/report_template.html": "82fe20b622f32c4c8acc86557ef46428ac3248765a9603e517c60412d62d9bc8",
+    "loadtests/report.py": "6a203c54a93ca3cdbd3b003c1ce2b76991d8e4c80ed3af8d985ef85c0e3fa122",
+    "layers/ui/build.gradle": "41ad2ba26d03744c2b83acb099b95142f51b1f134a7c310393769aff11b7a6a7",
+    "layers/data-access/build.gradle": "e85cc25af207c59fd7b13c83e1925b2953edce4150245726f064707293eebbf9",
+    "layers/business-logic/build.gradle": "b2cb4a49427e98dd8d498495ff8a0d8ee16236d74739fc989beca0775ef5a889",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/util/StringUtils.kt": "16ed6b6709cd2ca82b5f58a3ff819104abbe799e5a9732ec73e84d4344c43ad0",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/collection/Collection.kt": "869e41fa26ccf4bb30f8f6b5482a292105bc2315ebe0a9bab4ef4eb5f73860b1",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/collection/ICollectionService.kt": "3d62bab8af84eb09c7f4a7948a6b86181faa20fadfc9d0699d0c6ac1ed3252e6",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/collection/CollectionService.kt": "d5cb5a6c11fa5392efc091d0a31b9995fa8467a1a81f4b45fc367d15a5b409d0",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/collection/CollectionId.kt": "ab5d4a7a435fb6b1816e2d99c4ff569ea73e5a9a72b780d4e6989da6f23b9ac9",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/category/Category.kt": "42c10d5fa441841a0e564cd40444f46c1c61a7e4c6a52c23675d448b67b8e611",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/category/ICategoryService.kt": "80b62ada89d24293aa5e9e76d549052d060a99fcb2db0f8d935f7043c532e706",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/category/CategoryService.kt": "42aba5aafd7c85fc9f4e76e811359b609000642f833138116148dc5becc2db84",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/category/CategoryId.kt": "782b7a0857fc7bd86b7b9268229e42c4a4c7484961568a587fd3154fbc996e1a",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/file/FileId.kt": "b0d778b1caddca7bda7ae93d3a49aaae4db8ffab72212073eb2b27c12c95200d",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/file/File.kt": "e5036c887888aff675a1614d4db46f16cb55267fe23ce0ca8bfa9fe21a079b02",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/file/IFileService.kt": "72c21bbbbb7811e2bd69ff943b0b5e91352862904ae27a42de526bfc0d7bea6e",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/file/FileService.kt": "0f6ad665b848bc2b356100ae3ab09b272a8f17b488a14484327475912887e82e",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/security/AccessSecurity.kt": "6939ff053727042ebafb28b9a25dfc78afe888ccf6d2c99627f25051eb198c29",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/auth/Authentication.kt": "9ff625f9926471c6883dea2b1407f29e374d60e431a8df0338bec0a8e28e56e9",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/comment/CommentId.kt": "3f0f636658deb1c8d02591002e4af506c1c7ffec77d600dfb95769d506e10cc4",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/comment/ICommentService.kt": "aba25f0a5977d7c0d0212b0951e0d7e85e93a3518e6a801823633615df61eb5b",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/comment/CommentService.kt": "3e2890b0a4a54700007a956e10f45c3e628fd93941b5561e478b0f5fffaede78",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/comment/Comment.kt": "5224e3b6cb6231a87e190b6e6d9ab9b2943b8d1ab9802bc69050f8dca06e20d4",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/user/IUserService.kt": "4c5b0ad029374676c2df9abd48bf0a57ce7632a3e4922de7b69d3e841ae699a9",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/user/User.kt": "80aca4ce20261d444dec05ce57d4cd3c7ce375a834213c770e62f13002bbc301",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/user/UserId.kt": "1286d9442bd8d1a3ea8a06bd8ed36e8abdfc11b9fa868fecebd49d17daa985b5",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/user/UserService.kt": "ef7d3557c48cf742ef0149b13b4a1cfe7c020cc2ab69b4a9ba528a7d9b695dea",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/game/GameId.kt": "0bf1d76fbcabd3c7d78828797645a968f6cc239698661229601ab23864760773",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/game/IGameService.kt": "41dbcbfd0ab6ae220ddca1cd7f3056b5562f517a31123d43b238297a2102fab2",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/game/GameService.kt": "76bece6cef4fe3fbcb9d42b3d1487ab5b21545f9f661ee664517902b63f60bd5",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/game/Game.kt": "2fd7ea9b47c53eb7f34a8c4410d1d28f2860876b915bc283b9348a923153e0c4",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/storage/ISimpleStorageService.kt": "ed57801b0978d93219dc0ce5582a108811a5f47ce6313e2b4838bc127bb4e3b9",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/version/IVersionService.kt": "1afc87e3798a154b30faf3ac295ca4d9c842b726b03d4703bbb66974d9f8e7c2",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/version/VersionService.kt": "cc4a3d50dfcbd7a43fad308be03596a2a4ef932f2601683a0a16e1d5a0e520f5",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/version/VersionId.kt": "8a2117eda2d9efd900f1cd95133614d2a7427df50fa60223bf9da1f88efe43e2",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/version/Version.kt": "79222177127f406a6fadf566192f9b5ee20a65cc0774af719d46051a63ce9cf5",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/version/VersionStatus.kt": "1b7ffa640d6c0dacfeab5d26c0bee961586be601b61d3d8280e4dfb5cd671269",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/mod/IModService.kt": "462319b32853b21bdd5bc145d497c450147e15bfc4670b55aa436af694832cf3",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/mod/Mod.kt": "42f77f95e7d7c775fe82edf451e0b371facbfa6176b3d9d9b76af36d628274b8",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/mod/ModId.kt": "0884975df7cf37c2ef1db6548d53abe4a5157bb56e44f8b39ccf363adda42222",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/mod/ModService.kt": "d1a73e7c31d351e5840455720be5e9ef7a32c03ad92a96259b411e2de72ba6d3",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/mod/repository/ModRepository.kt": "9d9d9624c926272011e1238a1689ea41528b04bd3a6957867867b6dfea855a46",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/mod/command/ModCreateCommand.kt": "7b0d6928210e6d8bf4add2f55053441aaf3a83b1adc635a180c5c13ad4835606",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/mod/exception/ModNotFoundException.kt": "1ecd9b7eeb21bdf35dfc7066ecbc04e861fe74271153ed06957f72e574a8e2b9",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/mod/exception/ModExistsException.kt": "ad95f464f738868e608827d1df379dd3851278ec5462e7ba44eadeb9af38b85a",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/mod/exception/ModCreationFailedException.kt": "10b9753aa3bb66bc0c3524b27aa503f65aed1b322d859e62e864f0cb74c67e78",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/version/repository/VersionRepository.kt": "b6fe4609cc6aec9f72675171eb3e6143d94311e7896bae69cac2b19f84255314",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/version/command/VersionCreateCommand.kt": "9ffbb5c8ce02a0bb873b622724dd32eed927a460a13ace6bb6c03486eeb27dc9",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/version/exception/VersionExistsException.kt": "512b7be126f5adc008eedfe670f3b0a59635e3a7fb19d49bdfe4210896f0bd51",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/version/exception/VersionNotFoundException.kt": "d3dac36e95d1ad2f45191ad10ddcfc9f9137817a1f8ec8396f66e0669527b32d",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/common/paging/PageRequest.kt": "3d8a63c285588b957e9305f94b83323a1ba40b4f323964f85faf1da1175d4cdc",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/common/paging/PageSizePolicy.kt": "54b528b9723c19e06e258ff4911f47a13b9feb14c1aa8f4b8f4e53175fad783a",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/common/paging/Page.kt": "706121e5d7bc34b889036d6fd691522a41a6fe0f93e8732a903f6557d6492b3e",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/common/sorting/Sort.kt": "cebabca760169295c03724a0398bf0e52f48a018bc91a1fa19dc751f126723bf",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/game/repository/GameRepository.kt": "0cb58162576f37560635f9dfc5d64b5062e73cbb53bc7be71deaa97a09930521",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/game/command/GameCreateCommand.kt": "67169b27c05fcc2aa7ff89263349276f3c949595490d95175cfd3150084cb75e",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/game/exception/GameNotFoundException.kt": "ffdc05470389cefa93d051fcd03a03bd290f76c2f543bb3d232fde0af2d65331",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/game/exception/GameExistsException.kt": "b0a21ecb3030eb1a538483bf9053b4b50137541370162e56fa58a7ee40469309",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/user/repository/UserRepository.kt": "2a883d1d87adc3724621b9c9ec37188559b61f8d9d70281690dc3b5d8495b3cd",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/user/command/UserCreateCommand.kt": "ec469d4a6e4ea386a12db030799b5d11249f06b00bcd976ceebebe0717fae879",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/user/command/UserUpdateCommand.kt": "af37620934f0fd8a273b26e63767da681fe37d7776f71fbb45150680002c27b5",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/user/exception/UserEmailExistsException.kt": "12763d7fa47a1159dc932524afa7ee95feef959d7db8cf61864ecd75d75206a5",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/user/exception/UserLoginExistsException.kt": "f2eb3036cdb896ed13fc9403a8bbfcd0cd7dacb043c83dc565ffed7a2df2ccef",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/user/exception/UserNotFoundException.kt": "811ef6bea860d9a9f1925c79e6b9bd09a3524e3e7094d66b0dacaaf95198d866",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/comment/repository/CommentRepository.kt": "51189d27128b23c9163deaa040ba4a4e96b60258f54b26ae52be3035874926fe",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/comment/command/CommentCreateCommand.kt": "93ba546606a939aee23bc91bde95f5fafb2a9cba6dff1ae18c916aae1e39f13d",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/comment/exception/CommentNotFoundException.kt": "0cecb5c76b05a4b217971e839bf10d3cd679569efa5cdf9c6d24fd993012996a",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/file/repository/FileRepository.kt": "d981f6db2a7c6df74e696138b7d1c2f1f949f107b045701e13bee10c2c1ad92c",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/category/repository/CategoryRepository.kt": "d82487e65ce8e07a7be6343a254a0d7fad75ea47ebfceae1588b3d21b2bd1d03",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/category/command/CategoryCreateCommand.kt": "0dee35967ba57445c7f1b672b1e98cbe18a48297596982b6ae56361aeb2cd66b",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/category/command/CategoryUpdateCommand.kt": "97ce542980f8f9eeab2f7fea3a5460704890dbab438ef9f81fd1227cc41b5c6a",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/category/exception/CategoryExistsException.kt": "c207c869f1c153e71e289b4147869153d36ab73b8c690576a7ebf58139ddcf62",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/category/exception/CategoryNotFoundException.kt": "6a6d9b68b130d15bbd743528cfdef64cf8fa7d23795c74d1714f7aaa13eb5370",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/collection/repository/CollectionRepository.kt": "a5ad5067304cfe1e72b4bd5e2c46735a12bf96a5ecdfb320d00662d40f1d9b74",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/collection/command/CollectionCreateCommand.kt": "8503039572de182c23617c102aa62db2bd9f5a4427ba0cff062751e696975c26",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/collection/exception/CollectionCreationFailedException.kt": "51bac3e67b29e97b2656d5fb64aaab845e07fb97f2e61c01f94b400b70822ca7",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/api/collection/exception/CollectionNotFoundException.kt": "83b4767f438277da974902c7a12bf914b21dc7960e9c3de53cfb4ea5c36c71c8",
+    "layers/business-logic/src/main/kotlin/git/walhay/modweave/config/properties/ModweaveProperties.kt": "8d4562ec7d4c6c4c1869cc85726dbeecf4dd53bbbc0aae5891f00f9c4a47362d",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/config/DataConfiguration.kt": "f48ce48e850312754fdbfcebbf24c3bcf51e20eab0fef1c25a12c39aa661ad6e",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/SmtpAuthenticationMailSender.kt": "d8ca081353d04218f1c527feadf9b721b75f55d22e05674d654044725a945f0e",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationService.kt": "06a665ff25ba71281f19efbdfa1ba2e7c06fab6236bbd5865b21e880070f82c4",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/auth/JdbcAuthenticationProtection.kt": "ae07dd4e5a442b322dbb5fc470889bd5c25340ea40b6589a4fbe8e256d2be54d",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/StorageCleanupProcessor.kt": "0e28a79ddb3148c4f471ed2a087c65a8a5817bc88f3439d5f641a3daf6666de3",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/StorageCleanupProperties.kt": "4de106e75fa86b67c23381ca43489ff45a35587dbfdc4f53280df8afa4e151e5",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/ObjectStorageClient.kt": "d249399d4220db748ff2600838049b4f08b5b9963db8f873db551dea5952efa8",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/StorageOperationRepository.kt": "3b2291887ad2caa2772b6c0a4ef716e63c32c63cfec00d309bdce82cf37f308d",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/S3ObjectStorage.kt": "bccfdd68e38859f13eb53f7c7dda9ecf0ce864e7f998aedc304c3fa140095346",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/storage/TransactionalStorageService.kt": "aa05fc9dfa772e05fec3b10e9d034dafc4699c70a10e401cf176a440ff0daf2c",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/mod/repository/SpringDataModRepository.kt": "8eff969720f47450d5d4ccb69ce6b473ab5d3c3b1d895409200a611bc1fe5acd",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/mod/repository/ModEntity.kt": "bd1c48e2d5c02989a1c81e19e17928b60673359d43fff716ecedf27f46311cd5",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/mod/repository/JpaModRepository.kt": "d8c41d9e45104907d322ec8e6b4b1c17a742e0b6f48c436eb05660c609ed9148",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/version/repository/JpaVersionRepository.kt": "07141d447c07d07ac6652d6e68f5635cc5b870a816962160dd41f47aee615f81",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/version/repository/SpringDataVersionRepository.kt": "fae67d37b60401aaba7bbfc7efe8ac6f6938c4dbfce4ed4dbaa0ea9aa0eb746d",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/version/repository/VersionEntity.kt": "ff7b85ee8b174eb30e9b03c60a472edeb10b5847c67e147dbee293537e645bbe",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/common/paging/SpringPageExtensions.kt": "e2def559de4ac132407d866dba7fa0b445b674ae66134baa94a6ea124d607fea",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/game/repository/SpringDataGameRepository.kt": "e8be05169f6722a7051aea1bcb5fe6a26ab5d0214d16ac64cc46f205484f9fe7",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/game/repository/JpaGameRepository.kt": "cec6a86b10e0e2490f464f655e66b34d583700555f3b20f79f8ff7afc8800791",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/game/repository/GameEntity.kt": "0998aedca444ba2fc48779f54631fc8295eb9d3cd195d6b00cff17ea725914d1",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/user/repository/JpaUserRepository.kt": "cdb98355c21e4f69808a03fba671ba48c53913e5140068cd17791f152083086f",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/user/repository/UserEntity.kt": "b3cfc26c7585c99afb77b25a88b08512cf327cb2964e58f2f82e60d58b9bcc85",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/user/repository/SpringDataUserRepository.kt": "4a7be5cd435622f400d5e85fbed5d0c8fb30262ffda074f25459fb684c5a2651",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/comment/repository/SpringDataCommentRepository.kt": "71c7c2ebfcc91b717066e9306ab3662b15d223874372c7dfb2445d68b0c03cb9",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/comment/repository/JpaCommentRepository.kt": "33d3eccc129ff14a42f0c9b7feeee787ed68ab407f6f024f5ea528b6768c3e53",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/comment/repository/CommentEntity.kt": "d1e4025ea5fc0a1ce89bb8d12f8ab8bc7b7ddf55867e2dd45b990b23be5385ae",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/file/repository/FileEntity.kt": "6f56c406dbee3e8a700328e5f63b7afcd3ad2db48e5bc56914c22a859790923a",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/file/repository/SpringDataFileRepository.kt": "f7cdb23fa391ad8a4696e528361711e2664aeec88e89c9d5bff066feb7657be1",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/file/repository/JpaFileRepository.kt": "a077905f3a263a3f2c470a01c726870ccbc8aa4e80e225efce4668c341fdc317",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/category/repository/JpaCategoryRepository.kt": "758c3c391c64841d2475f54e7ebb17221c6314a1e7e74f35e818a21a868671b5",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/category/repository/SpringDataCategoryRepository.kt": "aeeba01455616c6b56a96ebc5dc2f3a3dfc8a0dc33ed20b46c756b6eaaf24bca",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/category/repository/CategoryEntity.kt": "275b6c6b5cd489a85d5011f2675ae583bc91963fbd08efb224393a652dd68fdb",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/collection/repository/JpaCollectionRepository.kt": "2b272ab1f9ccc4f8c1d926cf74b58da36d83c0863b3aa0889506a93ac2f04c66",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/collection/repository/CollectionItemEntity.kt": "969bd85187bddc27abf1268455a5d8b33d13910d0ef58f40dcf6ea4937ecc7c1",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/collection/repository/SpringDataCollectionRepository.kt": "94258c3972624dd9b8d273560535a6dda46b041c2f8b7df8bb842adb1f5088c6",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/collection/repository/CollectionItemId.kt": "d4bc1059ad05643d0567c3f69d98e59286a3d9f71adbe8ab5e1cb5c014dccdab",
+    "layers/data-access/src/main/kotlin/git/walhay/modweave/api/collection/repository/CollectionEntity.kt": "b65f6d1bea5865c5a3dde2e0f58b508d97fa10ef823a48edb113eb184c233ce1",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/util/ValidImage.kt": "08448b236d1246da7339188fe61e166a6bfe52e8d46e27cd3f40600ead3c5d84",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/util/ImageExtensionValidator.kt": "11da184f78f89e8c0e978773cc340574afe2fc0cd73184ed960afa8db884e706",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/config/UserDetailsConfiguration.kt": "4738f41ffbee36bbadb913d6df55ae140779a63a7f6ba088ea54c98030bf178f",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/config/VersionedUserDetails.kt": "f32971029390b06ec7a5bac8e3e7e2329d0c160b44b3acd1208fc027e7fb0339",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/config/JwtProperties.kt": "bb453e37ebde8841a508827f23cfec46412dac3ed1c2ce44db68a7c205bb05c3",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/config/SecurityConfiguration.kt": "9610fc3c23ed6244c854bf394ad39a3a326237d05ed00887b0b9c84dfb65de20",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/config/JwtAuthenticationFilter.kt": "50724ad2c4ae6e97f118ec0e9ddbc812d1d8ab6f94c2131fe0ca0206cfad390f",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/config/RequestLoggingConfiguration.kt": "bdd6394a5fa73990c18fb517830d351dcfc9014a0a27da28148641ead93e1f94",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/config/JwtService.kt": "2ed3e19310155235c9ca1f2d67e1bae84413d4d87c0203904eb76f0cc3e31a13",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/config/WebConfiguration.kt": "bd0e55214ed126f3da30d0172e8113b37eea29de844c0ad6eaafedcd06ef41de",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/category/CategoryExceptionHandler.kt": "608a634269792e24043b5dcf30c0619d35e522d00f1a9377cdef493e62e411be",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/user/UserExceptionHandler.kt": "be03bafcdb5883cd552e418759766ed325d9f8c0acf6166835ac462a5ce43820",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/game/GameExceptionHandler.kt": "465b1119885eaf96caf1bd6e33f4b63ed6b720c0621e5266200ba6257e0be0a6",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/version/VersionExceptionHandler.kt": "ead7339f0a4a751b20ba5da433263ab3d7798dbf156f0e04e729b5d9de53a1e8",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/mod/ModExceptionHandler.kt": "ac8464b50c55ee4964bd0e446a7cb3e4e6a59d5a0a19a446d31c3e8d391957a5",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/mod/http/ModController.kt": "ea5817928307b4f270c05717994049632cbcf0b1f8490077e1953a702735f073",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/mod/http/dto/ModUploadDto.kt": "63ce3cda054a3541713679f7c1accd3c36ace7ad1078f927f94f39c95ee60f53",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/mod/http/dto/ModResponseDto.kt": "c3db3e1a39027a38697da39e70905966b6de10c504eb617058c2e4695839835b",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/version/http/VersionController.kt": "c0a9803c0066cc535e51ad1719e14a788f02e3c2f183f32511b38870a378020e",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/version/http/dto/VersionResponseDto.kt": "e2582ed8fb38d84460c9a7a9f3dc810e68cd99e4493d1b4af066687c854ee07e",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/version/http/dto/VersionUploadDto.kt": "13f86f402d5a3eda65be68d1f1445f9afcad2de0344363c29e0884e6d1bbc4f5",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/common/http/GlobalExceptionHandler.kt": "4747ca89fd053755fdc19fc951913679dbd3422b5123ccae2f859df257cd6498",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/game/http/GameController.kt": "c5f879842f7172248db67f32a2361867d354f45837a64cea9685011ddace1416",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/game/http/dto/GameResponseDto.kt": "d29f41973aad0db1ed481d590a76ac0b76c1b18bd9cab4da47744c48c1742000",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/game/http/dto/GameUploadDto.kt": "34ca58790770900616b72e01ec440d570a4f1d6c9abcd73dba94d90e2bec99f7",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/UserController.kt": "9682bbb072dc8c7e89cc3f3dbc24d8f1bc6e4794f35fb2ad680894c3bea7dd2e",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/dto/UserCreateDto.kt": "13559bbeda5ae4699c7de2c0e0912d2bf65854d6739773b35db3c1a5b5982338",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/dto/UserResponseDto.kt": "8259d79702c05314d75a19221e489fdd65518bb54799655b6d2ae51e0e643a29",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/user/http/dto/UserUpdateDto.kt": "3798f46d2a287c02ac09928ff308e106c14dc4c8de3f1d1a53cfb6921ffe2131",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/comment/http/CommentController.kt": "e531e3cfd8ff7d96b62d6ecbfdfcc53001817453e41bb32f16ae074f0894e108",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/comment/http/dto/CommentCreateDto.kt": "6f7277cf3a0c0de2700b5117ac44a647f0dd1f518cfcdf635bec6ac4b6972800",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/comment/http/dto/CommentResponseDto.kt": "cb25f5f5c2b87638f8d4f179ff634a3ff348361abc094073bc7e46da6daab27e",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/auth/http/AuthController.kt": "07450d12893f8dd7e53bb7310bc18f7e6e9751cbf10421b73622dd9402f8a0b7",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/auth/http/dto/AuthRequestDto.kt": "22cfb16137991a4b57db78ddb60db55ba8f7a63a1b984f5b0a261e7fe2621cfb",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/auth/http/dto/RefreshTokenRequestDto.kt": "3aefeb506f8ec00cd43aa4abe6aa84b8699a90194fee4f8ad062c406825b873e",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/auth/http/dto/TokenResponseDto.kt": "89c34a7647215486c9e539749a8ba24e17be68c5d70f42ca79e1b706478e3cf5",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/auth/http/dto/AuthenticationDtos.kt": "642968175e4d08d4ba700cf6fccec7c5e2ed84d3e418f822751a5f641a12c76e",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/file/http/FileController.kt": "809b3aa01a931cacec74fa8f0e06afd7aa39252150531e3e015f67503c86d0d0",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/category/http/CategoryController.kt": "5a73c1a10567d3df54f3a6c1578c8be77c3404667ad2c561a26f5caeb77f9d43",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/category/http/dto/CategoryUpdateDto.kt": "c3d0e0aaee385f4e2f5c816baa7464cb0a6e94e32489f1c4c16e3de93d427421",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/category/http/dto/CategoryResponseDto.kt": "38840d72c91f73de4ac14115df77dcc1133ef77ddc6b48f809376f9b814f75a5",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/category/http/dto/CategoryUploadDto.kt": "4ac07259c8860f800db88cbfbc356a7962dff1b098f42ee1e8d48774f3a3542a",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/collection/http/CollectionController.kt": "48d5433e5f4e2d50eac63e436c0ad1a88902677cac99dfc81e396bcaccfea195",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/collection/http/dto/CollectionResponseDto.kt": "38717d347ca03da25a0162185c0c85286eadb980bb5e3f9137eac63b62b27d0b",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/api/collection/http/dto/CollectionCreateDto.kt": "3badf97c9c0277c68c2252045647dd4e174e3c3da075fed30aa84f24be6c3a50",
+    "layers/ui/src/main/kotlin/git/walhay/modweave/config/interceptor/UserActionLoggingInterceptor.kt": "30986f8f58f4375570151907ef81482bbc057d20c99d92339664707687411d05",
+    "src/main/resources/logback-spring.xml": "7f459692ec1938a2d599b478ecabb15d01dd2c017bc7a330bc2a297c37380539",
+    "src/main/resources/application.yaml": "59134f0a638e3741546c217b722d92627631f9d875d9931074b97d11f8dd9203",
+    "src/main/kotlin/git/walhay/modweave/ModweaveApplication.kt": "0793421f3350b0cde941f8457d5287cc4382d2d681b2a218ca3510fb428ea474",
+    "src/main/kotlin/git/walhay/modweave/config/CacheConfiguration.kt": "558e225bcd1398508eea8b3cc46816e6b1d1f726f3e2678bad8700c55a34a18c",
+    "sql/storage-cleanup.sql": "e134f9dc4dbd1273b090387df6f7bcaf4e76b406b94de8636e5555667d4cb453",
+    "sql/init.sql": "f3827973510ff403c2edd392465c5e7f6eb713d1e52143681de75a615b03d6d1",
+    "sql/authentication.sql": "bfc9c0c6c29a223a7119ee2dd8245fc56d490887f088b401a79d82c7a729f067",
+    "docker/docker-compose.yaml": "c7895d45ff755413213ed19da381c41e87ebbb8773e47f02899ac32d6df64420",
+    "docker/seaweedfs-s3.json": "ac6b68a6eb6bb417434a059982dda025a17718b086cf026198571366a4acbce4",
+    "docker/compose.observability.yaml": "e80035fc847026b8b8f8bfc8232a2e2892af76724b6360240a6729cdc765a410",
+    "docker/app/Dockerfile": "6e7c52930e952e6e8987cd63c0c65ed61b8ce29f20587459d3883be7f5fc7133",
+    "docker/test/Dockerfile": "c466fa17dd2099b1fb044913cc10963877718e4daff61edebe6758eaff2c3c8c",
+    "gradle/wrapper/gradle-wrapper.jar": "b3a875ddc1f044746e1b1a55f645584505f4a10438c1afea9f15e92a7c42ec13",
+    "gradle/wrapper/gradle-wrapper.properties": "a180163249c7252412ddaee1c7adcf59f6494b1183136f690fbd9a3b8aaed00e",
+    "observability/run.py": "f628c1e09e8ffe8f0f02f158914ac8afb6bd1a8527360f876b4b3676faace40f",
+    "observability/tracing.py": "2db1e38d6a69ec02de442d306e7a6afded893e0571df3d54270a94ef99f53668",
+    "observability/monitor.py": "32117eb1a8997a62a742686f3af375d0b002460dac779160acd5d0255d2453a8",
+    "observability/results.py": "60aaeadcd4bdad9c81d7d8a8b7a25fec70bc8bed2cf750b0c8acc77687357035",
+    "observability/Dockerfile": "e24f6944fbda98ce7db8dd39b1af09354018b6135fa3aa2b75a8bdb0471f2c61",
+    "observability/test_observability.py": "0430ee7b74baefa445c07a25bfe614f250f4b8f17203815d9e366821eeb8ad33",
+    "observability/collector.yaml": "2bb35fa5e41f52f00c76937cd1dd6d086d98a6f361301596f1463dca4ca59867",
+    ".gitlab-ci.yml": "fc5ac366d0b2420106eb36952d74710f57a7bf883a85546ae6dad221abd9021f",
+    "scripts/lab06.sh": "947a1174ff6498881a0244797c744d5627e336a9e86081722e74a6a3bdb4abac",
+    "scripts/ci-test.sh": "81467e69b55cfcf8c6088346cdb7c51f2bce5277b83d6f13cc9bff72ee4f4553"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "duration": 21.225,
+  "source_sha256": "520655f686ba578c6db73588bda1c8a81644b3eb517a94f5b8df3a42287679f9",
+  "runtime": "docker",
+  "metrics": {
+    "files": 207,
+    "functions": 627,
+    "max_cc": 10,
+    "cc_violations": 0,
+    "mean_halstead_volume": 269.914562,
+    "max_halstead_volume": 1635.832734
+  },
+  "kotlin_checks": [
+    {
+      "name": "Kotlin AST complexity <= 10, ktfmt and type checking (including tests and BDD)",
+      "exit_code": 0
+    }
+  ]
+}

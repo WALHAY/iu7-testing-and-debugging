@@ -1,0 +1,5 @@
+ARG BASE_IMAGE
+FROM ${BASE_IMAGE}
+ARG TRIAL_ID
+# The filesystem and JVM are identical; only the trial label differs.
+LABEL lab03.trial=${TRIAL_ID}

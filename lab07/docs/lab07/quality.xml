@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="lab07.quality" tests="1" failures="0" errors="0" skipped="0" time="21.225"><testcase classname="lab07.quality" name="Kotlin AST complexity &lt;= 10, ktfmt and type checking (including tests and BDD)" /></testsuite>

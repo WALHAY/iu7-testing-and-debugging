@@ -1,0 +1,81 @@
+{
+  "panel_samples": {
+    "CPU: доля одного ядра": 180,
+    "Память контейнеров / peak RSS монитора": 180,
+    "CPU: накопленное процессорное время": 180,
+    "CPU на 1000 операций после прогрева": 4,
+    "Средняя память после прогрева": 4,
+    "Peak память после прогрева": 4,
+    "Скорость HTTP-операций": 180,
+    "HTTP-задержка: p95": 180,
+    "Неожиданные ошибки HTTP": 180,
+    "Ожидаемые отказы неправильных запросов": 180,
+    "Фактическая нагрузка: активные пользователи": 180,
+    "CPU сборщика трасс": 90,
+    "Память сборщика трасс": 90,
+    "CPU Collector на 1000 HTTP-операций": 2,
+    "Мониторинг Grafana / VictoriaMetrics / Tempo: CPU": 155,
+    "Мониторинг Grafana / VictoriaMetrics / Tempo: память": 156
+  },
+  "trace_batches": 250,
+  "trace_id": "c1e96da0c78e0ae09f9ac189d137bcfb",
+  "monitoring_resources": {
+    "grafana": {
+      "cpu_seconds": 0.7353160634551399,
+      "mean_cpu_percent": 2.831085657246269,
+      "mean_ram_mib": 115.95859375,
+      "peak_ram_mib": 116.19921875,
+      "samples": 25,
+      "memory_metric": "cgroup_working_set"
+    },
+    "victoriametrics": {
+      "cpu_seconds": 0.22951477480810442,
+      "mean_cpu_percent": 0.8836689681878181,
+      "mean_ram_mib": 28.42328125,
+      "peak_ram_mib": 29.88671875,
+      "samples": 25,
+      "memory_metric": "cgroup_working_set"
+    },
+    "tempo": {
+      "cpu_seconds": 0.9276996576358242,
+      "mean_cpu_percent": 3.571793580333346,
+      "mean_ram_mib": 111.92109375,
+      "peak_ram_mib": 137.6640625,
+      "samples": 25,
+      "memory_metric": "cgroup_working_set"
+    },
+    "monitor": {
+      "cpu_seconds": 0.09712922620719396,
+      "mean_cpu_percent": 0.37396321511394703,
+      "mean_ram_mib": null,
+      "peak_ram_mib": 24.28125,
+      "samples": 25,
+      "memory_metric": "process_peak_rss"
+    },
+    "replay-client": {
+      "cpu_seconds": 0.30075137087361553,
+      "mean_cpu_percent": 1.15794137350488,
+      "mean_ram_mib": null,
+      "peak_ram_mib": 34.859375,
+      "samples": 26,
+      "memory_metric": "process_peak_rss"
+    }
+  },
+  "measurement_seconds": 25.972935914993286,
+  "query_validation": "passed",
+  "ephemeral": false,
+  "trace_panel_frames": 1,
+  "all_scenarios_panel_checks": {
+    "ramp": 16,
+    "stress": 16,
+    "soak": 16,
+    "soak10": 16,
+    "soak20": 16
+  },
+  "browser_dashboard": "passed",
+  "browser_scenario_and_mode_filters": "passed",
+  "browser_trace_panel": "passed without sign-in",
+  "persisted_tempo_trace_lookup": "passed",
+  "persisted_tempo_browser": "passed without sign-in after block flush",
+  "final_checks_at_utc": "2026-11-16T23:09:03.461647+00:00"
+}

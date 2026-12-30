@@ -1,0 +1,84 @@
+stages:
+  - unit
+  - integration
+  - e2e
+  - observability
+  - report
+
+variables:
+  LAB02_REPORT: "0"
+
+default:
+  tags:
+    - shell
+
+.test:
+  script:
+    - ./scripts/ci-test.sh "$CI_JOB_NAME"
+  after_script:
+    - ./scripts/ci-test.sh cleanup "$CI_JOB_NAME"
+  artifacts:
+    when: always
+    paths:
+      - artifacts/$CI_PIPELINE_ID/$CI_JOB_NAME/
+    reports:
+      junit:
+        - artifacts/$CI_PIPELINE_ID/$CI_JOB_NAME/*.xml
+
+unit:
+  extends: .test
+  stage: unit
+
+integration:
+  extends: .test
+  stage: integration
+
+e2e:
+  extends: .test
+  stage: e2e
+  timeout: 20m
+  variables:
+    LAB05_E2E_TASK: "e2eTest"
+    LAB06_TRACE: "true"
+
+observability:
+  stage: observability
+  timeout: 45m
+  script:
+    - ./scripts/ci-observability.sh
+  after_script:
+    - ./scripts/ci-observability.sh cleanup
+  artifacts:
+    when: always
+    paths:
+      - artifacts/$CI_PIPELINE_ID/observability/report/
+      - artifacts/$CI_PIPELINE_ID/observability/diagnostics/
+      - artifacts/$CI_PIPELINE_ID/observability/*.json
+      - artifacts/$CI_PIPELINE_ID/observability/*.log
+      - artifacts/$CI_PIPELINE_ID/observability/*.xml
+    reports:
+      junit:
+        - artifacts/$CI_PIPELINE_ID/observability/*.xml
+
+report:
+  stage: report
+  when: always
+  dependencies:
+    - unit
+    - integration
+    - e2e
+    - observability
+  resource_group: lab02-test-history
+  cache:
+    key: lab02-history-$CI_COMMIT_REF_SLUG
+    paths:
+      - build/test-history/
+  script:
+    - ./scripts/ci-test.sh report
+  artifacts:
+    when: always
+    paths:
+      - artifacts/$CI_PIPELINE_ID/report/
+    reports:
+      junit:
+        - artifacts/$CI_PIPELINE_ID/report/stages.xml

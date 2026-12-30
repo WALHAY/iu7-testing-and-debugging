@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPath": "/v2/project/lab08-unlisted-mod",
+    "headers": {
+      "User-Agent": { "equalTo": "ModWeave-Lab08/1.0" }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "application/json" },
+    "jsonBody": {
+      "id": "wireOnly",
+      "slug": "lab08-unlisted-mod",
+      "title": "Unlisted test mod",
+      "description": "A source project outside the first page of search results.",
+      "categories": ["optimization"],
+      "project_type": "mod"
+    }
+  }
+}

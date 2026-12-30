@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPathPattern": "/v2/project/(sodium|AANobbMI)",
+    "headers": {
+      "User-Agent": {
+        "equalTo": "ModWeave-Lab08/1.0"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "application/json" },
+    "jsonBody": {
+      "id": "AANobbMI",
+      "slug": "sodium",
+      "title": "Sodium (WireMock)",
+      "description": "Fixed response for the ModWeave integration scenario.",
+      "categories": ["optimization"],
+      "project_type": "mod"
+    }
+  }
+}
