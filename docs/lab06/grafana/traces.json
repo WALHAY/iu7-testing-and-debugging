@@ -1,0 +1,377 @@
+{
+  "uid": "modweave-lab06-traces",
+  "title": "ЛР6 · ModWeave · дерево трасс",
+  "schemaVersion": 41,
+  "version": 1,
+  "editable": false,
+  "timezone": "utc",
+  "tags": [
+    "lab06",
+    "tempo"
+  ],
+  "time": {
+    "from": "2026-11-17T11:12:41.076710Z",
+    "to": "now"
+  },
+  "templating": {
+    "list": [
+      {
+        "name": "trace_id",
+        "label": "Трасса / сценарий / режим",
+        "type": "custom",
+        "query": "ramp-01-tracing-logging / 4f255ae5af : 4f255ae5af92034aebd654fd2eb7e953, ramp-01-tracing-logging / 9cbbb4b879 : 9cbbb4b879cf846e264df92497ef3357, ramp-01-tracing-logging / d48ac9953b : d48ac9953b7779e083382de185c91b24, ramp-01-tracing-logging / d57c0f65fe : d57c0f65fe1bd20f020be9cfef2116f0, ramp-01-tracing-logging / e757b78c9e : e757b78c9ef7d4e40472cec2c7ac5bbb, ramp-01-tracing-logging / f4bd1b3dad : f4bd1b3dad73aba625d41d836f52b90f, ramp-01-tracing / 1b112a2544 : 1b112a254402fdfca14cbcd1a810780e, ramp-01-tracing / 6727344565 : 6727344565f2d0cec1975fa0107f8aba, ramp-01-tracing / d3828a691f : d3828a691f3cf99b4fe963e28d144f72, ramp-01-tracing / d49815c775 : d49815c775437af9afec62c7e5424614, ramp-01-tracing / d56d201b25 : d56d201b259b966c252894889375c63b, ramp-01-tracing / f93a587e1d : f93a587e1d0a3bbb029e8e29e2007e44, stress-01-tracing / 05ed1c0dbd : 05ed1c0dbd92c4b706e48003bd980612, stress-01-tracing / 10165310a0 : 10165310a0516374686cace85fc2d6be, stress-01-tracing / b70f5555d2 : b70f5555d23bac597d3be6eb7bbafed0, stress-01-tracing / d41098d49a : d41098d49a9c6f820a9a6f8fe07a1ce1, stress-01-tracing / d850238b6e : d850238b6ef09355e9aaf2cdc3ce46e9, stress-01-tracing / ec9739e6e0 : ec9739e6e0ceb72b63841136e15c0908, stress-01-tracing-logging / 3f00e86f2a : 3f00e86f2a744a5e030ed32e96fec561, stress-01-tracing-logging / 579d2f35fe : 579d2f35fecf1cdf394b44401ab9f846, stress-01-tracing-logging / 90ce9887e2 : 90ce9887e287853fe88927a1ccf005bd, stress-01-tracing-logging / e11ce966f5 : e11ce966f55d8df8ec4eb3457c4912e0, stress-01-tracing-logging / e71a4dcc7b : e71a4dcc7bb2863c288985f15f0fc351, stress-01-tracing-logging / fdc65ce728 : fdc65ce72854c1babd4d58e1be916304, soak-01-tracing / 2b9c37bfbc : 2b9c37bfbcb7bd9f8ca624f18d633472, soak-01-tracing / 3518d23a41 : 3518d23a41c7bb5bd4016721594ba51b, soak-01-tracing / 4e93a3c8e0 : 4e93a3c8e0e5a3a735f3690b091b4e6e, soak-01-tracing / a944943c52 : a944943c52c1cc11c5270e730e8ec09b, soak-01-tracing / bb5ce471e0 : bb5ce471e09df9200cb55fbe1a6287e4, soak-01-tracing / f66b62dd88 : f66b62dd887d29ed7085794dec87865f, soak-01-tracing-logging / 4b4b29e564 : 4b4b29e564212d2ccfffaee75927a2f2, soak-01-tracing-logging / 56a6be8d2f : 56a6be8d2f3eb223eae0c25cd4adb838, soak-01-tracing-logging / 73974add0d : 73974add0de63cb59c1f549bfeee84b7, soak-01-tracing-logging / 88ea966310 : 88ea966310522d02b1903c009300baed, soak-01-tracing-logging / 9d8801f13a : 9d8801f13a502e6fa657850b02ff58f5, soak-01-tracing-logging / ba4f3eb75d : ba4f3eb75d581a6fa31c1ec3212b9485, soak10-01-tracing-logging / 21fcce2f4e : 21fcce2f4e59cdb20964ce2d5086abc3, soak10-01-tracing-logging / 35efee54b5 : 35efee54b57a244e571ec9016ae1c6aa, soak10-01-tracing-logging / 5e70db1023 : 5e70db1023ef669288168d98ad1a995a, soak10-01-tracing-logging / 9f165eadc5 : 9f165eadc50e6b09c2d15905be800479, soak10-01-tracing-logging / e7249e097f : e7249e097f2503f8ee0c88b72268dc60, soak10-01-tracing-logging / f513adbde5 : f513adbde56c8de04b607efe2cd05b17, soak10-01-tracing / 23b3dad127 : 23b3dad127a49cf190b5dc933fa07dcf, soak10-01-tracing / 2882897dbd : 2882897dbd6401ad5614de332fde420f, soak10-01-tracing / 43b7998471 : 43b79984718bfeb848e28bc1a81b9406, soak10-01-tracing / 8f7f808c9b : 8f7f808c9b340d17fccb042c4ebdcc0a, soak10-01-tracing / aa0551b8c4 : aa0551b8c4264521402400ce7a1f9190, soak10-01-tracing / fbbb04a8d0 : fbbb04a8d02b52707cb24c66c078adeb, soak20-01-tracing / 0d2b65de06 : 0d2b65de06273f36cbb1ec25c2c6ae3f, soak20-01-tracing / 1ca32563a3 : 1ca32563a35cad7da55d95112cbfc8b5, soak20-01-tracing / 28013906f9 : 28013906f9ef0ff4d60ddfb993591675, soak20-01-tracing / 2a875cf8d5 : 2a875cf8d57a1131d7d75d3e7be7c99b, soak20-01-tracing / 4f55f4c006 : 4f55f4c006860165a56de58bdd51e4d1, soak20-01-tracing / da6a5279c3 : da6a5279c36b2540847022a7e881387f, soak20-01-tracing-logging / 2a1fd05a74 : 2a1fd05a74e745f3519e1b44462ea706, soak20-01-tracing-logging / 74d8b99c98 : 74d8b99c98b75126265b09be8146107b, soak20-01-tracing-logging / a73239d033 : a73239d033ed471ab264fa95549f8877, soak20-01-tracing-logging / e9a0f60fec : e9a0f60fec1dad770c06364968f2dd9b, soak20-01-tracing-logging / f9f7de0025 : f9f7de002503ae885856356f5da361a4, soak20-01-tracing-logging / fba1a9b64b : fba1a9b64b38ee29ccd945de98c57974",
+        "options": [
+          {
+            "text": "ramp-01-tracing-logging / 4f255ae5af",
+            "value": "4f255ae5af92034aebd654fd2eb7e953",
+            "selected": false
+          },
+          {
+            "text": "ramp-01-tracing-logging / 9cbbb4b879",
+            "value": "9cbbb4b879cf846e264df92497ef3357",
+            "selected": true
+          },
+          {
+            "text": "ramp-01-tracing-logging / d48ac9953b",
+            "value": "d48ac9953b7779e083382de185c91b24",
+            "selected": false
+          },
+          {
+            "text": "ramp-01-tracing-logging / d57c0f65fe",
+            "value": "d57c0f65fe1bd20f020be9cfef2116f0",
+            "selected": false
+          },
+          {
+            "text": "ramp-01-tracing-logging / e757b78c9e",
+            "value": "e757b78c9ef7d4e40472cec2c7ac5bbb",
+            "selected": false
+          },
+          {
+            "text": "ramp-01-tracing-logging / f4bd1b3dad",
+            "value": "f4bd1b3dad73aba625d41d836f52b90f",
+            "selected": false
+          },
+          {
+            "text": "ramp-01-tracing / 1b112a2544",
+            "value": "1b112a254402fdfca14cbcd1a810780e",
+            "selected": false
+          },
+          {
+            "text": "ramp-01-tracing / 6727344565",
+            "value": "6727344565f2d0cec1975fa0107f8aba",
+            "selected": false
+          },
+          {
+            "text": "ramp-01-tracing / d3828a691f",
+            "value": "d3828a691f3cf99b4fe963e28d144f72",
+            "selected": false
+          },
+          {
+            "text": "ramp-01-tracing / d49815c775",
+            "value": "d49815c775437af9afec62c7e5424614",
+            "selected": false
+          },
+          {
+            "text": "ramp-01-tracing / d56d201b25",
+            "value": "d56d201b259b966c252894889375c63b",
+            "selected": false
+          },
+          {
+            "text": "ramp-01-tracing / f93a587e1d",
+            "value": "f93a587e1d0a3bbb029e8e29e2007e44",
+            "selected": false
+          },
+          {
+            "text": "stress-01-tracing / 05ed1c0dbd",
+            "value": "05ed1c0dbd92c4b706e48003bd980612",
+            "selected": false
+          },
+          {
+            "text": "stress-01-tracing / 10165310a0",
+            "value": "10165310a0516374686cace85fc2d6be",
+            "selected": false
+          },
+          {
+            "text": "stress-01-tracing / b70f5555d2",
+            "value": "b70f5555d23bac597d3be6eb7bbafed0",
+            "selected": false
+          },
+          {
+            "text": "stress-01-tracing / d41098d49a",
+            "value": "d41098d49a9c6f820a9a6f8fe07a1ce1",
+            "selected": false
+          },
+          {
+            "text": "stress-01-tracing / d850238b6e",
+            "value": "d850238b6ef09355e9aaf2cdc3ce46e9",
+            "selected": false
+          },
+          {
+            "text": "stress-01-tracing / ec9739e6e0",
+            "value": "ec9739e6e0ceb72b63841136e15c0908",
+            "selected": false
+          },
+          {
+            "text": "stress-01-tracing-logging / 3f00e86f2a",
+            "value": "3f00e86f2a744a5e030ed32e96fec561",
+            "selected": false
+          },
+          {
+            "text": "stress-01-tracing-logging / 579d2f35fe",
+            "value": "579d2f35fecf1cdf394b44401ab9f846",
+            "selected": false
+          },
+          {
+            "text": "stress-01-tracing-logging / 90ce9887e2",
+            "value": "90ce9887e287853fe88927a1ccf005bd",
+            "selected": false
+          },
+          {
+            "text": "stress-01-tracing-logging / e11ce966f5",
+            "value": "e11ce966f55d8df8ec4eb3457c4912e0",
+            "selected": false
+          },
+          {
+            "text": "stress-01-tracing-logging / e71a4dcc7b",
+            "value": "e71a4dcc7bb2863c288985f15f0fc351",
+            "selected": false
+          },
+          {
+            "text": "stress-01-tracing-logging / fdc65ce728",
+            "value": "fdc65ce72854c1babd4d58e1be916304",
+            "selected": false
+          },
+          {
+            "text": "soak-01-tracing / 2b9c37bfbc",
+            "value": "2b9c37bfbcb7bd9f8ca624f18d633472",
+            "selected": false
+          },
+          {
+            "text": "soak-01-tracing / 3518d23a41",
+            "value": "3518d23a41c7bb5bd4016721594ba51b",
+            "selected": false
+          },
+          {
+            "text": "soak-01-tracing / 4e93a3c8e0",
+            "value": "4e93a3c8e0e5a3a735f3690b091b4e6e",
+            "selected": false
+          },
+          {
+            "text": "soak-01-tracing / a944943c52",
+            "value": "a944943c52c1cc11c5270e730e8ec09b",
+            "selected": false
+          },
+          {
+            "text": "soak-01-tracing / bb5ce471e0",
+            "value": "bb5ce471e09df9200cb55fbe1a6287e4",
+            "selected": false
+          },
+          {
+            "text": "soak-01-tracing / f66b62dd88",
+            "value": "f66b62dd887d29ed7085794dec87865f",
+            "selected": false
+          },
+          {
+            "text": "soak-01-tracing-logging / 4b4b29e564",
+            "value": "4b4b29e564212d2ccfffaee75927a2f2",
+            "selected": false
+          },
+          {
+            "text": "soak-01-tracing-logging / 56a6be8d2f",
+            "value": "56a6be8d2f3eb223eae0c25cd4adb838",
+            "selected": false
+          },
+          {
+            "text": "soak-01-tracing-logging / 73974add0d",
+            "value": "73974add0de63cb59c1f549bfeee84b7",
+            "selected": false
+          },
+          {
+            "text": "soak-01-tracing-logging / 88ea966310",
+            "value": "88ea966310522d02b1903c009300baed",
+            "selected": false
+          },
+          {
+            "text": "soak-01-tracing-logging / 9d8801f13a",
+            "value": "9d8801f13a502e6fa657850b02ff58f5",
+            "selected": false
+          },
+          {
+            "text": "soak-01-tracing-logging / ba4f3eb75d",
+            "value": "ba4f3eb75d581a6fa31c1ec3212b9485",
+            "selected": false
+          },
+          {
+            "text": "soak10-01-tracing-logging / 21fcce2f4e",
+            "value": "21fcce2f4e59cdb20964ce2d5086abc3",
+            "selected": false
+          },
+          {
+            "text": "soak10-01-tracing-logging / 35efee54b5",
+            "value": "35efee54b57a244e571ec9016ae1c6aa",
+            "selected": false
+          },
+          {
+            "text": "soak10-01-tracing-logging / 5e70db1023",
+            "value": "5e70db1023ef669288168d98ad1a995a",
+            "selected": false
+          },
+          {
+            "text": "soak10-01-tracing-logging / 9f165eadc5",
+            "value": "9f165eadc50e6b09c2d15905be800479",
+            "selected": false
+          },
+          {
+            "text": "soak10-01-tracing-logging / e7249e097f",
+            "value": "e7249e097f2503f8ee0c88b72268dc60",
+            "selected": false
+          },
+          {
+            "text": "soak10-01-tracing-logging / f513adbde5",
+            "value": "f513adbde56c8de04b607efe2cd05b17",
+            "selected": false
+          },
+          {
+            "text": "soak10-01-tracing / 23b3dad127",
+            "value": "23b3dad127a49cf190b5dc933fa07dcf",
+            "selected": false
+          },
+          {
+            "text": "soak10-01-tracing / 2882897dbd",
+            "value": "2882897dbd6401ad5614de332fde420f",
+            "selected": false
+          },
+          {
+            "text": "soak10-01-tracing / 43b7998471",
+            "value": "43b79984718bfeb848e28bc1a81b9406",
+            "selected": false
+          },
+          {
+            "text": "soak10-01-tracing / 8f7f808c9b",
+            "value": "8f7f808c9b340d17fccb042c4ebdcc0a",
+            "selected": false
+          },
+          {
+            "text": "soak10-01-tracing / aa0551b8c4",
+            "value": "aa0551b8c4264521402400ce7a1f9190",
+            "selected": false
+          },
+          {
+            "text": "soak10-01-tracing / fbbb04a8d0",
+            "value": "fbbb04a8d02b52707cb24c66c078adeb",
+            "selected": false
+          },
+          {
+            "text": "soak20-01-tracing / 0d2b65de06",
+            "value": "0d2b65de06273f36cbb1ec25c2c6ae3f",
+            "selected": false
+          },
+          {
+            "text": "soak20-01-tracing / 1ca32563a3",
+            "value": "1ca32563a35cad7da55d95112cbfc8b5",
+            "selected": false
+          },
+          {
+            "text": "soak20-01-tracing / 28013906f9",
+            "value": "28013906f9ef0ff4d60ddfb993591675",
+            "selected": false
+          },
+          {
+            "text": "soak20-01-tracing / 2a875cf8d5",
+            "value": "2a875cf8d57a1131d7d75d3e7be7c99b",
+            "selected": false
+          },
+          {
+            "text": "soak20-01-tracing / 4f55f4c006",
+            "value": "4f55f4c006860165a56de58bdd51e4d1",
+            "selected": false
+          },
+          {
+            "text": "soak20-01-tracing / da6a5279c3",
+            "value": "da6a5279c36b2540847022a7e881387f",
+            "selected": false
+          },
+          {
+            "text": "soak20-01-tracing-logging / 2a1fd05a74",
+            "value": "2a1fd05a74e745f3519e1b44462ea706",
+            "selected": false
+          },
+          {
+            "text": "soak20-01-tracing-logging / 74d8b99c98",
+            "value": "74d8b99c98b75126265b09be8146107b",
+            "selected": false
+          },
+          {
+            "text": "soak20-01-tracing-logging / a73239d033",
+            "value": "a73239d033ed471ab264fa95549f8877",
+            "selected": false
+          },
+          {
+            "text": "soak20-01-tracing-logging / e9a0f60fec",
+            "value": "e9a0f60fec1dad770c06364968f2dd9b",
+            "selected": false
+          },
+          {
+            "text": "soak20-01-tracing-logging / f9f7de0025",
+            "value": "f9f7de002503ae885856356f5da361a4",
+            "selected": false
+          },
+          {
+            "text": "soak20-01-tracing-logging / fba1a9b64b",
+            "value": "fba1a9b64b38ee29ccd945de98c57974",
+            "selected": false
+          }
+        ],
+        "current": {
+          "text": "ramp-01-tracing-logging / 9cbbb4b879",
+          "value": "9cbbb4b879cf846e264df92497ef3357"
+        },
+        "multi": false,
+        "includeAll": false
+      }
+    ]
+  },
+  "panels": [
+    {
+      "id": 1,
+      "title": "HTTP, JDBC и Redis: дерево вызовов и длительности",
+      "type": "traces",
+      "datasource": {
+        "type": "tempo",
+        "uid": "lab06-tempo"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 30
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "tempo",
+            "uid": "lab06-tempo"
+          },
+          "queryType": "traceql",
+          "query": "$trace_id"
+        }
+      ],
+      "options": {
+        "showTraceSummary": true,
+        "spanBarType": "Duration"
+      },
+      "fieldConfig": {
+        "defaults": {},
+        "overrides": []
+      }
+    }
+  ],
+  "links": [
+    {
+      "title": "Графики ресурсов",
+      "type": "link",
+      "url": "http://127.0.0.1:3000/d/modweave-lab06"
+    }
+  ]
+}

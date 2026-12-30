@@ -1,0 +1,26 @@
+{
+  "experiment": "experiment-20261117-010401-597423",
+  "saved_at_utc": "2026-11-17T00:21:46.872029+00:00",
+  "repeats": 1,
+  "scale": 0.02,
+  "operations": 27134,
+  "snapshot_sha256": {
+    "summary.json": "15919bf0e1a92c8e2d863fb000cb687e75e2e4a68dade0be6ea33672a6463651",
+    "index.html": "2e432f1b3d6cb5fd916d604dd3a699d33ea9de083c642c2cf1a7e88607a762cf",
+    "traces.html": "af9ba1ceb36ccd3f861d36cd2fac5aba68751185d71bd148dfba6045040640b8",
+    "grafana-verification.json": "dfb0147d7cd4693b2bbae4fcc29c3136fa03f568cf13832d7b2d12456b8a863e",
+    "trace-samples.jsonl.gz": "f1fc1f3fff7c353ac30e8d8bf5fe83f60982d9c53b49172d80c282d1b3bf0a2b",
+    "tempo.png": "549f1906953ab90ccf09c3cc45276a5e3d23330fdfce70e6f67759fdc0ed66d5",
+    "monitoring-metrics.prom.gz": "75ed37b15d77fc120d4768a41e05ad14eef02c4bcd42c8cc30e529052cc8260d",
+    "grafana.png": "25a7ead23c5be52380b7446f2943711c77b7a815370f39c2f6f8e4022bed90fc",
+    "grafana-data.json": "685875193c599bf11a7cf53c3863221de9b707794040633b83f5a87d45db679d",
+    "metrics.prom.gz": "062a37a74216d6b30c1b90b7322c78b25ee278c5842deb42c174c6b64ef45977",
+    "verification.json": "eadd78a27d0888a4f7cd9227cde12fb97bbc712681d922d139fdf7ad9848b950",
+    "grafana/dashboard.json": "362f5c87d370de3c76ce52cdbc32cdc6b4b9743b81370e1f6b9c8dd90ebe6354",
+    "grafana/traces.json": "7637c3be7a61c1b05b1eabc0191ad22ec4d0c79948547f5df828080cd072dee0"
+  },
+  "raw_archive": "measurements/lab06/experiment-20261117-010401-597423/raw.tar.gz",
+  "raw_archive_sha256": "3c93c13c07cc2c48eaec97f215cbbe7db5bd35d0651979e556ac63583afff53c",
+  "raw_files": 362,
+  "raw_uncompressed_bytes": 434822531
+}
