@@ -12,4 +12,4 @@ python3 loadtests/run.py --scenario all --repeats 1 --scale 0.02 --ramp-vus 5 10
 
 Для полного эксперимента выполните `python3 loadtests/run.py`. Отчёт по последнему прогону собирается командой `python3 loadtests/report.py build/lab04 --latest`.
 
-Исходная ветка GitLab `testing/lab04`, коммит `a122bc0`. [Все работы](https://github.com/WALHAY/iu7-testing/tree/main)
+Исходная ветка GitLab `testing/lab04`, коммит `a122bc0`. [Все работы](https://github.com/WALHAY/iu7-testing-and-debugging/tree/main)
