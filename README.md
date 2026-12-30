@@ -22,4 +22,4 @@ python3 measurements/lab08/publish.py --replay measurements/lab08/experiment-202
 
 Описание интеграции и стресс-теста дополнено по отчёту из коммита `d91df93` в GitLab.
 
-Исходная ветка GitLab `testing/lab08`, коммит `85900c9`. [Все работы](https://github.com/WALHAY/iu7-testing/tree/main)
+Исходная ветка GitLab `testing/lab08`, коммит `85900c9`. [Все работы](https://github.com/WALHAY/iu7-testing-and-debugging/tree/main)
