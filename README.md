@@ -12,4 +12,4 @@ python3 observability/grafana.py up docs/lab06 --port 0
 
 Для остановки выполните `python3 observability/grafana.py down docs/lab06`. Новую серию измерений запускает `./scripts/lab06.sh`.
 
-Исходная ветка GitLab `testing/lab06`, коммит `2b751d3`. [Все работы](https://github.com/WALHAY/iu7-testing/tree/main)
+Исходная ветка GitLab `testing/lab06`, коммит `2b751d3`. [Все работы](https://github.com/WALHAY/iu7-testing-and-debugging/tree/main)
