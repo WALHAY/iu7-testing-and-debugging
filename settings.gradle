@@ -1,0 +1,5 @@
+rootProject.name = 'modweave'
+
+include ':layers:data-access'
+include ':layers:business-logic'
+include ':layers:ui'
