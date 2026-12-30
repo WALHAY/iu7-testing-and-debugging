@@ -12,4 +12,4 @@
 
 Исторический отчёт по проекту описывает предметную область и схему данных. Результаты модульных тестов Gradle сохраняет в `build/reports/tests/test/index.html`.
 
-Исходная ветка GitLab `testing/lab01`, коммит `30c39d8`. [Все работы](https://github.com/WALHAY/iu7-testing/tree/main)
+Исходная ветка GitLab `testing/lab01`, коммит `30c39d8`. [Все работы](https://github.com/WALHAY/iu7-testing-and-debugging/tree/main)
