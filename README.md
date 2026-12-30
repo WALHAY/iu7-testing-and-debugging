@@ -12,4 +12,4 @@ Detekt проверяет цикломатическую сложность, Liz
 
 Команда `./scripts/install-hooks.sh` подключает проверку подготовленных к коммиту файлов этой лабораторной.
 
-Исходная ветка GitLab `testing/lab07`, коммит `7052543`. [Все работы](https://github.com/WALHAY/iu7-testing/tree/main)
+Исходная ветка GitLab `testing/lab07`, коммит `7052543`. [Все работы](https://github.com/WALHAY/iu7-testing-and-debugging/tree/main)
