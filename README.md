@@ -10,4 +10,4 @@
 ./gradlew e2eTest
 ```
 
-Исходная ветка GitLab `testing/lab05`, коммит `822b42a`. [Все работы](https://github.com/WALHAY/iu7-testing/tree/main)
+Исходная ветка GitLab `testing/lab05`, коммит `822b42a`. [Все работы](https://github.com/WALHAY/iu7-testing-and-debugging/tree/main)
