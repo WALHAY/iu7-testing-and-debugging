@@ -1,3 +1,0 @@
-scenario,phase,vus,seconds,scope,requests,rps,failures,p50_ms,p95_ms,p99_ms
-soak,steady,20,80,all,7140,89.25,0,3.629125,526.1168461499999,602.4225952599998
-soak,steady,20,80,modrinth,1017,12.713,0,3.079291,5.177408799999996,9.446348000000022

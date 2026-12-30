@@ -1,2 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<testsuite name="lab07.metrics" tests="2" failures="0" errors="0" skipped="0"><testcase classname="lab07.metrics" name="Cyclomatic complexity &lt;= 10" /><testcase classname="lab07.metrics" name="Halstead metrics calculated for every function" /></testsuite>

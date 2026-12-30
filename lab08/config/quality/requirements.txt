@@ -1,4 +1,0 @@
-# Metrics tooling for Python 3.9+, including the macOS shell runner.
-lizard==1.26.1
-pathspec==1.1.1
-Pygments==2.21.0

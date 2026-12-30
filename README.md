@@ -2,18 +2,24 @@
 
 МГТУ им. Н. Э. Баумана, ИУ7. Восемь лабораторных работ на примере ModWeave, платформы для публикации игровых модификаций.
 
-Каждый каталог содержит собственную версию приложения, Gradle Wrapper, тесты, SQL и материалы работы. Команды выполняются из каталога выбранной лабораторной. Для сборки нужен JDK 25.
+Каждая работа находится в отдельной ветке. В её корне лежат приложение, Gradle Wrapper, тесты, SQL и инструкция по запуску. Для сборки нужен JDK 25.
 
-| Работа | Тема | Материалы |
+Для загрузки одной лабораторной укажите её ветку. Например, для ЛР 3 выполните команду.
+
+```sh
+gh repo clone WALHAY/iu7-testing -- --branch lab03 --single-branch
+```
+
+| Ветка | Тема | Материалы |
 | --- | --- | --- |
-| [ЛР 1](lab01/README.md) | Модульное тестирование | [Материалы](lab01/docs/modweave.md) |
-| [ЛР 2](lab02/README.md) | Интеграционные тесты и CI | [Материалы](lab02/docs/lab02-checklist.md) |
-| [ЛР 3](lab03/README.md) | Сравнение JPA и JDBC | [Материалы](lab03/docs/lab03/report.html) |
-| [ЛР 4](lab04/README.md) | Нагрузочное тестирование | [Материалы](lab04/docs/lab04-review.md) |
-| [ЛР 5](lab05/README.md) | BDD и аутентификация | [Материалы](lab05/docs/lab05.md) · [Задание](lab05/docs/assignment.pdf) |
-| [ЛР 6](lab06/README.md) | Трассировка и ресурсы | [Материалы](lab06/docs/lab06.md) · [Задание](lab06/docs/assignment.pdf) |
-| [ЛР 7](lab07/README.md) | Статический анализ | [Материалы](lab07/docs/lab07.md) · [Задание](lab07/docs/assignment.pdf) |
-| [ЛР 8](lab08/README.md) | Интеграция с Modrinth | [Материалы](lab08/docs/lab08.md) · [Задание](lab08/docs/assignment.pdf) |
+| [ЛР 1](https://github.com/WALHAY/iu7-testing/tree/lab01) | Модульное тестирование | [Материалы](https://github.com/WALHAY/iu7-testing/blob/lab01/docs/modweave.md) |
+| [ЛР 2](https://github.com/WALHAY/iu7-testing/tree/lab02) | Интеграционные тесты и CI | [Материалы](https://github.com/WALHAY/iu7-testing/blob/lab02/docs/lab02-checklist.md) |
+| [ЛР 3](https://github.com/WALHAY/iu7-testing/tree/lab03) | Сравнение JPA и JDBC | [Материалы](https://github.com/WALHAY/iu7-testing/blob/lab03/docs/lab03/report.html) |
+| [ЛР 4](https://github.com/WALHAY/iu7-testing/tree/lab04) | Нагрузочное тестирование | [Материалы](https://github.com/WALHAY/iu7-testing/blob/lab04/docs/lab04-review.md) |
+| [ЛР 5](https://github.com/WALHAY/iu7-testing/tree/lab05) | BDD и аутентификация | [Материалы](https://github.com/WALHAY/iu7-testing/blob/lab05/docs/lab05.md) · [Задание](https://github.com/WALHAY/iu7-testing/blob/lab05/docs/assignment.pdf) |
+| [ЛР 6](https://github.com/WALHAY/iu7-testing/tree/lab06) | Трассировка и ресурсы | [Материалы](https://github.com/WALHAY/iu7-testing/blob/lab06/docs/lab06.md) · [Задание](https://github.com/WALHAY/iu7-testing/blob/lab06/docs/assignment.pdf) |
+| [ЛР 7](https://github.com/WALHAY/iu7-testing/tree/lab07) | Статический анализ | [Материалы](https://github.com/WALHAY/iu7-testing/blob/lab07/docs/lab07.md) · [Задание](https://github.com/WALHAY/iu7-testing/blob/lab07/docs/assignment.pdf) |
+| [ЛР 8](https://github.com/WALHAY/iu7-testing/tree/lab08) | Интеграция с Modrinth | [Материалы](https://github.com/WALHAY/iu7-testing/blob/lab08/docs/lab08.md) · [Задание](https://github.com/WALHAY/iu7-testing/blob/lab08/docs/assignment.pdf) |
 
 Скачайте HTML-отчёты и откройте их в браузере. В архиве сохранены сводки, графики и данные для просмотра. Полные журналы нагрузки и временные файлы сборки остаются за пределами репозитория.
 
