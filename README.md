@@ -12,4 +12,4 @@
 
 Скрипт запускает этапы `unit → integration → e2e → report`. Путь к итоговому HTML-отчёту выводится в терминале.
 
-Исходная ветка GitLab `testing/lab02`, коммит `e44c546`. [Все работы](https://github.com/WALHAY/iu7-testing/tree/main)
+Исходная ветка GitLab `testing/lab02`, коммит `e44c546`. [Все работы](https://github.com/WALHAY/iu7-testing-and-debugging/tree/main)
